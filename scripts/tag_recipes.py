@@ -14,6 +14,8 @@ FAMILIES = [
     # Families that had 10 or more rows under 'Other' (2026-11-27 audit).
     (r'Inkling', 'Inkling'), (r'Nemotron', 'Nemotron'), (r'Ornith', 'Ornith'), (r'Recursive Flint|\bFlint 40B', 'Recursive'),
     (r'Nanbeige', 'Nanbeige'), (r'\bLFM\d', 'LFM'),
+    # Reached 10 rows under 'Other' (2026-11-28 audit).
+    (r'\bHy4', 'Hy4'),
 ]
 QUANT = [
     ('1bit', r'1-bit|\b1bit|\bI?Q1_'),
