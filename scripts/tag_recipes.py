@@ -55,8 +55,11 @@ def tags(r):
     # Caveat notes about other builds/regressions must not drive speculative/MTP tags.
     metric = r.get('metric') or ''
     metric_for_spec = re.split(r'限定：|qualification\s*:', metric, maxsplit=1, flags=re.I)[0]
-    allf = ' '.join(filter(None, [mq, r['engine'], r.get('engine_note'), metric_for_spec]))
-    allf = re.sub(r'MTP\s*(关|off)|无投机|无草稿(模型)?|不开 MTP|无 ?(?:MTP|DFlash)(?:/(?:MTP|DFlash))*', '', allf, flags=re.I)
+    # A page that says the MTP switch was off is not an MTP/speculative run, even when the model name has MTPLX in it.
+    mtp_off = bool(re.search(r'MTP(?:/DFlash)?\s*开关为关', metric))
+    mq_spec = re.sub(r'MTP\w*', '', mq) if mtp_off else mq
+    allf = ' '.join(filter(None, [mq_spec, r['engine'], r.get('engine_note'), metric_for_spec]))
+    allf = re.sub(r'MTP(?:/DFlash)?\s*开关为关|MTP\s*(关|off)|无投机|无草稿(模型)?|不开 MTP|无 ?(?:MTP|DFlash)(?:/(?:MTP|DFlash))*', '', allf, flags=re.I)
     # Quant tags describe the weights: ignore KV-cache dtypes and the source precision of a conversion.
     mq_w = re.sub(KV_OR_SOURCE, '', mq, flags=re.I)
     t = [k for k, p in QUANT if re.search(p, mq_w, re.I)]
