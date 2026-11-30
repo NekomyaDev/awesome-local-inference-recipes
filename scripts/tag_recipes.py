@@ -16,6 +16,8 @@ FAMILIES = [
     (r'Nanbeige', 'Nanbeige'), (r'\bLFM\d', 'LFM'),
     # Reached 10 rows under 'Other' (2026-11-28 audit).
     (r'\bHy4', 'Hy4'),
+    # Reached 10 rows under 'Other' (2026-11-30 audit).
+    (r'ERNIE', 'ERNIE'), (r'\bMuse', 'Muse'),
 ]
 QUANT = [
     ('1bit', r'1-bit|\b1bit|\bI?Q1_'),
