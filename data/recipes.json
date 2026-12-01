@@ -98686,7 +98686,7 @@
     "model": "Inkling 2 Mini",
     "quant": "unsloth UD-Q4_K_XL；KV fp8",
     "engine": "Project Maya",
-    "hardware": "1× RTX 4090 24GB + Ryzen 9 7950X + 30 GB 内存（Linux x86_64，驱动 595.84，CUDA 12.8.1，NVMe）",
+    "hardware": "1× RTX 4090 24GB + Ryzen 9 7950X + 30 GB 内存（Linux x86_64，驱动 595.84，CUDA 12.8.1）",
     "hardware_family": "NVIDIA 消费级",
     "hardware_cost_text": "未核价",
     "hardware_cost_usd": null,
@@ -98703,7 +98703,7 @@
     "source_note": "GitHub issue，测试者本人；无逐次原始数据",
     "en": {
       "quant": "unsloth UD-Q4_K_XL; KV fp8",
-      "hardware": "1x RTX 4090 24GB + Ryzen 9 7950X + 30 GB RAM (Linux x86_64, driver 595.84, CUDA 12.8.1, NVMe)",
+      "hardware": "1x RTX 4090 24GB + Ryzen 9 7950X + 30 GB RAM (Linux x86_64, driver 595.84, CUDA 12.8.1)",
       "hardware_cost_text": "Not priced",
       "concurrency": "not stated",
       "source_note": "GitHub issue by the tester; no per-run raw data",
@@ -98714,8 +98714,7 @@
     "tags": [
       "4bit",
       "long-context",
-      "speculative",
-      "offload"
+      "speculative"
     ],
     "source_id": "src-08228fb84b"
   },
@@ -98723,7 +98722,7 @@
     "id": "comm-1906",
     "category": "text",
     "model": "Qwen3.8-27B",
-    "quant": "EXLR8 bit235（kindlingai/qwen3.8-27b-exlr8-bit235@1ec7bc56）；FP8 分页 KV",
+    "quant": "EXLR8 bit235（平均 2.35 bpw）；KV fp8（分页）",
     "engine": "Tessera",
     "hardware": "Mac mini M4 24GB（原厂，统一内存）",
     "hardware_family": "Mac",
@@ -98735,13 +98734,13 @@
     "source_level": "宣称",
     "date": "2026-12-01",
     "measured_by": "bertholomus",
-    "metric": "GitHub PR（2026-12-01，@bertholomus）：kindlingai/recipes 的 PR #53（bertholomus，2026-11-30 提交，未合并）：Tessera v0.4.16 的 Apple Silicon Metal 配方，稠密 Qwen3.8-27B 的 EXLR8 bit235，FP8 分页 KV，完整 262,144 上下文；热状态单流的 code 解码 15.3 作主值（Python 问答 18.7，结构化 JSON 18.6，数学 16.5，散文 10.7 到 12.2）；另给了 --slots 4 的多请求合计吞吐：C=4 时 24.3，那是合计，不并入主值。同时处理的请求数为 1（作者写明单流）。PR 指向配套仓库里的测速收据，我没有核对哈希，记为宣称。限定：权重文件为文本加 MTP 部分，PR 没写解码时是否开投机；解码收据是在 v0.4.15 加 #1340 和 #1341 上采的，固定版本是 v0.4.16，两者不完全一致；完整收据在配套仓库 bertholomus/qwen3.8-27b-exlr8-mac24，我没有核对哈希；PR 的速度不含 TTFT。",
-    "metric_en": "GitHub PR (2026-12-01, @bertholomus): kindlingai/recipes PR #53 (bertholomus, submitted 2026-11-30, not merged): a Tessera v0.4.16 Apple Silicon Metal recipe for dense Qwen3.8-27B EXLR8 bit235 with FP8 paged KV, the full 262,144 context. Warm single-stream decode on code of 15.3 is the headline (Python QA 18.7, structured JSON 18.6, math 16.5, prose 10.7 to 12.2); the PR also gives multi-request totals with --slots 4, 24.3 at C=4, which is a total and is not merged into the headline. Number of simultaneous requests is 1 (single stream stated by the author). The PR points to benchmark receipts in a companion repo and I did not verify hashes, so this is a claim. Qualification: the weights file is text plus an MTP part and the PR does not say whether speculation was on for decoding; the decode receipts were collected on v0.4.15 plus #1340 and #1341 while the pinned version is v0.4.16, so the two do not fully match; the full receipts are in the companion repo bertholomus/qwen3.8-27b-exlr8-mac24 and I did not verify hashes; the PR's speeds exclude TTFT.",
+    "metric": "GitHub PR（2026-12-01，@bertholomus）：kindlingai/recipes 的 PR #53（bertholomus，2026-11-30 提交，未合并）：Tessera v0.4.16 的 Apple Silicon Metal 配方，稠密 Qwen3.8-27B 的 EXLR8 bit235（权重 kindlingai/qwen3.8-27b-exlr8-bit235@1ec7bc56），FP8 分页 KV，完整 262,144 上下文；配套仓库的说明写用无损的 1 层 MTP 投机解码（--mtp 7 --spec-adaptive）；热状态单流的 code 解码 15.3 作主值（Python 问答 18.7，结构化 JSON 18.6，数学 16.5，散文 10.7 到 12.2）；另给了 --slots 4 的多请求合计吞吐：C=4 时 24.3，那是合计，不并入主值。同时处理的请求数为 1（作者写明单流）。PR 指向配套仓库里的测速收据，我没有核对哈希，记为宣称。限定：解码收据是在 v0.4.15 加 #1340 和 #1341 上采的，固定版本是 v0.4.16，两者不完全一致；完整收据在配套仓库 bertholomus/qwen3.8-27b-exlr8-mac24，我没有核对哈希；PR 的速度不含 TTFT。",
+    "metric_en": "GitHub PR (2026-12-01, @bertholomus): kindlingai/recipes PR #53 (bertholomus, submitted 2026-11-30, not merged): a Tessera v0.4.16 Apple Silicon Metal recipe for dense Qwen3.8-27B EXLR8 bit235 (weights kindlingai/qwen3.8-27b-exlr8-bit235@1ec7bc56) with FP8 paged KV, the full 262,144 context; the companion repo says it uses lossless 1-layer MTP speculative decoding (--mtp 7 --spec-adaptive). Warm single-stream decode on code of 15.3 is the headline (Python QA 18.7, structured JSON 18.6, math 16.5, prose 10.7 to 12.2); the PR also gives multi-request totals with --slots 4, 24.3 at C=4, which is a total and is not merged into the headline. Number of simultaneous requests is 1 (single stream stated by the author). The PR points to benchmark receipts in a companion repo and I did not verify hashes, so this is a claim. Qualification: the decode receipts were collected on v0.4.15 plus #1340 and #1341 while the pinned version is v0.4.16, so the two do not fully match; the full receipts are in the companion repo bertholomus/qwen3.8-27b-exlr8-mac24 and I did not verify hashes; the PR's speeds exclude TTFT.",
     "tok_s": 15.3,
     "concurrency": "单流",
     "source_note": "GitHub PR，提交者本人；无逐次原始数据",
     "en": {
-      "quant": "EXLR8 bit235 (kindlingai/qwen3.8-27b-exlr8-bit235@1ec7bc56); FP8 paged KV",
+      "quant": "EXLR8 bit235 (2.35 bpw on average); KV fp8 (paged)",
       "hardware": "Mac mini M4 24GB (stock, unified memory)",
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
@@ -98751,9 +98750,11 @@
     },
     "model_family": "Qwen",
     "tags": [
-      "8bit",
+      "2bit",
       "dense",
-      "long-context"
+      "long-context",
+      "speculative",
+      "MTP"
     ],
     "source_id": "src-eea1271654"
   },
@@ -98967,8 +98968,8 @@
     "source_level": "宣称",
     "date": "2026-12-01",
     "measured_by": "littleboot",
-    "metric": "GitHub PR（2026-12-01，@littleboot）：Niko1221/Strata 的 PR #7582（littleboot，2026-12-01，未合并）：同一预设在 RTX 4090 上分别在原厂（stock）状态和用第三方 GPU 解锁工具启动的状态下各测一次，这一行只收原厂一臂（解锁一臂不收）；上下文 524,288，vision 开，自定义赛道 strata-qwen38-thinking-v1-draft.1；stock 一臂的短生成解码中位数 97.7 作主值；4K 生成 88.9、16K 生成 90.3；4K 提示预填充 1,515.6、16K 为 2,477.8。同时处理的请求数未写。PR 里有逐次数据文件（results.json 等），但没有哈希验证，记为宣称。限定：预设是在解锁状态下调的，解锁一臂先测、再重启回 stock 测；两臂都完成 21/21 个必需请求并通过 12/12 健全性检查；报告在作者 fork 的提交 b914a3a6 里；512K 是上下文上限，不是测试的提示长度；机器上装过第三方 GPU 解锁工具，所以解锁一臂不收，这一行只代表原厂一臂。",
-    "metric_en": "GitHub PR (2026-12-01, @littleboot): Niko1221/Strata PR #7582 (littleboot, 2026-12-01, not merged): the same preset on an RTX 4090 measured once stock and once booted with a third-party GPU unlock tool, and this row takes only the stock arm (the unlocked arm is not taken); context 524,288, vision on, custom track strata-qwen38-thinking-v1-draft.1. The short-generation decode median of the stock arm of 97.7 is the headline; 4K generation is 88.9 and 16K generation 90.3; prefill is 1,515.6 on a 4K prompt and 2,477.8 on 16K. Number of simultaneous requests not stated. The PR carries per-run data files (results.json and others) but no hash verification, so this is a claim. Qualification: the preset was tuned while unlocked, the unlocked arm ran first and the machine was then rebooted to stock; both arms finished 21/21 required requests and passed 12/12 sanity checks; the reports are in the author fork at commit b914a3a6; 512K is the context limit and not the tested prompt length; a third-party GPU unlock tool was installed on the machine, so the unlocked arm is not taken and this row stands for the stock arm only.",
+    "metric": "GitHub PR（2026-12-01，@littleboot）：Niko1221/Strata 的 PR #7582（littleboot，2026-12-01，未合并）：同一预设在 RTX 4090 上分别在原厂（stock）状态和用第三方 GPU 解锁工具启动的状态下各测一次，这一行只收原厂一臂（解锁一臂不收）；上下文 524,288，vision 开，自定义赛道；stock 一臂的短生成解码中位数 97.7 作主值；4K 生成 88.9、16K 生成 90.3；4K 提示预填充 1,515.6、16K 为 2,477.8。同时处理的请求数未写。PR 里有逐次数据文件（results.json 等），但没有哈希验证，记为宣称。限定：协议编号 strata-qwen38-thinking-v1-draft.1；预设是在解锁状态下调的，解锁一臂先测、再重启回 stock 测；两臂都完成 21/21 个必需请求并通过 12/12 健全性检查；报告在作者 fork 的提交 b914a3a6 里；512K 是上下文上限，不是测试的提示长度；机器上装过第三方 GPU 解锁工具，所以解锁一臂不收，这一行只代表原厂一臂。",
+    "metric_en": "GitHub PR (2026-12-01, @littleboot): Niko1221/Strata PR #7582 (littleboot, 2026-12-01, not merged): the same preset on an RTX 4090 measured once stock and once booted with a third-party GPU unlock tool, and this row takes only the stock arm (the unlocked arm is not taken); context 524,288, vision on, custom track. The short-generation decode median of the stock arm of 97.7 is the headline; 4K generation is 88.9 and 16K generation 90.3; prefill is 1,515.6 on a 4K prompt and 2,477.8 on 16K. Number of simultaneous requests not stated. The PR carries per-run data files (results.json and others) but no hash verification, so this is a claim. Qualification: protocol id strata-qwen38-thinking-v1-draft.1; the preset was tuned while unlocked, the unlocked arm ran first and the machine was then rebooted to stock; both arms finished 21/21 required requests and passed 12/12 sanity checks; the reports are in the author fork at commit b914a3a6; 512K is the context limit and not the tested prompt length; a third-party GPU unlock tool was installed on the machine, so the unlocked arm is not taken and this row stands for the stock arm only.",
     "tok_s": 97.7,
     "concurrency": "未写",
     "source_note": "GitHub PR，提交者本人；有结果文件，无哈希验证",
@@ -98985,8 +98986,7 @@
     "tags": [
       "3bit",
       "MoE",
-      "long-context",
-      "speculative"
+      "long-context"
     ],
     "source_id": "src-4dad82ed3b"
   },
@@ -99046,8 +99046,8 @@
     "source_level": "宣称",
     "date": "2026-12-01",
     "measured_by": "vladare",
-    "metric": "GitHub PR（2026-12-01，@vladare）：Niko1221/Strata 的 PR #7592（vladare，2026-12-01，未合并）：标准基准的草稿试跑，运行 20261130T211925Z-c5b2a7ae，上下文 128K，自定义赛道；作者自己标成 nonconforming（没有 Strata 或 runner 提交号，--url 连的是已经在跑的服务，有桌面和语音后台服务）；短提示解码中位数 23.2 作主值；21 个必需请求全部记录，0 个失败，健全性 12/12。同时处理的请求数未写。PR 里有逐次数据文件（results.json 等），但没有哈希验证，记为宣称。限定：作者自己标了 nonconforming；之前有一次失败的尝试（16K 请求时连接被重置）没有收入；引擎选项没暴露，可选的多请求测试没有跑；专家可能放在内存里，因为只有 8GB 显存。",
-    "metric_en": "GitHub PR (2026-12-01, @vladare): Niko1221/Strata PR #7592 (vladare, 2026-12-01, not merged): a draft pilot of the standard benchmark, run 20261130T211925Z-c5b2a7ae, 128K context, custom track; the author marks it nonconforming (no Strata or runner commit, --url against an already running server, desktop and speech background services). The short-prompt decode median of 23.2 is the headline; all 21 required requests were recorded with 0 failed and sanity 12/12. Number of simultaneous requests not stated. The PR carries per-run data files (results.json and others) but no hash verification, so this is a claim. Qualification: the author marks it nonconforming; an earlier failed attempt (connection reset on the first 16K request) is not included; engine options were not exposed and the optional concurrency test was not run; experts probably sit in RAM because there is only 8GB of VRAM.",
+    "metric": "GitHub PR（2026-12-01，@vladare）：Niko1221/Strata 的 PR #7592（vladare，2026-12-01，未合并）：标准基准的试跑，运行 20261130T211925Z-c5b2a7ae，上下文 128K，自定义赛道；作者自己标成 nonconforming（没有 Strata 或 runner 提交号，--url 连的是已经在跑的服务，有桌面和语音后台服务）；短提示解码中位数 23.2 作主值；21 个必需请求全部记录，0 个失败，健全性 12/12。同时处理的请求数未写。PR 里有逐次数据文件（results.json 等），但没有哈希验证，记为宣称。限定：作者自己标了 nonconforming；之前有一次失败的尝试（运行 20261130T211413Z-d7f6ff55，16K 请求时连接被重置）在 PR 里另外保存，这一行的数字不含它；引擎选项没暴露，投机设置帖子没写，可选的多请求测试没有跑；专家可能放在内存里，因为只有 8GB 显存。",
+    "metric_en": "GitHub PR (2026-12-01, @vladare): Niko1221/Strata PR #7592 (vladare, 2026-12-01, not merged): a pilot of the standard benchmark (the PR calls it a draft), run 20261130T211925Z-c5b2a7ae, 128K context, custom track; the author marks it nonconforming (no Strata or runner commit, --url against an already running server, desktop and speech background services). The short-prompt decode median of 23.2 is the headline; all 21 required requests were recorded with 0 failed and sanity 12/12. Number of simultaneous requests not stated. The PR carries per-run data files (results.json and others) but no hash verification, so this is a claim. Qualification: the author marks it nonconforming; an earlier failed attempt (run 20261130T211413Z-d7f6ff55, connection reset on the first 16K request) is kept separately in the PR and the figures in this row do not include it; engine options were not exposed, the speculation setting is not stated and the optional concurrency test was not run; experts probably sit in RAM because there is only 8GB of VRAM.",
     "tok_s": 23.2,
     "concurrency": "未写",
     "source_note": "GitHub PR，提交者本人；有结果文件，无哈希验证",
@@ -99064,8 +99064,7 @@
     "tags": [
       "3bit",
       "MoE",
-      "long-context",
-      "speculative"
+      "long-context"
     ],
     "source_id": "src-8378c3b40d"
   },
@@ -99085,8 +99084,8 @@
     "source_level": "宣称",
     "date": "2026-12-01",
     "measured_by": "Vyeche",
-    "metric": "GitHub issue（2026-12-01，@Vyeche）：Niko1221/Strata 的 issue #7570（Vyeche，2026-11-30 提交）：Ornith-1.5-35B-A3B 的 Q4_K_M、Q5_K_M、Q6_K 在 RX 9070 XT 上和作者每天用的 Qwen3.8-Flash-Next IQ3_S 对比；128K 上下文（262K 放不下），--prefill auto --mtp 2 --vision --prompt-cache-spread，每项一次，模型文件已按 Strata 的固定值校验 SHA-256；Q4_K_M 的短提示（33 token）加 300 token 回答的解码 58.9 作主值（Q5_K_M 55.3，Q6_K 53.2）；16.7K 提示：Q4_K_M 预填充 692、解码 34.5（Q4_K_M 先跑，文件缓存是冷的，预填充偏低）；22 道检查题三个量化都是 21/22。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：--expert-vram 2.0，其余专家放在内存里，所以数字受内存影响；同一帖里 Qwen3.8-Flash-Next IQ3_S 是 81 到 85（只给了范围，不单独收）；帖子的主要内容是求助怎样在 16GB 显存上调优。",
-    "metric_en": "GitHub issue (2026-12-01, @Vyeche): Niko1221/Strata issue #7570 (Vyeche, submitted 2026-11-30): Ornith-1.5-35B-A3B Q4_K_M, Q5_K_M and Q6_K on an RX 9070 XT compared with the Qwen3.8-Flash-Next IQ3_S the author runs daily; 128K context (262K does not fit), --prefill auto --mtp 2 --vision --prompt-cache-spread, one run each, model files SHA-256 checked against Strata's pins. The Q4_K_M decode with a short prompt (33 tokens) and a 300-token answer of 58.9 is the headline (Q5_K_M 55.3, Q6_K 53.2); on a 16.7K prompt Q4_K_M gives prefill 692 and decode 34.5 (Q4_K_M ran first with a cold file cache, so its prefill is low); all three quantizations score 21/22 on the 22 checked tasks. Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: --expert-vram 2.0 with the other experts in RAM, so the figures depend on memory; the same post gives Qwen3.8-Flash-Next IQ3_S at 81 to 85 (only a range, not taken separately); the main purpose of the post is asking how to tune this on 16GB of VRAM.",
+    "metric": "GitHub issue（2026-12-01，@Vyeche）：Niko1221/Strata 的 issue #7570（Vyeche，2026-11-30 提交）：Ornith-1.5-35B-A3B 的 Q4_K_M、Q5_K_M、Q6_K 在 RX 9070 XT 上和作者每天用的 Qwen3.8-Flash-Next IQ3_S 对比；128K 上下文（262K 放不下），--prefill auto --mtp 2 --vision，作者还传了 --prompt-cache-spread（作者后来在评论里说这条路径没有这个选项，所以没有实际效果），--expert-vram 2.0，每项一次，模型文件已按 Strata 的固定值校验 SHA-256；Q4_K_M 的短提示（33 token）加 300 token 回答的解码 58.9 作主值（Q5_K_M 55.3，Q6_K 53.2）；16.7K 提示：Q4_K_M 预填充 692、解码 34.5（作者猜是 Q4_K_M 先跑、文件缓存是冷的；另一位评论者指出更可能是 Strata 的 int8 专家核没有 Q4_K 的 down 格式，整个提示改走较慢的原生分组核）；22 道检查题三个量化都是 21/22。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：--expert-vram 2.0，其余专家放在内存里，所以数字受内存影响；这一路径默认用 fp32 的对话记忆（作者说这是长提示解码变慢的原因），作者同一天的评论里用 --kv fp16 或 fp8 和不同的 --expert-vram 在 Q5_K_M 上测到更快的数字，那些是另一个量化、另外的设置，没有并入这一行；同一帖里 Qwen3.8-Flash-Next IQ3_S 是 81 到 85（只给了范围，不单独收）；帖子的主要内容是求助怎样在 16GB 显存上调优。",
+    "metric_en": "GitHub issue (2026-12-01, @Vyeche): Niko1221/Strata issue #7570 (Vyeche, submitted 2026-11-30): Ornith-1.5-35B-A3B Q4_K_M, Q5_K_M and Q6_K on an RX 9070 XT compared with the Qwen3.8-Flash-Next IQ3_S the author runs daily; 128K context (262K does not fit), --prefill auto --mtp 2 --vision, with --prompt-cache-spread also passed (the author later says in a comment that this path has no such option, so it had no effect), --expert-vram 2.0, one run each, model files SHA-256 checked against Strata's pins. The Q4_K_M decode with a short prompt (33 tokens) and a 300-token answer of 58.9 is the headline (Q5_K_M 55.3, Q6_K 53.2); on a 16.7K prompt Q4_K_M gives prefill 692 and decode 34.5 (the author guessed Q4_K_M ran first with a cold file cache; another commenter points out it is more likely that Strata's int8 expert kernels have no Q4_K down format, so the whole prompt goes through the slower native grouped kernels); all three quantizations score 21/22 on the 22 checked tasks. Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: --expert-vram 2.0 with the other experts in RAM, so the figures depend on memory; this path defaults to fp32 conversation memory (the author says this is what slows long-prompt decode), and the author's comment the same day measured faster figures on Q5_K_M with --kv fp16 or fp8 and other --expert-vram values, which are a different quantization and other settings and are not merged into this row; the same post gives Qwen3.8-Flash-Next IQ3_S at 81 to 85 (only a range, not taken separately); the main purpose of the post is asking how to tune this on 16GB of VRAM.",
     "tok_s": 58.9,
     "concurrency": "未写",
     "source_note": "GitHub issue，测试者本人；无逐次原始数据",
@@ -120097,8 +120096,8 @@
     "source_level": "宣称",
     "date": "2026-12-01",
     "measured_by": "zephel01_vc",
-    "metric": "X 帖（2026-12-01，@zephel01_vc）：Abyss v1.3.233 一行命令装好 Inkling 2 Mini 3D-Coder（ccore 的 Three.js 微调），Q4_K_M，RTX 5090；一次生成一个 HTML，16,777 token，83 秒，提示是「体素樱花盆景」；生成速度 216 作主值（作者写的数字；16,777 token 除以 83 秒约为 202，两者差别帖子里没解释）。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：只有一次生成，上下文、显存和内存都没写；没有逐次原始数据。",
-    "metric_en": "X post (2026-12-01, @zephel01_vc): Abyss v1.3.233 sets up Inkling 2 Mini 3D-Coder (ccore's Three.js fine-tune) in one command, Q4_K_M, RTX 5090; one generation of a single HTML file, 16,777 tokens in 83 seconds, with the prompt being a voxel cherry-blossom bonsai. The generation speed of 216 is the headline (the author's figure; 16,777 tokens over 83 seconds is about 202, and the post does not explain the gap). Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: a single generation; the context, VRAM and memory are not stated; no per-run raw data.",
+    "metric": "X 帖（2026-12-01，@zephel01_vc）：Abyss v1.3.233 一行命令装好 Inkling 2 Mini 3D-Coder（ccore 的 Three.js 微调），Q4_K_M，RTX 5090；一次生成一个 HTML，16,777 token，83 秒，提示是「体素樱花盆景」；生成速度 216 作主值（作者写的数字；帖子写 16,777 token 用了 83 秒，除下来约 202，那个 83 秒看起来是整个任务的时间，大概包含提示处理，帖子没有分开给出各段时间，所以 216 无法用帖子里的数字复算）。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：只有一次生成，上下文、显存和内存都没写；没有逐次原始数据。",
+    "metric_en": "X post (2026-12-01, @zephel01_vc): Abyss v1.3.233 sets up Inkling 2 Mini 3D-Coder (ccore's Three.js fine-tune) in one command, Q4_K_M, RTX 5090; one generation of a single HTML file, 16,777 tokens in 83 seconds, with the prompt being a voxel cherry-blossom bonsai. The generation speed of 216 is the headline (the author's figure; the post gives 16,777 tokens in 83 seconds, about 202 when divided, and the 83 seconds looks like the time of the whole job and probably includes prompt processing, with the post not splitting the times, so 216 cannot be recomputed from the figures in the post). Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: a single generation; the context, VRAM and memory are not stated; no per-run raw data.",
     "tok_s": 216.0,
     "concurrency": "未写",
     "source_note": "X 帖，测试者本人；无逐次原始数据",
