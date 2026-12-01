@@ -46,9 +46,9 @@
       "source": "https://aliteq.com/dgx-spark-price",
       "status": "verified-secondary",
       "previous": {
-        "price": "$6,950（NVIDIA 商城，缺货）；2025-10 首发 $3,999 → 2026-02 $4,699 → 2026-10 $6,950",
-        "date": "2026-10-11",
-        "source": "https://gpuwerk.com/dgx-spark/price/ · https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622"
+        "price": "$6,950（NVIDIA 商城，4TB，缺货；未变）；同芯片 ASUS Ascent GX10 128GB/1TB $5,999",
+        "date": "2026-11-27",
+        "source": "https://aliteq.com/dgx-spark-price"
       },
       "note": "NVIDIA 商城页面今日对核对机器无法读取（curl 无响应，WebFetch 返回 403），改用 aliteq 12-01 转载页；该页写明 12-01 在 NVIDIA 商城读到 $6,950"
     },
@@ -59,9 +59,9 @@
       "source": "https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/ · https://aliteq.com/dgx-spark-price",
       "status": "verified",
       "previous": {
-        "price": "$4,999 起，10 月 23 日 OEM 发售（NVIDIA 官方）",
-        "date": "2026-10",
-        "source": "https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/"
+        "price": "NVIDIA 官方仍写 $4,999 起（OEM 渠道）；Dell 配置器 64GB 约 $5,751",
+        "date": "2026-11-27",
+        "source": "https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/ · https://aliteq.com/dgx-spark-price"
       },
       "note": "官方博客今日读到；$5,599 和 $5,751 来自 aliteq 12-01 转载页（NVIDIA 商城页面无法读取）"
     },
@@ -96,9 +96,9 @@
       "source": "https://frame.work/products/desktop-diy-amd-aimax300/configuration/new",
       "status": "verified",
       "previous": {
-        "price": "$3,149（缺货）；其他渠道 $3,449",
-        "date": "2026-10",
-        "source": "https://frame.work/products/framework-desktop-mainboard-amd-ryzen-ai-max-300-series"
+        "price": "$3,449（Framework 官方 DIY 版，不含存储，预订）",
+        "date": "2026-11-27",
+        "source": "https://thesiliconindex.com/products/framework-desktop-395-128gb/"
       },
       "note": "frame.work 对核对机器的 curl 返回 403，改用 WebFetch 读取官方配置页：Max 385 32GB $1,269、Max+ 395 64GB $1,959、Max+ 395 128GB $3,449，均标缺货"
     },
@@ -140,7 +140,7 @@
     },
     {
       "item": "NVIDIA CMP 170HX（矿卡，解锁 64GB）",
-      "price": "eBay 成交约 $5,000（14 天 16 笔，常见 $4,584–5,335，含运费，11-29；一周涨 24%）；在售最低挂牌 $3,200",
+      "price": "eBay 成交约 $5,000（gpusold 对 CMP 170HX 混合配置的统计，页面标题 8GB 款；14 天 16 笔，常见 $4,584–5,335，含运费，11-29；一周涨 24%）；在售最低挂牌 $3,200（标题写 10GB “Confirmed Unlock To 40GB” 的一件）",
       "date": "2026-12-01",
       "source": "https://gpusold.com/gpu/cmp-170hx",
       "status": "verified",
@@ -206,9 +206,9 @@
       "source": "https://www.macprices.net/mac-mini/ · https://www.apple.com/shop/buy-mac/mac-mini",
       "status": "verified",
       "previous": {
-        "price": "$1,699 / $2,299 / $2,699（15C/16C，512GB）；18C/20C 64GB 1TB $3,199",
-        "date": "2026-10",
-        "source": "https://www.apple.com/shop/buy-mac/mac-mini/m5-pro-chip-15-core-cpu-16-core-gpu-64gb-memory-2tb-storage · https://hard.bargains/posts/m5-pro-mac-mini-local-ai/"
+        "price": "24GB/512GB MSRP $1,699 未变（Amazon $1,549）；48GB / 64GB 配置未逐一核对",
+        "date": "2026-11-27",
+        "source": "https://www.macprices.net/mac-mini/"
       }
     },
     {
@@ -218,9 +218,9 @@
       "source": "https://www.macprices.net/mac-studio/",
       "status": "verified",
       "previous": {
-        "price": "36GB $2,499（Amazon $2,299）/ 48GB $3,099 / 64GB $3,499 / 128GB $5,099",
-        "date": "2026-10-13",
-        "source": "https://prices.appleinsider.com/mac-studio-m5-max"
+        "price": "36GB/512GB MSRP $2,499 未变（Amazon 黑五 $2,299）；更高内存配置未逐一核对",
+        "date": "2026-11-27",
+        "source": "https://www.macprices.net/mac-studio/"
       }
     },
     {
@@ -250,7 +250,7 @@
     },
     {
       "item": "Mac Studio M3 Ultra（上代，819 GB/s）",
-      "price": "已停产（2026-09-22）。Apple 认证翻新 96GB/1TB $4,329（原价 $5,299，页面显示缺货，未变）；翻新市场 96GB 最低 $4,169（refurb.me，4 个卖家 5 条报价 $4,169–5,450，11-30）；MacPro-LA 二手 $4,999 起（开盒，仅 1 台，11-30；11-26 时 $4,469 起）",
+      "price": "已停产（2026-09-22）。Apple 认证翻新 96GB/1TB $4,329（原价 $5,299，页面显示缺货，未变）；翻新市场 96GB 最低 $4,169（refurb.me，4 个卖家 5 条报价 $4,169–5,450，11-30）；MacPro-LA 二手 $4,999 起（开盒，仅 1 台，11-30）",
       "date": "2026-12-01",
       "source": "https://www.apple.com/shop/product/fu973ll/a · https://www.refurb.me/refurbished/mac-studio/sku/MU963-27C · https://macpro-la.com/pages/used-mac-studio-m3-ultra-price",
       "status": "verified",
@@ -276,14 +276,14 @@
     },
     {
       "item": "NVIDIA RTX PRO 6000 Blackwell 96GB（新）",
-      "price": "Workstation Edition 在售最低 $16,500（PNY，rtx.live，6 款中 4 款有货）",
+      "price": "新品店家自营最低 $14,900（PNY Workstation OEM 款，Micro Center，rtx.live 价格趋势段，11-30；30 天低点 $14,700，11-23）；同页规格头仍写最低 $16,500（PNY），NVIDIA OEM 款 $16,800；6 款中 4 款有货",
       "date": "2026-12-01",
       "source": "https://rtx.live/gpus/rtx-pro-6000-blackwell-workstation-edition",
       "status": "verified",
       "previous": {
-        "price": "$15,999 最低追踪报价；B&H Workstation $17,999.99 / Max-Q $17,499；Newegg Max-Q $16,499.99；12 个月中位 $10,458",
-        "date": "2026-10-13/14",
-        "source": "https://gpuprix.com/us/gpus/rtx-pro-6000-blackwell · https://www.bhphotovideo.com/c/product/1895402-REG/nvidia_900_5g144_2200_000_rtx_pro_6000_blackwell.html · https://www.newegg.com/p/pl?d=rtx+pro+6000+blackwell+max+q"
+        "price": "Workstation Edition 在售最低 $16,500（PNY，rtx.live，6 款中 5 款有货）",
+        "date": "2026-11-27",
+        "source": "https://rtx.live/gpus/rtx-pro-6000-blackwell-workstation-edition"
       }
     },
     {
@@ -317,9 +317,9 @@
       "source": "https://buyaigear.com/boxes",
       "status": "verified",
       "previous": {
-        "price": "1TB 版 $5,999.99（Newegg 自营，缺货）；4TB 版 CDW $7,999.99，Aftershock $8,699",
-        "date": "2026-10-14",
-        "source": "https://www.newegg.com/gigabyte-atagb10-9002-thin-client/p/N82E16859252049 · https://www.cdw.com/product/gigabyte-ai-top-atom-compact-pc-ai-pc-gb10-grace-blackwell-superchip/9096513"
+        "price": "$7,279.99（eBay，4TB）",
+        "date": "2026-11-27",
+        "source": "https://buyaigear.com/boxes"
       }
     },
     {
@@ -329,9 +329,9 @@
       "source": "https://prices.appleinsider.com/product/macbook-pro-14-inch-m5-pro/Z1ML00051",
       "status": "verified",
       "previous": {
-        "price": "Apple $3,699；经销商低至 $3,519",
-        "date": "2026-10-13",
-        "source": "https://prices.appleinsider.com/macbook-pro-14-inch-m5-pro"
+        "price": "Apple $3,699（未变）",
+        "date": "2026-11-27",
+        "source": "https://prices.appleinsider.com/product/macbook-pro-14-inch-m5-pro/Z1ML00051"
       }
     },
     {
