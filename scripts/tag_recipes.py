@@ -18,6 +18,8 @@ FAMILIES = [
     (r'\bHy4', 'Hy4'),
     # Reached 10 rows under 'Other' (2026-11-30 audit).
     (r'ERNIE', 'ERNIE'), (r'\bMuse', 'Muse'),
+    # Reached 10 rows under 'Other' (2026-12-01 audit).
+    (r'\bHy-(?:MT|Memory)', 'Hy'),
 ]
 QUANT = [
     ('1bit', r'1-bit|\b1bit|\bI?Q1_'),
@@ -58,6 +60,7 @@ def tags(r):
     # A page that says the MTP switch was off is not an MTP/speculative run, even when the model name has MTPLX in it.
     mtp_off = bool(re.search(r'MTP(?:/DFlash)?\s*开关为关', metric))
     mq_spec = re.sub(r'MTP\w*', '', mq) if mtp_off else mq
+    metric_for_spec = re.sub(r'--draft\s+off', '', metric_for_spec, flags=re.I)
     allf = ' '.join(filter(None, [mq_spec, r['engine'], r.get('engine_note'), metric_for_spec]))
     allf = re.sub(r'MTP(?:/DFlash)?\s*开关为关|MTP\s*(关|off)|无投机|无草稿(模型)?|不开 MTP|无 ?(?:MTP|DFlash)(?:/(?:MTP|DFlash))*', '', allf, flags=re.I)
     # Quant tags describe the weights: ignore KV-cache dtypes and the source precision of a conversion.
@@ -77,6 +80,7 @@ def tags(r):
     if re.search(r'Abliterated|去拒答', r['model'], re.I): t.append('abliterated')
     # Firmware/driver unlock on a stock GPU (not a hardware mod, e.g. not a memory-changed CMP 170HX).
     unl = ' '.join(str(r.get(k) or '') for k in ('hardware', 'source_note', 'metric', 'quant'))
+    unl = re.sub(r'没有装\s*gpu-unlock|未装\s*gpu-unlock', '', unl, flags=re.I)
     if re.search(GPU_UNLOCK, unl, re.I): t.append('gpu-unlock')
     return t
 def apply(recipes):
