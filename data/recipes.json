@@ -42936,8 +42936,8 @@
     "source_level": "宣称",
     "date": "2026-12-02",
     "measured_by": "Niko1221",
-    "metric": "GitHub release（2026-12-02，@Niko1221（引擎方））：Strata 0.2.24 的 release 说明（引擎 strata-inkling 0.1.72，CUDA 13 包）：一个请求，0.2.23 包和 0.2.24 包在同一张卡、同样提示、默认设置下交替运行；RTX 5070 12GB（Windows），SQ-20 v2，不开草稿模型；prose 提示的解码 67.3 作主值（0.2.23 为 68.0）；4K 文档提示 46.3（0.2.23 为 37.5，新默认的 FP8 KV 带来的提升）。同时处理的请求数为 1（release 写一个请求）。没有逐次原始数据，记为宣称。限定：release 说明只给汇总数字，没写上下文、提示内容和主机配置；量化从旧行的 SQ-10 换成了 SQ-20 v2，同一张卡同一个引擎，按规则 8 更新这一行；作者是引擎作者。 按规则 8 记在同一行的旧值（原行，2026-11-24 的 https://github.com/Niko1221/Strata/releases/tag/v0.2.21 ）：Strata 0.2.21 发布说明（引擎 0.1.67）：RTX 5070 12GB 上 SQ-10 解码 68（0.2.20 为 12.5）。发布说明只给这一个数字，没写提示长度、上下文、同时处理的请求数和测试方法，也没写专家是否全部在显存里。同一发布说明的 RTX 3060 Ti 8GB SQ-10 43 必然有专家放在内存，内存大小未写，不收。Strata 作者公布的数字按 2026-11-25 规则算官方，但驻留和测试条件没写，按 2026-11-26 规则记为宣称；无逐次原始数据。",
-    "metric_en": "GitHub release (2026-12-02, @Niko1221 (engine team)): The Strata 0.2.24 release notes (engine strata-inkling 0.1.72, CUDA 13 package): one request, the 0.2.23 and 0.2.24 packages alternated on the same card with the same prompts and default settings; RTX 5070 12GB (Windows), SQ-20 v2, drafter off. The decode on the prose prompt, 67.3, is the headline (0.2.23 had 68.0); the 4K-token document prompt gives 46.3 (0.2.23 had 37.5, a gain from the new default FP8 KV). Number of simultaneous requests is 1 (the release says one request). No per-run raw data, so this is a claim. Qualification: the release notes give only summary numbers and do not state the context, prompt content or host setup; the quantization changed from SQ-10 on the old row to SQ-20 v2, on the same card and the same engine, so the row is updated under rule 8; the author is the engine author. Older values kept on this row under rule 8 (the original row, of 2026-11-24, https://github.com/Niko1221/Strata/releases/tag/v0.2.21 ): Strata 0.2.21 release notes (engines 0.1.67): SQ-10 decodes at 68 on the RTX 5070 12GB (12.5 on 0.2.20). The notes give only this figure, with no prompt length, context, number of simultaneous requests or method, and do not say whether every expert is in VRAM. The RTX 3060 Ti 8GB SQ-10 figure of 43 in the same notes must keep experts in RAM, and the RAM size is not stated, so it is not added. Figures from the Strata author count as official under the 2026-11-25 rule, but residency and test conditions are not stated, so under the 2026-11-26 rule this is a claim; no per-run raw data.",
+    "metric": "GitHub release（2026-12-02，@Niko1221（引擎方））：Strata 0.2.24 的 release 说明（引擎 strata-inkling 0.1.72）：一个请求，0.2.23 包和 0.2.24 包在同一张卡、同样提示、默认设置下交替运行；RTX 5070 12GB（Windows），SQ-20 v2，没有加辅助解码模型；prose 提示的解码 67.3 作主值（0.2.23 为 68.0）；4K 文档提示 46.3（0.2.23 为 37.5，新默认的 FP8 KV 带来的提升）。同时处理的请求数为 1（release 写一个请求）。没有逐次原始数据，记为宣称。限定：release 说明只给汇总数字，没写上下文、提示内容和主机配置；量化从旧行的 SQ-10 换成了 SQ-20 v2，同一张卡同一个引擎，按规则 8 更新这一行；作者是引擎作者。 按规则 8 记在同一行的旧值（原行，2026-11-24 的 https://github.com/Niko1221/Strata/releases/tag/v0.2.21 ）：Strata 0.2.21 发布说明（引擎 0.1.67）：RTX 5070 12GB 上 SQ-10 解码 68（0.2.20 为 12.5）。发布说明只给这一个数字，没写提示长度、上下文、同时处理的请求数和测试方法，也没写专家是否全部在显存里。同一发布说明的 RTX 3060 Ti 8GB SQ-10 43 必然有专家放在内存，内存大小未写，不收。Strata 作者公布的数字按 2026-11-25 规则算官方，但驻留和测试条件没写，按 2026-11-26 规则记为宣称；无逐次原始数据。",
+    "metric_en": "GitHub release (2026-12-02, @Niko1221 (engine team)): The Strata 0.2.24 release notes (engine strata-inkling 0.1.72): one request, the 0.2.23 and 0.2.24 packages alternated on the same card with the same prompts and default settings; RTX 5070 12GB (Windows), SQ-20 v2, drafter off. The decode on the prose prompt, 67.3, is the headline (0.2.23 had 68.0); the 4K-token document prompt gives 46.3 (0.2.23 had 37.5, a gain from the new default FP8 KV). Number of simultaneous requests is 1 (the release says one request). No per-run raw data, so this is a claim. Qualification: the release notes give only summary numbers and do not state the context, prompt content or host setup; the quantization changed from SQ-10 on the old row to SQ-20 v2, on the same card and the same engine, so the row is updated under rule 8; the author is the engine author. Older values kept on this row under rule 8 (the original row, of 2026-11-24, https://github.com/Niko1221/Strata/releases/tag/v0.2.21 ): Strata 0.2.21 release notes (engines 0.1.67): SQ-10 decodes at 68 on the RTX 5070 12GB (12.5 on 0.2.20). The notes give only this figure, with no prompt length, context, number of simultaneous requests or method, and do not say whether every expert is in VRAM. The RTX 3060 Ti 8GB SQ-10 figure of 43 in the same notes must keep experts in RAM, and the RAM size is not stated, so it is not added. Figures from the Strata author count as official under the 2026-11-25 rule, but residency and test conditions are not stated, so under the 2026-11-26 rule this is a claim; no per-run raw data.",
     "tok_s": 67.3,
     "concurrency": "单流",
     "source_note": "Strata 引擎作者的发布说明；测试条件不全",
@@ -42947,12 +42947,11 @@
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
       "source_note": "Release notes by the Strata engine author; test conditions incomplete",
-      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72, CUDA 13)"
+      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72)"
     },
     "model_family": "Inkling",
     "tags": [
-      "MoE",
-      "speculative"
+      "MoE"
     ],
     "source_id": "src-49cdd74b2e"
   },
@@ -98149,8 +98148,8 @@
     "source_level": "宣称",
     "date": "2026-12-02",
     "measured_by": "cglab-public",
-    "metric": "GitHub release（2026-12-02，@cglab-public（引擎方））：warpgrid v0.4.7 的 release 说明（macOS arm64 预编译包，M5 Max，128 GiB 统一内存，Metal 4）：原始 T=1 解码，不开投机；解码 87.5 作主值（v0.4.5 为 66.2，release 写提高 32.2%）；同一份说明里 DFlash 2 的采样口径（T=0.60）解码 109.9，与 v0.4.5 相同；4K 预填充 2,719.2、128K 预填充 1,368.8。v0.4.8 的 release（2026-12-02）重复同一个 87.5，并给出 4K 预填充 3,124.9、DFlash 2 k=7 的 canary 提示解码 164.34。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：主值的口径从旧行的 DFlash 2 采样解码换成了原始 T=1 解码，不能直接说比旧值快了多少；release 说明没写量化、上下文、提示内容和运行次数；作者是引擎作者，给的是汇总数字。 按规则 8 记在同一行的旧值（原行，2026-12-01 的 https://github.com/cglab-public/warpgrid/releases/tag/v0.4.1 ）：GitHub release（2026-12-01，@cglab-public（引擎方））：warpgrid v0.4.1 的 release 说明（macOS arm64 预编译包，release 附的 SHA256SUMS 校验的是安装包，不是测速记录）：DFlash 2 k=7，temperature 0.60、top_p 0.95 的采样口径；采样口径的解码 68.1 作主值（v0.4.0 为 64.1）；同一份 release 里同机的另外两个数：不开投机的原始解码（T=1）55.33，DFlash 2 k=7 的 canary 提示解码 153.40（单条测试提示，贪心）；4K 预填充 2,244.3、8K 预填充 2,283.7（分块 2048）。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：release 说明没写量化、上下文、内存大小、提示内容和运行次数；作者是引擎作者，给的是汇总数字。",
-    "metric_en": "GitHub release (2026-12-02, @cglab-public (engine team)): The warpgrid v0.4.7 release notes (prebuilt macOS arm64 package, M5 Max, 128 GiB unified memory, Metal 4): raw T=1 decode with no speculation. The decode of 87.5 is the headline (v0.4.5 had 66.2, which the release calls a 32.2% gain); in the same notes the sampled DFlash 2 decode (T=0.60) is 109.9, the same as v0.4.5; 4K prefill is 2,719.2 and 128K prefill 1,368.8. The v0.4.8 release (2026-12-02) repeats the same 87.5 and gives a 4K prefill of 3,124.9 and a canary-prompt decode with DFlash 2 k=7 of 164.34. Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: the basis of the headline changed from the sampled DFlash 2 decode on the old row to raw T=1 decode, so it cannot be read directly as a speedup over the old value; the release notes do not state the quantization, context, prompt content or run count; the author is the engine author and gives summary numbers. Older values kept on this row under rule 8 (the original row, of 2026-12-01, https://github.com/cglab-public/warpgrid/releases/tag/v0.4.1 ): GitHub release (2026-12-01, @cglab-public (engine team)): The warpgrid v0.4.1 release notes (prebuilt macOS arm64 package; the SHA256SUMS in the release checks the installer package, not the speed runs): DFlash 2 k=7, sampled at temperature 0.60 and top_p 0.95. The sampled-mode decode of 68.1 is the headline (v0.4.0 had 64.1); the same release gives two more figures on the same machine: raw decode without speculation (T=1) 55.33, and decode on the canary prompt with DFlash 2 k=7 of 153.40 (one test prompt, greedy); 4K prefill 2,244.3 and 8K prefill 2,283.7 (chunk 2048). Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: the release notes do not state the quantization, context, memory size, prompt content or run count; the author is the engine author and gives summary numbers.",
+    "metric": "GitHub release（2026-12-02，@cglab-public（引擎方））：warpgrid v0.4.7 的 release 说明（macOS arm64 预编译包，M5 Max，128 GiB 统一内存，Metal 4）：原始 T=1 解码，不加速解码；解码 87.5 作主值（v0.4.5 为 66.2，release 写提高 32.2%）；4K 预填充 2,719.2、128K 预填充 1,368.8。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：主值的口径从旧行的加速解码（采样口径）换成了原始 T=1 解码，不能直接说比旧值快了多少；同一份说明里加速解码的采样口径（T=0.60）解码是 109.9，与 v0.4.5 相同；v0.4.8 的 release（2026-12-02）重复同一个 87.5，并给出 4K 预填充 3,124.9 和 canary 提示的加速解码 164.34；release 说明没写量化、上下文、提示内容和运行次数；作者是引擎作者，给的是汇总数字。 按规则 8 记在同一行的旧值（原行，2026-12-01 的 https://github.com/cglab-public/warpgrid/releases/tag/v0.4.1 ）：GitHub release（2026-12-01，@cglab-public（引擎方））：warpgrid v0.4.1 的 release 说明（macOS arm64 预编译包，release 附的 SHA256SUMS 校验的是安装包，不是测速记录）：DFlash 2 k=7，temperature 0.60、top_p 0.95 的采样口径；采样口径的解码 68.1 作主值（v0.4.0 为 64.1）；同一份 release 里同机的另外两个数：不开投机的原始解码（T=1）55.33，DFlash 2 k=7 的 canary 提示解码 153.40（单条测试提示，贪心）；4K 预填充 2,244.3、8K 预填充 2,283.7（分块 2048）。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：release 说明没写量化、上下文、内存大小、提示内容和运行次数；作者是引擎作者，给的是汇总数字。",
+    "metric_en": "GitHub release (2026-12-02, @cglab-public (engine team)): The warpgrid v0.4.7 release notes (prebuilt macOS arm64 package, M5 Max, 128 GiB unified memory, Metal 4): raw T=1 decode with no speculation. The decode of 87.5 is the headline (v0.4.5 had 66.2, which the release calls a 32.2% gain); 4K prefill is 2,719.2 and 128K prefill 1,368.8. Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: the basis of the headline changed from the sampled speculative decode on the old row to raw T=1 decode, so it cannot be read directly as a speedup over the old value; in the same notes the sampled DFlash 2 decode (T=0.60) is 109.9, the same as v0.4.5; the v0.4.8 release (2026-12-02) repeats the same 87.5 and gives a 4K prefill of 3,124.9 and a canary-prompt decode with DFlash 2 k=7 of 164.34; the release notes do not state the quantization, context, prompt content or run count; the author is the engine author and gives summary numbers. Older values kept on this row under rule 8 (the original row, of 2026-12-01, https://github.com/cglab-public/warpgrid/releases/tag/v0.4.1 ): GitHub release (2026-12-01, @cglab-public (engine team)): The warpgrid v0.4.1 release notes (prebuilt macOS arm64 package; the SHA256SUMS in the release checks the installer package, not the speed runs): DFlash 2 k=7, sampled at temperature 0.60 and top_p 0.95. The sampled-mode decode of 68.1 is the headline (v0.4.0 had 64.1); the same release gives two more figures on the same machine: raw decode without speculation (T=1) 55.33, and decode on the canary prompt with DFlash 2 k=7 of 153.40 (one test prompt, greedy); 4K prefill 2,244.3 and 8K prefill 2,283.7 (chunk 2048). Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: the release notes do not state the quantization, context, memory size, prompt content or run count; the author is the engine author and gives summary numbers.",
     "tok_s": 87.5,
     "concurrency": "未写",
     "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据；无逐次原始数据",
@@ -98163,9 +98162,7 @@
       "engine_note": "warpgrid v0.4.7 (prebuilt macos-arm64)"
     },
     "model_family": "Inkling",
-    "tags": [
-      "speculative"
-    ],
+    "tags": [],
     "source_id": "src-7eb1d7c30d"
   },
   {
@@ -98830,7 +98827,7 @@
     "id": "comm-1909",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
-    "quant": "GSQ-RCO IQ3_XXS；KV int8（32K resident）",
+    "quant": "GSQ-RCO IQ3_XXS；KV int8（196,608 resident）",
     "engine": "PolyStrata",
     "hardware": "Ryzen AI 9 HX 470（Radeon 890M 核显，Linux；显存分配 48 GiB，系统可见内存 15.3 GiB）",
     "hardware_family": "AMD",
@@ -98842,13 +98839,13 @@
     "source_level": "宣称",
     "date": "2026-12-02",
     "measured_by": "AndruPol",
-    "metric": "GitHub issue（2026-12-02，@AndruPol）：simplexai-labs/PolyStrata 的 issue #413（AndruPol，2026-12-02，同一台机器、同一个版本）：用 tools/strata_bench.py（suite 1，每项 3 次，取中位数和范围）测 PolyStrata 0.1.66，hip 后端，安装自带配置不改，--spec 4，--mtp rt，关思考，temperature 0，并行槽位 1，上下文 196,608；短对话解码中位数 20.7（范围 18.0 到 34.4）作主值。同时处理的请求数为 1（issue 写并行槽位 1）。限定：只测速度，没测正确性；背景负载没记录；PolyStrata 不是 git 检出，提交号未知；这次的数和 issue #404 相同，范围略有不同。没有逐次原始数据，记为宣称。 按规则 8 记在同一行的旧值（原行，2026-12-01 的 https://github.com/simplexai-labs/PolyStrata/issues/404 ）：GitHub issue（2026-12-01，@AndruPol）：simplexai-labs/PolyStrata 的 issue #404（AndruPol，2026-12-01）：用 tools/strata_bench.py（suite 1，每项 3 次，取中位数和范围）测 PolyStrata 0.1.66，hip 后端，安装自带配置不改，--spec 4，--mtp rt，关思考，temperature 0；短对话解码中位数 20.7（范围 19.3 到 35.2）作主值。同时处理的请求数未写。issue 附有 results.json，没有目录哈希，记为宣称。限定：issue 附有 results.json，没有目录哈希；只测速度，没测正确性；背景负载没记录；PolyStrata 不是 git 检出，提交号未知。",
-    "metric_en": "GitHub issue (2026-12-02, @AndruPol): simplexai-labs/PolyStrata issue #413 (AndruPol, 2026-12-02, the same machine and the same version): PolyStrata 0.1.66 measured with tools/strata_bench.py (suite 1, 3 runs per test, medians with ranges), hip backend, the install's own configuration unchanged, --spec 4, --mtp rt, thinking off, temperature 0, parallel slots 1, context 196,608. The short-chat decode median of 20.7 (range 18.0 to 34.4) is the headline. Number of simultaneous requests is 1 (the issue says parallel slots 1). Qualification: speed only with no correctness check; background load not recorded; PolyStrata is not a git checkout so the commit is unknown; the median equals that of issue #404 and the range differs slightly. No per-run raw data, so this is a claim. Older values kept on this row under rule 8 (the original row, of 2026-12-01, https://github.com/simplexai-labs/PolyStrata/issues/404 ): GitHub issue (2026-12-01, @AndruPol): simplexai-labs/PolyStrata issue #404 (AndruPol, 2026-12-01): PolyStrata 0.1.66 measured with tools/strata_bench.py (suite 1, 3 runs per test, medians with ranges), hip backend, the install's own configuration unchanged, --spec 4, --mtp rt, thinking off, temperature 0. The short-chat decode median of 20.7 (range 19.3 to 35.2) is the headline. Number of simultaneous requests not stated. The issue attaches results.json with no directory hash, so this is a claim. Qualification: the issue attaches results.json with no directory hash; speed only with no correctness check; background load not recorded; PolyStrata is not a git checkout so the commit is unknown.",
+    "metric": "GitHub issue（2026-12-02，@AndruPol）：simplexai-labs/PolyStrata 的 issue #413（AndruPol，2026-12-02，同一台机器、同一个版本）：用 tools/strata_bench.py（suite 1，每项 3 次，取中位数和范围）测 PolyStrata 0.1.66，hip 后端，安装自带配置不改，--spec 4，--mtp rt，关思考，temperature 0，并行槽位 1，上下文 196,608；短对话解码中位数 20.7（范围 18.0 到 34.4）作主值。同时处理的请求数为 1（issue 写并行槽位 1）。issue 附有 results.json，没有目录哈希，记为宣称。限定：只测速度，没测正确性；背景负载没记录；PolyStrata 不是 git 检出，提交号未知；这次的中位数和 issue #404 相同，范围略有不同。 按规则 8 记在同一行的旧值（原行，2026-12-01 的 https://github.com/simplexai-labs/PolyStrata/issues/404 ）：GitHub issue（2026-12-01，@AndruPol）：simplexai-labs/PolyStrata 的 issue #404（AndruPol，2026-12-01）：用 tools/strata_bench.py（suite 1，每项 3 次，取中位数和范围）测 PolyStrata 0.1.66，hip 后端，安装自带配置不改，--spec 4，--mtp rt，关思考，temperature 0；短对话解码中位数 20.7（范围 19.3 到 35.2）作主值。同时处理的请求数未写。issue 附有 results.json，没有目录哈希，记为宣称。限定：issue 附有 results.json，没有目录哈希；只测速度，没测正确性；背景负载没记录；PolyStrata 不是 git 检出，提交号未知。",
+    "metric_en": "GitHub issue (2026-12-02, @AndruPol): simplexai-labs/PolyStrata issue #413 (AndruPol, 2026-12-02, the same machine and the same version): PolyStrata 0.1.66 measured with tools/strata_bench.py (suite 1, 3 runs per test, medians with ranges), hip backend, the install's own configuration unchanged, --spec 4, --mtp rt, thinking off, temperature 0, parallel slots 1, context 196,608. The short-chat decode median of 20.7 (range 18.0 to 34.4) is the headline. Number of simultaneous requests is 1 (the issue says parallel slots 1). The issue attaches results.json with no directory hash, so this is a claim. Qualification: speed only with no correctness check; background load not recorded; PolyStrata is not a git checkout so the commit is unknown; the median equals that of issue #404 and the range differs slightly. Older values kept on this row under rule 8 (the original row, of 2026-12-01, https://github.com/simplexai-labs/PolyStrata/issues/404 ): GitHub issue (2026-12-01, @AndruPol): simplexai-labs/PolyStrata issue #404 (AndruPol, 2026-12-01): PolyStrata 0.1.66 measured with tools/strata_bench.py (suite 1, 3 runs per test, medians with ranges), hip backend, the install's own configuration unchanged, --spec 4, --mtp rt, thinking off, temperature 0. The short-chat decode median of 20.7 (range 19.3 to 35.2) is the headline. Number of simultaneous requests not stated. The issue attaches results.json with no directory hash, so this is a claim. Qualification: the issue attaches results.json with no directory hash; speed only with no correctness check; background load not recorded; PolyStrata is not a git checkout so the commit is unknown.",
     "tok_s": 20.7,
     "concurrency": "单流",
     "source_note": "GitHub issue，测试者本人；无逐次原始数据",
     "en": {
-      "quant": "GSQ-RCO IQ3_XXS; KV int8 (32K resident)",
+      "quant": "GSQ-RCO IQ3_XXS; KV int8 (196,608 resident)",
       "hardware": "Ryzen AI 9 HX 470 (Radeon 890M iGPU, Linux; 48 GiB VRAM allocation, 15.3 GiB system-visible RAM)",
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
@@ -120416,7 +120413,7 @@
     "source_level": "宣称",
     "date": "2026-12-02",
     "measured_by": "FeliksMaks",
-    "metric": "GitHub release（2026-12-02，@FeliksMaks（引擎方））：MayaInk-AMD v1.5.2 的 release 说明（gfx1100）：普通贪心解码，不开草稿模型；解码 101.3 作主值（v1.5.1 为 100.4）。同时处理的请求数未写。release 说明没有逐次原始数据，记为宣称。限定：release 说明没写上下文、主机 CPU 和内存；作者是引擎作者。",
+    "metric": "GitHub release（2026-12-02，@FeliksMaks（引擎方））：MayaInk-AMD v1.5.2 的 release 说明（gfx1100）：普通贪心解码，不加速解码；解码 101.3 作主值（v1.5.1 为 100.4）。同时处理的请求数未写。release 说明没有逐次原始数据，记为宣称。限定：release 说明没写上下文、主机 CPU 和内存；作者是引擎作者。",
     "metric_en": "GitHub release (2026-12-02, @FeliksMaks (engine team)): The MayaInk-AMD v1.5.2 release notes (gfx1100): plain greedy decode without a drafter. The decode of 101.3 is the headline (v1.5.1 had 100.4). Number of simultaneous requests not stated. The release notes carry no per-run raw data, so this is a claim. Qualification: the release notes do not state the context or the host CPU and RAM; the author is the engine author.",
     "tok_s": 101.3,
     "concurrency": "未写",
@@ -120431,8 +120428,7 @@
     },
     "model_family": "Inkling",
     "tags": [
-      "3bit",
-      "speculative"
+      "3bit"
     ],
     "source_id": "src-d03fba1a41"
   },
@@ -120573,7 +120569,7 @@
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
       "source_note": "GitHub release page by the engine team; no per-run raw data; no per-run raw data",
-      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72, CUDA 13)"
+      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72)"
     },
     "model_family": "Inkling",
     "tags": [],
@@ -120606,7 +120602,7 @@
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
       "source_note": "GitHub release page by the engine team; no per-run raw data; no per-run raw data",
-      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72, CUDA 13)"
+      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72)"
     },
     "model_family": "Inkling",
     "tags": [],
@@ -120639,7 +120635,7 @@
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
       "source_note": "GitHub release page by the engine team; no per-run raw data; no per-run raw data",
-      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72, CUDA 13)"
+      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72)"
     },
     "model_family": "Inkling",
     "tags": [],
@@ -120672,7 +120668,7 @@
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
       "source_note": "GitHub release page by the engine team; no per-run raw data; no per-run raw data",
-      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72, CUDA 13)"
+      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72)"
     },
     "model_family": "Inkling",
     "tags": [],
@@ -120705,7 +120701,7 @@
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
       "source_note": "GitHub release page by the engine team; no per-run raw data; no per-run raw data",
-      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72, CUDA 13)"
+      "engine_note": "Strata 0.2.24 package (engine strata-inkling 0.1.72)"
     },
     "model_family": "Inkling",
     "tags": [],
@@ -120738,7 +120734,7 @@
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
       "source_note": "GitHub release page by the engine team; no per-run raw data; no per-run raw data",
-      "engine_note": "Strata 0.2.24 package (engine 0.1.72, CUDA 13, MTP 4)"
+      "engine_note": "Strata 0.2.24 package (engine 0.1.72, MTP 4)"
     },
     "model_family": "Qwen",
     "tags": [
@@ -120799,8 +120795,8 @@
     "source_level": "宣称",
     "date": "2026-12-02",
     "measured_by": "danexpo",
-    "metric": "GitHub issue（2026-12-02，@danexpo）：mw00/project-maya 的 issue #1481（2026-12-02 提交，按 issue 模板填写）：Maya v1.1.90（aad6b12c），intel 后端加 oneMKL，--bench，上下文 65,536（FP8 KV），贪心，关思考，没有草稿模型；原生 Linux 上需要设置 UR_L0_ENABLE_RELAXED_ALLOCATION_LIMITS=1、NEOReadDebugKeys=1 和 EnableDirectSubmission=1 这几个环境变量才能加载；3 次 256 token 回答的中位解码 17.8 作主值（范围 17.7 到 17.9）；预填充 2K 中位 441、8K 中位 389。同时处理的请求数未写。issue 里没有逐次原始数据文件，记为宣称。限定：只有 3 次回答；设备是 A770，不是引擎方测过的 B580。",
-    "metric_en": "GitHub issue (2026-12-02, @danexpo): mw00/project-maya issue #1481 (opened 2026-12-02, filled in on the issue template): Maya v1.1.90 (aad6b12c), intel backend with oneMKL, --bench, 65,536 context (FP8 KV), greedy, thinking off, no drafter; on native Linux it needs the environment variables UR_L0_ENABLE_RELAXED_ALLOCATION_LIMITS=1, NEOReadDebugKeys=1 and EnableDirectSubmission=1 to load. The median decode over 3 answers of 256 tokens, 17.8, is the headline (range 17.7 to 17.9); prefill is a median of 441 at 2K and 389 at 8K. Number of simultaneous requests not stated. The issue carries no per-run raw data file, so this is a claim. Qualification: only 3 answers; the device is an A770 rather than the B580 the engine team tested.",
+    "metric": "GitHub issue（2026-12-02，@danexpo）：mw00/project-maya 的 issue #1481（2026-12-02 提交，按 issue 模板填写）：Maya v1.1.90（aad6b12c），intel 后端加 oneMKL，--bench，上下文 65,536（FP8 KV），贪心，关思考，没有加速解码；原生 Linux 上，issue 写 UR_L0_ENABLE_RELAXED_ALLOCATION_LIMITS=1 用来解除单次分配 4 GiB 的上限（否则加载时显存不足），NEOReadDebugKeys=1 和 EnableDirectSubmission=1 用来降低 i915 上的内核提交开销（作者写解码从约 2.0 提高到 17.8）；3 次 256 token 回答的中位解码 17.8 作主值（范围 17.7 到 17.9）；预填充 2K 中位 441、8K 中位 389。同时处理的请求数未写。issue 里没有逐次原始数据文件，记为宣称。限定：只有 3 次回答；设备是 A770，不是引擎方测过的 B580。",
+    "metric_en": "GitHub issue (2026-12-02, @danexpo): mw00/project-maya issue #1481 (opened 2026-12-02, filled in on the issue template): Maya v1.1.90 (aad6b12c), intel backend with oneMKL, --bench, 65,536 context (FP8 KV), greedy, thinking off, no speculative decoding; on native Linux the issue says UR_L0_ENABLE_RELAXED_ALLOCATION_LIMITS=1 lifts the 4 GiB single-allocation cap (the load otherwise runs out of memory) and NEOReadDebugKeys=1 with EnableDirectSubmission=1 cuts the kernel submission overhead on i915 (the author says decode rose from about 2.0 to 17.8). The median decode over 3 answers of 256 tokens, 17.8, is the headline (range 17.7 to 17.9); prefill is a median of 441 at 2K and 389 at 8K. Number of simultaneous requests not stated. The issue carries no per-run raw data file, so this is a claim. Qualification: only 3 answers; the device is an A770 rather than the B580 the engine team tested.",
     "tok_s": 17.8,
     "concurrency": "未写",
     "source_note": "GitHub issue，测试者本人；无逐次原始数据",
@@ -120815,8 +120811,7 @@
     },
     "model_family": "Inkling",
     "tags": [
-      "4bit",
-      "speculative"
+      "4bit"
     ],
     "source_id": "src-d771dfa677"
   },
@@ -120874,8 +120869,8 @@
     "source_level": "宣称",
     "date": "2026-12-02",
     "measured_by": "budkovsky",
-    "metric": "GitHub issue（2026-12-02，@budkovsky）：itstxl/arcangel 的 issue #13（2026-12-02 提交）：ArcAngel v1.1.0，单张 B70，ARCANGEL_CTX=524288，ARCANGEL_KV_BITS=8，ARCANGEL_SPEC=copy，DFlash 2 草稿模型，temperature 0.6，没有设 TP 和卸载；code 提示输出 1,200 token，两次会话的中位解码 104.9 作主值；short 提示输出 400 token 为 76.4；7,669 token 提示的预填充 1,216。同一份 issue 里还有双卡 TP=2 的实验性数据，没有收。同时处理的请求数未写。issue 里没有逐次原始数据文件，记为宣称。限定：报告由 Qwen 3.8 Flash Next 起草（issue 里有声明）；只有两次会话。",
-    "metric_en": "GitHub issue (2026-12-02, @budkovsky): itstxl/arcangel issue #13 (opened 2026-12-02): ArcAngel v1.1.0, a single B70, ARCANGEL_CTX=524288, ARCANGEL_KV_BITS=8, ARCANGEL_SPEC=copy, DFlash 2 drafter, temperature 0.6, no TP and no offload set. The median decode over two sessions on the code prompt with 1,200 output tokens, 104.9, is the headline; the short prompt with 400 output tokens gives 76.4; prefill on a 7,669-token prompt is 1,216. The same issue also has experimental two-card TP=2 data, which is not added. Number of simultaneous requests not stated. The issue carries no per-run raw data file, so this is a claim. Qualification: the report was drafted with Qwen 3.8 Flash Next (the issue says so); only two sessions.",
+    "metric": "GitHub issue（2026-12-02，@budkovsky）：itstxl/arcangel 的 issue #13（2026-12-02 提交）：ArcAngel v1.1.0，单张 B70，ARCANGEL_CTX=524288，ARCANGEL_KV_BITS=8，ARCANGEL_SPEC=copy，DFlash 2 草稿模型，temperature 0.6，没有设多卡并行，issue 把这个配置称为全部在显存里的配方；code 提示输出 1,200 token，两次会话的中位解码 104.9 作主值；short 提示输出 400 token 为 76.4；7,669 token 提示的预填充 1,216。同一份 issue 里还有双卡 TP=2 的实验性数据，没有收。同时处理的请求数未写。issue 里没有逐次原始数据文件，记为宣称。限定：报告由 Qwen 3.8 Flash Next 起草（issue 里有声明）；只有两次会话。",
+    "metric_en": "GitHub issue (2026-12-02, @budkovsky): itstxl/arcangel issue #13 (opened 2026-12-02): ArcAngel v1.1.0, a single B70, ARCANGEL_CTX=524288, ARCANGEL_KV_BITS=8, ARCANGEL_SPEC=copy, DFlash 2 drafter, temperature 0.6, no multi-card parallelism set, and the issue calls this configuration a full-VRAM recipe. The median decode over two sessions on the code prompt with 1,200 output tokens, 104.9, is the headline; the short prompt with 400 output tokens gives 76.4; prefill on a 7,669-token prompt is 1,216. The same issue also has experimental two-card TP=2 data, which is not added. Number of simultaneous requests not stated. The issue carries no per-run raw data file, so this is a claim. Qualification: the report was drafted with Qwen 3.8 Flash Next (the issue says so); only two sessions.",
     "tok_s": 104.9,
     "concurrency": "未写",
     "source_note": "GitHub issue，测试者本人；无逐次原始数据",
@@ -120892,8 +120887,7 @@
     "tags": [
       "4bit",
       "long-context",
-      "speculative",
-      "offload"
+      "speculative"
     ],
     "source_id": "src-3a421c8ff0"
   },
