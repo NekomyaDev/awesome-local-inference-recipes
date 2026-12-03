@@ -21,7 +21,7 @@ FAMILIES = [
     # Reached 10 rows under 'Other' (2026-12-01 audit).
     (r'\bHy-(?:MT|Memory)', 'Hy'),
     # Reached 10 rows under 'Other' (2026-12-02 audit).
-    (r'MiniCPM', 'MiniCPM'), (r'caveling', 'Caveling'),
+    (r'MiniCPM', 'MiniCPM'), (r'caveling', 'Caveling'), (r'SenseNova', 'SenseNova'), (r'DaisyRose', 'DaisyRose'),
 ]
 QUANT = [
     ('1bit', r'1-bit|\b1bit|\bI?Q1_'),
