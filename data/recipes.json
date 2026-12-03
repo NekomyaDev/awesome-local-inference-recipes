@@ -132921,8 +132921,8 @@
     "source_level": "宣称",
     "date": "2026-12-03",
     "measured_by": "thebestsoftupdate",
-    "metric": "GitHub issue（2026-12-03，@thebestsoftupdate）：issue 里作者的 20 组配置扫描（上下文上限 131,072 和 524,288 各 10 组；三条 C# 提示 2,281、14,625、119,149 token，生成预算 384；温度 0.2，seed 1234，推理强度低，DFlash2，并行槽位 1）：这里取 128K 组里作者标为 Baseline 的配置（置信度 0.65），不取作者挑出的最佳配置；Baseline 的解码 77.74（三条提示的加权平均）作主值；作者标出的最佳配置（置信度 0.50）为 85.15，单条最高 93.3；512K 组最佳 70.73，这些挑出来的最好成绩放备注，不作主值；作者写的 Strata 已验证 DFlash2 没有回退到 MTP。同时处理的请求数为 1（issue 写明并行槽位为 1）。issue 里的结果文件没有合入 main，也没有我重算的摘要，记为宣称。限定：issue 只给了 Baseline 的加权平均，没有三条提示各自的数；作者自己写明 Swift 目前不在官方 DFlash2 支持范围内；没有逐次原始数据文件。",
-    "metric_en": "GitHub issue (2026-12-03, @thebestsoftupdate): The author's 20-configuration sweep in the issue (10 configurations each at context limits of 131,072 and 524,288; three C# prompts of 2,281, 14,625 and 119,149 tokens with a generation budget of 384; temperature 0.2, seed 1234, low reasoning effort, DFlash2, one parallel slot): the configuration the author labels Baseline in the 128K series (confidence 0.65) is taken here, not the best configuration the author picked. The Baseline decode of 77.74 (weighted average over the three prompts) is the headline; the best configuration the author picked (confidence 0.50) gives 85.15 with a single-request high of 93.3; the best of the 512K series is 70.73, and these picked best results are kept in the note, not as the headline; the author says the engine logs confirmed DFlash2 was active and did not fall back to MTP. Number of simultaneous requests is 1 (the issue states one parallel slot). The result files in the issue are not merged into main and I did not recompute a digest, so this is a claim. Qualification: the issue gives only the weighted average for Baseline, not the three prompts separately; the author states Swift is currently outside official DFlash2 support; there is no per-run raw data file.",
+    "metric": "GitHub issue（2026-12-03，@thebestsoftupdate）：issue 里作者的 20 组配置扫描（上下文上限 131,072 和 524,288 各 10 组；三条 C# 提示 2,281、14,625、119,149 token，生成预算 384；温度 0.2，seed 1234，推理强度低，DFlash2，并行槽位 1）：这里取 128K 组里作者标为 Baseline 的配置（置信度 0.65），不取作者挑出的最佳配置；Baseline 的解码 77.74（三条提示的加权平均）作主值；作者标出的最佳配置（第 02 项，置信度 0.50）为 85.15，它自己的单条最高是 92.9；第 10 项（6 个 CPU 工作线程，平均 84.59）的单条最高为 93.3；512K 组最佳 70.73，这些挑出来的最好成绩放备注，不作主值；作者写引擎日志已核对 DFlash2 确实在用，没有退回到别的解码方式。同时处理的请求数为 1（issue 写明并行槽位为 1）。issue 里的结果文件没有合入 main，也没有我重算的摘要，记为宣称。限定：issue 只给了 Baseline 的加权平均，没有三条提示各自的数；作者自己写明 Swift 目前不在官方 DFlash2 支持范围内；没有逐次原始数据文件。",
+    "metric_en": "GitHub issue (2026-12-03, @thebestsoftupdate): The author's 20-configuration sweep in the issue (10 configurations each at context limits of 131,072 and 524,288; three C# prompts of 2,281, 14,625 and 119,149 tokens with a generation budget of 384; temperature 0.2, seed 1234, low reasoning effort, DFlash2, one parallel slot): the configuration the author labels Baseline in the 128K series (confidence 0.65) is taken here, not the best configuration the author picked. The Baseline decode of 77.74 (weighted average over the three prompts) is the headline; the best configuration the author picked (test 02, confidence 0.50) gives 85.15 with a single-request high of 92.9 of its own, while test 10 (six CPU workers, average 84.59) has the single-request high of 93.3; the best of the 512K series is 70.73, and these picked best results are kept in the note, not as the headline; the author says the engine logs confirmed DFlash2 was active and did not fall back to another decoding path. Number of simultaneous requests is 1 (the issue states one parallel slot). The result files in the issue are not merged into main and I did not recompute a digest, so this is a claim. Qualification: the issue gives only the weighted average for Baseline, not the three prompts separately; the author states Swift is currently outside official DFlash2 support; there is no per-run raw data file.",
     "tok_s": 77.74,
     "concurrency": "单流",
     "source_note": "GitHub issue，测试者本人；无逐次原始数据",
@@ -132940,8 +132940,7 @@
       "2bit",
       "MoE",
       "long-context",
-      "speculative",
-      "MTP"
+      "speculative"
     ],
     "source_id": "src-215fe35e82"
   },
@@ -133613,8 +133612,8 @@
     "source_level": "宣称",
     "date": "2026-12-03",
     "measured_by": "bhones",
-    "metric": "Reddit 帖（2026-12-03，u/bhones）：不加速解码的原版设置；短文本解码 17.96 作主值（代码 18.38，13.7K 长提示 17.19）；同一台机器上加 DFlash2 草稿（n=3）为 23.91 / 30.81 / 24.77，内置 MTP 头为 24.32 / 29.80 / 25.41，这些加速结果放备注。同时处理的请求数为 1（帖子写明 --parallel 1）。没有逐次原始数据，记为宣称。限定：主机 CPU 和内存没写；两张卡一张是 Vulkan 一张是 CUDA，混合后端；没有原始日志。",
-    "metric_en": "Reddit post (2026-12-03, u/bhones): A Reddit post (--parallel 1, temperature 0, seed 20261202, no prompt cache, 32K context, Flash Attention on, reasoning off, three workloads): the stock setting with no decode acceleration. the short-prose decode of 17.96 is the headline (code 18.38, the 13.7K long prompt 17.19); with the DFlash2 drafter (n=3) the same machine gives 23.91 / 30.81 / 24.77 and with the built-in MTP head 24.32 / 29.80 / 25.41, and these accelerated results are kept in the note. Number of simultaneous requests is 1 (the post states --parallel 1). No per-run raw data, so this is a claim. Qualification: the host CPU and RAM are not stated; the two cards run on different backends, one Vulkan and one CUDA; there are no raw logs.",
+    "metric": "Reddit 帖（2026-12-03，u/bhones）：帖子写明的设置：--parallel 1，温度 0，seed 20261202，不用提示缓存，32K 上下文，Flash Attention 开，推理关，三种负载；这一行是不加速解码的原版设置；短文本解码 17.96 作主值（代码 18.38，13.7K 长提示 17.19）。同时处理的请求数为 1（帖子写明 --parallel 1）。没有逐次原始数据，记为宣称。限定：主机 CPU 和内存没写；两张卡一张是 Vulkan 一张是 CUDA，混合后端；没有原始日志；同一台机器上外挂 DFlash2 模型（n=3）三种负载为 23.91 / 30.81 / 24.77，内置 MTP 头为 24.32 / 29.80 / 25.41，这些加速结果放在这里，不作主值。",
+    "metric_en": "Reddit post (2026-12-03, u/bhones): A Reddit post (--parallel 1, temperature 0, seed 20261202, no prompt cache, 32K context, Flash Attention on, reasoning off, three workloads): the stock setting with no decode acceleration. the short-prose decode of 17.96 is the headline (code 18.38, the 13.7K long prompt 17.19); with the DFlash2 drafter (n=3) the same machine gives 23.91 / 30.81 / 24.77 and with the built-in MTP head 24.32 / 29.80 / 25.41, and these accelerated results are kept in the note. Number of simultaneous requests is 1 (the post states --parallel 1). No per-run raw data, so this is a claim. Qualification: the host CPU and RAM are not stated; the two cards run on different backends, one Vulkan and one CUDA; there are no raw logs; on the same machine the external DFlash2 model (n=3) gives 23.91 / 30.81 / 24.77 and the built-in MTP head 24.32 / 29.80 / 25.41 on the three workloads, kept here and not taken as the headline.",
     "tok_s": 17.96,
     "concurrency": "单流",
     "source_note": "Reddit 帖，测试者本人；无逐次原始数据",
@@ -133630,9 +133629,7 @@
     "model_family": "Qwen",
     "tags": [
       "4bit",
-      "dense",
-      "speculative",
-      "MTP"
+      "dense"
     ],
     "source_id": "src-d19c469552"
   },
@@ -133652,7 +133649,7 @@
     "source_level": "宣称",
     "date": "2026-12-03",
     "measured_by": "Queasy_Asparagus69",
-    "metric": "Reddit 帖（2026-12-03，u/Queasy_Asparagus69）：这一行是官方检查点；262k KV 池；热启动 192 token 的解码 89.3 作主值；2.9K 上下文处解码 57.3；126K 处 30.6；4 路并行合计 107.2。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：帖子没有写同时处理的请求数，只有另一行写了 4 路；模型文件和设置在 HF 仓库，没有全目录哈希；同一内容的 r/StrixHalo 重复帖已合并。",
+    "metric": "Reddit 帖（2026-12-03，u/Queasy_Asparagus69）：帖子写明作者让自己的智能体把 Swift 转到 AMD Loom 并和官方检查点对照，每次只开一个服务；这一行是官方检查点；262k KV 池；热启动 192 token 的解码 89.3 作主值；2.9K 上下文处解码 57.3；126K 处 30.6；4 路并行合计 107.2。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：帖子没有写同时处理的请求数，只有另一行写了 4 路；模型文件和设置在 HF 仓库，没有全目录哈希；同一内容的 r/StrixHalo 重复帖已合并。",
     "metric_en": "Reddit post (2026-12-03, u/Queasy_Asparagus69): A Reddit post (the author had his own agent port Swift to AMD Loom and compare it with the official checkpoint, one server at a time): this row is the official checkpoint; 262k KV pool. the warm decode of 192 tokens, 89.3, is the headline; decode at a 2.9K context is 57.3; at 126K it is 30.6; four streams together give 107.2. Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: the post does not state the number of simultaneous requests, only a separate row has four streams; the files and settings are in a HF repo without a whole-folder hash; the duplicate r/StrixHalo post of the same content is folded into this row.",
     "tok_s": 89.3,
     "concurrency": "未写",
@@ -133691,7 +133688,7 @@
     "source_level": "宣称",
     "date": "2026-12-03",
     "measured_by": "Queasy_Asparagus69",
-    "metric": "Reddit 帖（2026-12-03，u/Queasy_Asparagus69）：这一行是UkisAI 的 Swift 微调（datayoda 转成 Loom GGUF）；262k KV 池；热启动 192 token 的解码 89.9 作主值；2.9K 上下文处解码 57.9；126K 处 31.3；4 路并行合计 104.9。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：帖子没有写同时处理的请求数，只有另一行写了 4 路；模型文件和设置在 HF 仓库，没有全目录哈希；同一内容的 r/StrixHalo 重复帖已合并。",
+    "metric": "Reddit 帖（2026-12-03，u/Queasy_Asparagus69）：帖子写明作者让自己的智能体把 Swift 转到 AMD Loom 并和官方检查点对照，每次只开一个服务；这一行是UkisAI 的 Swift 微调（datayoda 转成 Loom GGUF）；262k KV 池；热启动 192 token 的解码 89.9 作主值；2.9K 上下文处解码 57.9；126K 处 31.3；4 路并行合计 104.9。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：帖子没有写同时处理的请求数，只有另一行写了 4 路；模型文件和设置在 HF 仓库，没有全目录哈希；同一内容的 r/StrixHalo 重复帖已合并。",
     "metric_en": "Reddit post (2026-12-03, u/Queasy_Asparagus69): A Reddit post (the author had his own agent port Swift to AMD Loom and compare it with the official checkpoint, one server at a time): this row is UkisAI's Swift fine-tune (converted to a Loom GGUF by datayoda); 262k KV pool. the warm decode of 192 tokens, 89.9, is the headline; decode at a 2.9K context is 57.9; at 126K it is 31.3; four streams together give 104.9. Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: the post does not state the number of simultaneous requests, only a separate row has four streams; the files and settings are in a HF repo without a whole-folder hash; the duplicate r/StrixHalo post of the same content is folded into this row.",
     "tok_s": 89.9,
     "concurrency": "未写",
@@ -133730,7 +133727,7 @@
     "source_level": "宣称",
     "date": "2026-12-03",
     "measured_by": "Business-Feedback635",
-    "metric": "Reddit 帖（2026-12-03，u/Business-Feedback635）：原版 vLLM 0.33.0，一个请求，71 token 输入、512 token 输出；解码 43.5 作主值；4,129 token 提示 42.7；64 路同时合计 395.1；GSM8K 200 题 96.0%；HyperQwen（打过补丁的 vLLM 0.33.0，没有补丁版本）的 121.1 不收。同时处理的请求数为 1（帖子写明一个请求）。没有逐次原始数据，记为宣称。限定：主机 CPU 和内存没写；上下文是原版 vLLM 的 8,192 设置。",
+    "metric": "Reddit 帖（2026-12-03，u/Business-Feedback635）：帖子里和打补丁的 HyperQwen 同机对照，这一行是原版 vLLM 0.33.0，一个请求，71 token 输入、512 token 输出；解码 43.5 作主值；4,129 token 提示 42.7；64 路同时合计 395.1；GSM8K 200 题 96.0%；HyperQwen（打过补丁的 vLLM 0.33.0，没有补丁版本）的 121.1 不收。同时处理的请求数为 1（帖子写明一个请求）。没有逐次原始数据，记为宣称。限定：主机 CPU 和内存没写；上下文是原版 vLLM 的 8,192 设置。",
     "metric_en": "Reddit post (2026-12-03, u/Business-Feedback635): A Reddit post (compared on the same machine with the patched HyperQwen): stock vLLM 0.33.0, one request, 71 tokens in and 512 tokens out. the decode of 43.5 is the headline; the 4,129-token prompt gives 42.7; 64 requests at once give 395.1 in total; GSM8K on 200 questions scores 96.0%; the 121.1 of HyperQwen (a patched vLLM 0.33.0 with no patch version) is not taken. Number of simultaneous requests is 1 (the post says one request). No per-run raw data, so this is a claim. Qualification: the host CPU and RAM are not stated; the context is the 8,192 setting of stock vLLM.",
     "tok_s": 43.5,
     "concurrency": "单流",
@@ -155730,8 +155727,8 @@
     "source_level": "宣称",
     "date": "2026-12-02",
     "measured_by": "danielpolist",
-    "metric": "X 帖（2026-12-02，@danielpolist（引擎方））：X 帖（16GB 的 M4 Mac mini，一个请求）：不加速的原始解码；解码 20.64 作主值；Python 编码用 DFlash 2（k=6，@inco_ai 的草稿模型）为 25.45；HumanEval 前 50 题贪心、T=0、最多 2048 token 为 90%（45/50），原版 96%（48/50）。同时处理的请求数为 1（帖子写明一个请求）。没有逐次原始数据，记为宣称。限定：帖子没写上下文、提示内容和运行次数；作者是引擎作者；v0.4.8 的 release 正文里没有这个数，首发在这条帖子。",
-    "metric_en": "X post (2026-12-02, @danielpolist (engine team)): An X post (a 16GB M4 Mac mini, one request): raw decode with no acceleration. the decode of 20.64 is the headline; Python coding with DFlash 2 (k=6, the @inco_ai drafter) gives 25.45; HumanEval on the first 50 problems, greedy, T=0, up to 2048 tokens, scores 90% (45/50) against 96% (48/50) for the original. Number of simultaneous requests is 1 (the post says one request). No per-run raw data, so this is a claim. Qualification: the post does not state the context, prompt content or run count; the author is the engine author; the v0.4.8 release body does not carry this number, so this post is its first publication.",
+    "metric": "X 帖（2026-12-02，@danielpolist（引擎方））：X 帖（16GB 的 M4 Mac mini，一个请求）：不加速的原始解码；解码 20.64 作主值；HumanEval 前 50 题贪心、T=0、最多 2048 token 为 90%（45/50），原版 96%（48/50）。同时处理的请求数为 1（帖子写明一个请求）。没有逐次原始数据，记为宣称。限定：帖子没写上下文、提示内容和运行次数；作者是引擎作者；v0.4.8 的 release 正文里没有这个数，首发在这条帖子；同帖 Python 编码用 DFlash 2（k=6，@inco_ai 的草稿模型）为 25.45，放在这里不作主值。",
+    "metric_en": "X post (2026-12-02, @danielpolist (engine team)): An X post (a 16GB M4 Mac mini, one request): raw decode with no acceleration. the decode of 20.64 is the headline; Python coding with DFlash 2 (k=6, the @inco_ai drafter) gives 25.45; HumanEval on the first 50 problems, greedy, T=0, up to 2048 tokens, scores 90% (45/50) against 96% (48/50) for the original. Number of simultaneous requests is 1 (the post says one request). No per-run raw data, so this is a claim. Qualification: the post does not state the context, prompt content or run count; the author is the engine author; the v0.4.8 release body does not carry this number, so this post is its first publication; the same post gives 25.45 for Python coding with DFlash 2 (k=6, the @inco_ai drafter), kept here and not taken as the headline.",
     "tok_s": 20.64,
     "concurrency": "单流",
     "source_note": "X 帖，测试者本人；无逐次原始数据",
@@ -155746,8 +155743,7 @@
     "model_family": "Inkling",
     "tags": [
       "2bit",
-      "3bit",
-      "speculative"
+      "3bit"
     ],
     "source_id": "src-8901cfda58"
   },
@@ -156096,8 +156092,8 @@
     "source_level": "宣称",
     "date": "2026-12-03",
     "measured_by": "casual_joker",
-    "metric": "X 帖（2026-12-03，@casual_joker（引擎方））：X 帖（v0.3.0 发布帖，冷启动 HTTP 基准）：不加速的普通解码；普通解码 101.9 作主值（spec=off）；GSM8K-25 为 191.6（含投机，25/25 全对）；32K 上下文 109.7（WHT-Q4 KV）；4K 预填充 6,349；两张 R9700 DP=2 的 16 路批量合计 434.8；同作者同一台机器同一个引擎早先的 v0.1.0 帖（2026-12-03 05:03，@casual_joker）给的是 c=1 冷启动解码 149.6（带 QAT DFlash2 投机，峰值 369.4）、32K 处 92、GSM8K 96% 为 178.4，按规则 8 并入这一行作旧版对照。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：作者是引擎作者；v0.3.0 帖没写权重和量化（v0.1.0 帖写 EXL3 2.49 bpw）、提示内容和同时处理的请求数；两个帖子里的解码设置不同（旧的带投机，新的关投机）。",
-    "metric_en": "X post (2026-12-03, @casual_joker (engine team)): An X post (the v0.3.0 release post, cold HTTP benchmarks): plain decode with acceleration off. plain decode of 101.9 is the headline (spec=off); GSM8K-25 gives 191.6 (with speculation, 25/25 correct); at a 32K context 109.7 (WHT-Q4 KV); 4K prefill is 6,349; a 16-stream batch on two R9700 cards with DP=2 gives 434.8 in total; the earlier v0.1.0 post of the same author on the same machine with the same engine (2026-12-03 05:03, @casual_joker) gave a c=1 cold decode of 149.6 (with QAT DFlash2 speculation, peak 369.4), 92 at 32K and 178.4 for 96% GSM8K, folded into this row under rule 8 for comparison. Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: the author is the engine author; the v0.3.0 post does not state the weights and quantization (the v0.1.0 post says EXL3 2.49 bpw), prompt content or number of simultaneous requests; the decode settings of the two posts differ (the older one with speculation, the newer one with it off).",
+    "metric": "X 帖（2026-12-03，@casual_joker（引擎方））：X 帖（v0.3.0 发布帖，冷启动 HTTP 基准）：不加速的普通解码；普通解码 101.9 作主值（spec=off）；32K 上下文 109.7（WHT-Q4 KV）；4K 预填充 6,349；两张 R9700 DP=2 的 16 路批量合计 434.8。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：作者是引擎作者；v0.3.0 帖没写权重和量化（v0.1.0 帖写 EXL3 2.49 bpw）、提示内容和同时处理的请求数；同帖 GSM8K-25 为 191.6（含投机，25/25 全对）；同作者同一台机器同一个引擎早先的 v0.1.0 帖（2026-12-03 05:03，@casual_joker）给的是 c=1 冷启动解码 149.6（带 QAT DFlash2 投机，峰值 369.4）、32K 处 92、GSM8K 96% 为 178.4，按规则 8 并入这一行作旧版对照；两个帖子里的解码设置不同（旧的带投机，新的关投机）。",
+    "metric_en": "X post (2026-12-03, @casual_joker (engine team)): An X post (the v0.3.0 release post, cold HTTP benchmarks): plain decode with acceleration off. plain decode of 101.9 is the headline (spec=off); at a 32K context 109.7 (WHT-Q4 KV); 4K prefill is 6,349; a 16-stream batch on two R9700 cards with DP=2 gives 434.8 in total. Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: the author is the engine author; the v0.3.0 post does not state the weights and quantization (the v0.1.0 post says EXL3 2.49 bpw), prompt content or number of simultaneous requests; in the same post GSM8K-25 gives 191.6 (with speculation, 25/25 correct); the earlier v0.1.0 post of the same author on the same machine with the same engine (2026-12-03 05:03, @casual_joker) gave a c=1 cold decode of 149.6 (with QAT DFlash2 speculation, peak 369.4), 92 at 32K and 178.4 for 96% GSM8K, folded into this row under rule 8 for comparison; the decode settings of the two posts differ (the older one with speculation, the newer one with it off).",
     "tok_s": 101.9,
     "concurrency": "未写",
     "source_note": "X 帖，测试者本人；无逐次原始数据",
@@ -156110,9 +156106,7 @@
       "engine_note": "inkling-2-mini-magneto v0.3.0 (C++20 + ROCm/HIP)"
     },
     "model_family": "Inkling",
-    "tags": [
-      "speculative"
-    ],
+    "tags": [],
     "source_id": "src-5c7e3324fe"
   },
   {
