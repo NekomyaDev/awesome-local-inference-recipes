@@ -530027,8 +530027,8 @@
     "source_level": "宣称",
     "date": "2026-12-13",
     "measured_by": "WINDY-WINDWARD",
-    "metric": "Reddit 帖（2026-12-13，u/WINDY-WINDWARD）：同一张卡、同样参数、同一提交 b12977，只换 CUDA / Vulkan 二进制；llama-bench -ngl 99 -p 512 -n 128 -r 3 -fa 1 -t 8，KV q4_0（同一测试者在 https://github.com/ggml-org/llama.cpp/issues/34604 的上游报告）。Vulkan 的 tg128 解码 59.89（3 次平均） 作主值。同一提交的 CUDA 构建为 11.84；预填充反过来，Vulkan 慢 2.2 到 6.2 倍。纯 CPU 解码 12.52；自编的 CUDA 构建为 14.01，官方 CUDA 构建为 13.41；120K 上下文时 Vulkan 的提升约 2.4 倍（约数）。同帖 Qwen4-35B-A3B IQ2、Inkling 2 Mini Q3 和 Qwen3.8-27B IQ2 不在本次范围内（只按两个已核实的结果建行），不计。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：llama-bench 合成测试，512 token 提示、生成 128 token，单个请求，上下文上限没写。",
-    "metric_en": "Reddit post (2026-12-13, u/WINDY-WINDWARD): The same card, flags and commit (b12977) with only the CUDA / Vulkan binary swapped; llama-bench -ngl 99 -p 512 -n 128 -r 3 -fa 1 -t 8 with KV q4_0 (the tester’s own upstream report at https://github.com/ggml-org/llama.cpp/issues/34604). The Vulkan tg128 decode of 59.89 (mean of 3 runs) is the headline. The CUDA build of the same commit gives 11.84; prefill goes the other way, 2.2 to 6.2 times slower on Vulkan. CPU-only decode is 12.52; a custom CUDA build gives 14.01 and the official CUDA build 13.41; at a 120K context the Vulkan gain is about 2.4x (approximate). Qwen4-35B-A3B IQ2, Inkling 2 Mini Q3 and Qwen3.8-27B IQ2 in the same post are left out (rows only for the two checked results). Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: a synthetic llama-bench run with a 512-token prompt and 128 generated tokens, one request; the context limit is not stated.",
+    "metric": "Reddit 帖（2026-12-13，u/WINDY-WINDWARD）：同一张卡、同样参数、同一提交 b12977，只换 CUDA / Vulkan 二进制；llama-bench -ngl 99 -p 512 -n 128 -fa 1 -t 8，KV q4_0（同一测试者在 https://github.com/ggml-org/llama.cpp/issues/34604 的上游报告和 https://github.com/WINDY-WINDWARD/pascalpanda/blob/main/docs/vulkan-findings.md 的笔记）。Vulkan 的 tg128 解码 59.89（上游报告的命令 -r 3，3 次平均） 作主值。同一提交的 CUDA 构建为 11.84；预填充反过来，Vulkan 慢 2.2 到 6.2 倍。纯 CPU 解码 12.52；自编的 CUDA 构建为 14.01，官方 CUDA 构建为 13.41；120K 上下文时 Vulkan 的提升约 2.4 倍（约数）。同帖 Qwen4-35B-A3B IQ2、Inkling 2 Mini Q3 和 Qwen3.8-27B IQ2 不在本次范围内（只按两个已核实的结果建行），不计。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：llama-bench 合成测试，tg128 是从空上下文生成 128 token，和 pp512 分开测，单个请求，上下文上限没写。",
+    "metric_en": "Reddit post (2026-12-13, u/WINDY-WINDWARD): The same card, flags and commit (b12977) with only the CUDA / Vulkan binary swapped; llama-bench -ngl 99 -p 512 -n 128 -fa 1 -t 8 with KV q4_0 (the tester’s own upstream report at https://github.com/ggml-org/llama.cpp/issues/34604 and notes at https://github.com/WINDY-WINDWARD/pascalpanda/blob/main/docs/vulkan-findings.md). The Vulkan tg128 decode of 59.89 (-r 3 in the upstream command, mean of 3) is the headline. The CUDA build of the same commit gives 11.84; prefill goes the other way, 2.2 to 6.2 times slower on Vulkan. CPU-only decode is 12.52; a custom CUDA build gives 14.01 and the official CUDA build 13.41; at a 120K context the Vulkan gain is about 2.4x (approximate). Qwen4-35B-A3B IQ2, Inkling 2 Mini Q3 and Qwen3.8-27B IQ2 in the same post are left out (rows only for the two checked results). Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: a synthetic llama-bench run: tg128 generates 128 tokens from an empty context, measured apart from pp512, one request; the context limit is not stated.",
     "tok_s": 59.89,
     "concurrency": "未写",
     "source_note": "Reddit 帖，测试者本人；无逐次原始数据",
@@ -530063,8 +530063,8 @@
     "source_level": "宣称",
     "date": "2026-12-13",
     "measured_by": "WINDY-WINDWARD",
-    "metric": "Reddit 帖（2026-12-13，u/WINDY-WINDWARD）：同一张卡、同样参数、同一提交 b12977，只换 CUDA / Vulkan 二进制；llama-bench -ngl 99 -p 512 -n 128 -r 3 -fa 1 -t 8，KV q4_0（同一测试者在 https://github.com/ggml-org/llama.cpp/issues/34604 的上游报告）。Vulkan 的 tg128 解码 31.37（3 次平均） 作主值。同一提交的 CUDA 构建为 25.59；预填充反过来，Vulkan 慢 2.2 到 6.2 倍。同帖 Qwen4-35B-A3B IQ2、Inkling 2 Mini Q3 和 Qwen3.8-27B IQ2 不在本次范围内（只按两个已核实的结果建行），不计。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：llama-bench 合成测试，512 token 提示、生成 128 token，单个请求，上下文上限没写。",
-    "metric_en": "Reddit post (2026-12-13, u/WINDY-WINDWARD): The same card, flags and commit (b12977) with only the CUDA / Vulkan binary swapped; llama-bench -ngl 99 -p 512 -n 128 -r 3 -fa 1 -t 8 with KV q4_0 (the tester’s own upstream report at https://github.com/ggml-org/llama.cpp/issues/34604). The Vulkan tg128 decode of 31.37 (mean of 3 runs) is the headline. The CUDA build of the same commit gives 25.59; prefill goes the other way, 2.2 to 6.2 times slower on Vulkan. Qwen4-35B-A3B IQ2, Inkling 2 Mini Q3 and Qwen3.8-27B IQ2 in the same post are left out (rows only for the two checked results). Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: a synthetic llama-bench run with a 512-token prompt and 128 generated tokens, one request; the context limit is not stated.",
+    "metric": "Reddit 帖（2026-12-13，u/WINDY-WINDWARD）：同一张卡、同样参数、同一提交 b12977，只换 CUDA / Vulkan 二进制；llama-bench -ngl 99 -p 512 -n 128 -fa 1 -t 8，KV q4_0（同一测试者在 https://github.com/ggml-org/llama.cpp/issues/34604 的上游报告和 https://github.com/WINDY-WINDWARD/pascalpanda/blob/main/docs/vulkan-findings.md 的笔记）。Vulkan 的 tg128 解码 31.37（笔记里跨模型扫描 -r 2，2 次平均） 作主值。同一提交的 CUDA 构建为 25.59；预填充反过来，Vulkan 慢 2.2 到 6.2 倍。同帖 Qwen4-35B-A3B IQ2、Inkling 2 Mini Q3 和 Qwen3.8-27B IQ2 不在本次范围内（只按两个已核实的结果建行），不计。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：llama-bench 合成测试，tg128 是从空上下文生成 128 token，和 pp512 分开测，单个请求，上下文上限没写。",
+    "metric_en": "Reddit post (2026-12-13, u/WINDY-WINDWARD): The same card, flags and commit (b12977) with only the CUDA / Vulkan binary swapped; llama-bench -ngl 99 -p 512 -n 128 -fa 1 -t 8 with KV q4_0 (the tester’s own upstream report at https://github.com/ggml-org/llama.cpp/issues/34604 and notes at https://github.com/WINDY-WINDWARD/pascalpanda/blob/main/docs/vulkan-findings.md). The Vulkan tg128 decode of 31.37 (-r 2 in the notes’ cross-model sweep, mean of 2) is the headline. The CUDA build of the same commit gives 25.59; prefill goes the other way, 2.2 to 6.2 times slower on Vulkan. Qwen4-35B-A3B IQ2, Inkling 2 Mini Q3 and Qwen3.8-27B IQ2 in the same post are left out (rows only for the two checked results). Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: a synthetic llama-bench run: tg128 generates 128 tokens from an empty context, measured apart from pp512, one request; the context limit is not stated.",
     "tok_s": 31.37,
     "concurrency": "未写",
     "source_note": "Reddit 帖，测试者本人；无逐次原始数据",
@@ -530087,7 +530087,7 @@
     "id": "comm-13425",
     "category": "text",
     "model": "Qwen4-35B-A3B",
-    "quant": "未写；KV q4_0；MTP 草稿深度 3",
+    "quant": "Unsloth UD-Q4_K_M（分片 GGUF）；KV q4_0；MTP 草稿深度 3",
     "engine": "llama.cpp",
     "hardware": "RX 7800 XT 16GB + Ryzen 7 8700F + 16GB DDR5 内存（单通道；ncmoe 22，每层嵌入表放 CPU）",
     "hardware_family": "AMD",
@@ -530099,22 +530099,23 @@
     "source_level": "宣称",
     "date": "2026-12-13",
     "measured_by": "Just-Theory-4844",
-    "metric": "Reddit 帖（2026-12-13，u/Just-Theory-4844）：作者调出的默认配置：102,400 上下文，KV q4_0，ncmoe 22，MTP draft-mtp 深度 3，ub 512，后端采样，--lazy-mode on，--cache-ram 0，预热后 3 次取中位；解码 61.9（帖子标为均值。默认配置按 3 次热运行汇总，帖子写中位） 作主值。预填充 294；进程显存 13.83 GiB；不开后端采样为 52.3；ub 1024 时预填充 492 到 494（要 ncmoe 23）；256K 记录为预填充 418、解码 31.6（ub 1024，ncmoe 26，关 MTP）；K f16 / V q8_0 在 ncmoe 24 时 275 / 52.6。同一作者 2026-12-10 首发同一配置同一数值（https://www.reddit.com/r/LocalLLM/comments/1yh8f9m/ ），按规则 8 只记这一行，以较新的 12-13 帖为来源。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：量化名没写；部分专家放主机内存卸载；同时请求数没写。",
-    "metric_en": "Reddit post (2026-12-13, u/Just-Theory-4844): The author’s promoted default: a 102,400 context, KV q4_0, ncmoe 22, MTP draft-mtp at depth 3, ub 512, backend sampling, --lazy-mode on and --cache-ram 0, warm medians over 3 runs; the decode of 61.9 (the post labels it the mean. The default is summarized over 3 warm runs, which the post calls medians) is the headline. Prefill is 294; process VRAM is 13.83 GiB; without backend sampling it is 52.3; with ub 1024 prefill is 492 to 494 (needs ncmoe 23); the 256K record is 418 prefill and 31.6 decode (ub 1024, ncmoe 26, MTP off); K f16 / V q8_0 at ncmoe 24 gives 275 / 52.6. The same author first posted the same setup and value on 2026-12-10 (https://www.reddit.com/r/LocalLLM/comments/1yh8f9m/ ); under rule 8 this is one row, sourced to the newer 12-13 post. Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: the quantization name is not stated; part of the experts are offloaded to host RAM; the number of simultaneous requests is not stated.",
+    "metric": "Reddit 帖（2026-12-13，u/Just-Theory-4844）：作者调出的默认配置：102,400 上下文，KV q4_0，ncmoe 22，MTP draft-mtp 深度 3，ub 512，后端采样，--lazy-mode on，--cache-ram 0，预热后 3 次取中位；解码 61.9（帖子标为均值。默认配置按 3 次热运行汇总，帖子写中位） 作主值。预填充 294；进程显存 13.83 GiB；不开后端采样为 52.3；ub 1024 时预填充 492 到 494（要 ncmoe 23）；256K 记录为预填充 418、解码 31.6（ub 1024，ncmoe 26，关 MTP）；K f16 / V q8_0 在 ncmoe 24 时 275 / 52.6。同一作者 2026-12-10 首发同一配置同一数值（https://www.reddit.com/r/LocalLLM/comments/1yh8f9m/ ），按规则 8 只记这一行，以较新的 12-13 帖为来源。同时处理的请求数为 1（复现文档写 -np 1）。没有逐次原始数据，记为宣称。限定：部分专家放主机内存卸载；量化和 -np 1 来自帖子链接的作者复现文档（https://github.com/elouardighi/titan-layer/blob/main/REPRODUCE.md ）。",
+    "metric_en": "Reddit post (2026-12-13, u/Just-Theory-4844): The author’s promoted default: a 102,400 context, KV q4_0, ncmoe 22, MTP draft-mtp at depth 3, ub 512, backend sampling, --lazy-mode on and --cache-ram 0, warm medians over 3 runs; the decode of 61.9 (the post labels it the mean. The default is summarized over 3 warm runs, which the post calls medians) is the headline. Prefill is 294; process VRAM is 13.83 GiB; without backend sampling it is 52.3; with ub 1024 prefill is 492 to 494 (needs ncmoe 23); the 256K record is 418 prefill and 31.6 decode (ub 1024, ncmoe 26, MTP off); K f16 / V q8_0 at ncmoe 24 gives 275 / 52.6. The same author first posted the same setup and value on 2026-12-10 (https://www.reddit.com/r/LocalLLM/comments/1yh8f9m/ ); under rule 8 this is one row, sourced to the newer 12-13 post. Number of simultaneous requests is 1 (the reproduction guide sets -np 1). No per-run raw data, so this is a claim. Qualification: part of the experts are offloaded to host RAM; the quant and -np 1 come from the author’s reproduction guide linked from the post (https://github.com/elouardighi/titan-layer/blob/main/REPRODUCE.md ).",
     "tok_s": 61.9,
-    "concurrency": "未写",
+    "concurrency": "单流",
     "source_note": "Reddit 帖，测试者本人；无逐次原始数据",
     "en": {
-      "quant": "not stated; KV q4_0; MTP drafts at depth 3",
+      "quant": "Unsloth UD-Q4_K_M (split GGUF); KV q4_0; MTP drafts at depth 3",
       "hardware": "RX 7800 XT 16GB + Ryzen 7 8700F + 16GB DDR5 RAM (single channel; ncmoe 22 with the per-layer embedding table on the CPU)",
       "hardware_cost_text": "Not priced",
-      "concurrency": "not stated",
+      "concurrency": "single stream",
       "source_note": "Reddit post by the tester; no per-run raw data",
       "engine_note": "llama.cpp b13016 (Vulkan)",
       "context": "102400"
     },
     "model_family": "Qwen",
     "tags": [
+      "4bit",
       "MoE",
       "speculative",
       "MTP",
@@ -530138,8 +530139,8 @@
     "source_level": "宣称",
     "date": "2026-12-13",
     "measured_by": "marco.palaferri",
-    "metric": "NVIDIA 开发者论坛帖（2026-12-13，@marco.palaferri）：Athena Engine 源码 08978cb26，262,144 token 窗口，一次一个请求，预热后两次无缓存运行取第二次，温度 0，生成 256 token。7,771 token 输入后的解码 63.8 作主值。31,298 / 62,730 / 124,077 / 190,409 / 241,220 token 输入时解码 63.9 / 64.1 / 69.7 / 68.6 / 65.9，预填充 4,261（7,771）到 3,419（241,220），241,220 token 提示用 70.55 秒。同时处理的请求数为 1（帖子写一次一个请求）。没有逐次原始数据，记为宣称。限定：引擎作者本人；每个长度只有一次计时运行；任务类型没写。",
-    "metric_en": "NVIDIA developer forum post (2026-12-13, @marco.palaferri): Athena Engine at source 08978cb26 with a 262,144-token window, one request at a time, the second of two uncached runs after warm-up, temperature 0 and 256 generated tokens. The decode of 63.8 after a 7,771-token input is the headline. At inputs of 31,298 / 62,730 / 124,077 / 190,409 / 241,220 tokens decode is 63.9 / 64.1 / 69.7 / 68.6 / 65.9; prefill runs from 4,261 (7,771) to 3,419 (241,220), and the 241,220-token prompt takes 70.55 s. Number of simultaneous requests is 1 (the post states one request at a time). No per-run raw data, so this is a claim. Qualification: by the engine author; one timed run per length; the task type is not stated.",
+    "metric": "NVIDIA 开发者论坛帖（2026-12-13，@marco.palaferri）：Athena Engine 源码 08978cb26，262,144 token 窗口，一次一个请求，预热后两次无缓存运行取第二次，温度 0，生成 256 token。7,771 token 输入后的解码 63.8 作主值。31,298 / 62,730 / 124,077 / 190,409 / 241,220 token 输入时解码 63.9 / 64.1 / 69.7 / 68.6 / 65.9，预填充 4,261（7,771）到 3,419（241,220），241,220 token 提示用 70.55 秒。同时处理的请求数为 1（帖子写一次一个请求）。没有逐次原始数据，记为宣称。限定：引擎作者本人；每个长度两次无缓存运行，只报告第二次；任务类型没写。",
+    "metric_en": "NVIDIA developer forum post (2026-12-13, @marco.palaferri): Athena Engine at source 08978cb26 with a 262,144-token window, one request at a time, the second of two uncached runs after warm-up, temperature 0 and 256 generated tokens. The decode of 63.8 after a 7,771-token input is the headline. At inputs of 31,298 / 62,730 / 124,077 / 190,409 / 241,220 tokens decode is 63.9 / 64.1 / 69.7 / 68.6 / 65.9; prefill runs from 4,261 (7,771) to 3,419 (241,220), and the 241,220-token prompt takes 70.55 s. Number of simultaneous requests is 1 (the post states one request at a time). No per-run raw data, so this is a claim. Qualification: by the engine author; two uncached runs per length with only the second reported; the task type is not stated.",
     "tok_s": 63.8,
     "concurrency": "单流",
     "source_note": "NVIDIA 论坛帖，测试者本人；无逐次原始数据；无逐次原始数据",
@@ -530178,8 +530179,8 @@
     "source_level": "宣称",
     "date": "2026-12-14",
     "measured_by": "Johannes (libre-software.net)",
-    "metric": "博客（2026-12-14，@Johannes (libre-software.net)）：Splash 1.8.1 加 DFlash2 草稿，温度 0，一次一个请求，每类提示 4 次，同一会话。散文任务的解码 185 作主值。平均 378，代码 463，表格 486（1.8.0 平均 338）；同一会话 UD-Q6_K_XL 平均 348、代码 425、表格 426、散文 193；长提示时 8K / 128K / 512K / 950K 解码 488 / 419 / 357 / 304。文章其他引擎的数字另有来源，不在这一行。同时处理的请求数为 1（文章写 one request at a time）。没有逐次原始数据，记为宣称。限定：多任务文章按散文作主值；页面时间戳为 2026-12-14T00:31Z，比窗口终点晚 1 分钟，按 12-14 的裁定保留；上下文上限没写。",
-    "metric_en": "Blog (2026-12-14, @Johannes (libre-software.net)): Splash 1.8.1 with the DFlash2 drafter, temperature 0, one request at a time, 4 runs per prompt type in one session. The prose decode of 185 is the headline. The mean is 378, code 463 and tables 486 (1.8.0 mean 338); in the same session UD-Q6_K_XL gives a mean of 348, code 425, tables 426 and prose 193; on long prompts decode is 488 / 419 / 357 / 304 at 8K / 128K / 512K / 950K. The other engines in the article are not on this row. Number of simultaneous requests is 1 (the article states one request at a time). No per-run raw data, so this is a claim. Qualification: in a multi-task article prose is the headline; the page timestamp is 2026-12-14T00:31Z, one minute after the window end, kept under the 12-14 decision; the context limit is not stated.",
+    "metric": "博客（2026-12-14，@Johannes (libre-software.net)）：Splash 1.8.1 加 DFlash2 草稿，温度 0，一次一个请求，每类提示 4 次，同一会话。散文任务的解码 185 作主值。平均 378，代码 463，表格 486（1.8.0 平均 338）；同一会话的 UD-Q6_K_XL 另成一行；长提示时 8K / 128K / 512K / 950K 解码 488 / 419 / 357 / 304。文章其他引擎的数字另有来源，不在这一行。同时处理的请求数为 1（文章写一次一个请求）。没有逐次原始数据，记为宣称。限定：多任务文章按散文作主值；页面时间戳为 2026-12-14T00:31Z，比窗口终点晚 1 分钟，按 12-14 的裁定保留；上下文上限没写。",
+    "metric_en": "Blog (2026-12-14, @Johannes (libre-software.net)): Splash 1.8.1 with the DFlash2 drafter, temperature 0, one request at a time, 4 runs per prompt type in one session. The prose decode of 185 is the headline. The mean is 378, code 463 and tables 486 (1.8.0 mean 338); UD-Q6_K_XL from the same session is a separate row; on long prompts decode is 488 / 419 / 357 / 304 at 8K / 128K / 512K / 950K. The other engines in the article are not on this row. Number of simultaneous requests is 1 (the article states one request at a time). No per-run raw data, so this is a claim. Qualification: in a multi-task article prose is the headline; the page timestamp is 2026-12-14T00:31Z, one minute after the window end, kept under the 12-14 decision; the context limit is not stated.",
     "tok_s": 185.0,
     "concurrency": "单流",
     "source_note": "博客，作者本人；无逐次原始数据；无逐次原始数据",
@@ -530201,6 +530202,43 @@
   },
   {
     "id": "comm-13428",
+    "category": "text",
+    "model": "Qwen4-35B-A3B",
+    "quant": "Unsloth UD-Q6_K_XL GGUF + Inco DFlash2 草稿",
+    "engine": "Splash",
+    "hardware": "Mac Studio M5 Ultra 96GB 统一内存（GPU 上限调到 84 GiB）",
+    "hardware_family": "Mac",
+    "hardware_cost_text": "未核价",
+    "hardware_cost_usd": null,
+    "context": null,
+    "launch_command": null,
+    "source_url": "https://libre-software.net/ai/qwen4-35b-a3b-mac-studio-m5-ultra/",
+    "source_level": "宣称",
+    "date": "2026-12-14",
+    "measured_by": "Johannes (libre-software.net)",
+    "metric": "博客（2026-12-14，@Johannes (libre-software.net)）：Splash 1.8.1 加 DFlash2 草稿，温度 0，一次一个请求，每类提示 4 次，同一会话。散文任务的解码 193 作主值。平均 348，代码 425，表格 426（1.8.0 平均 319）；同一会话 UD-Q4_K_M 另成一行。同时处理的请求数为 1（文章写一次一个请求）。没有逐次原始数据，记为宣称。限定：多任务文章按散文作主值；页面时间戳为 2026-12-14T00:31Z，比窗口终点晚 1 分钟，按 12-14 的裁定保留；上下文上限没写。",
+    "metric_en": "Blog (2026-12-14, @Johannes (libre-software.net)): Splash 1.8.1 with the DFlash2 drafter, temperature 0, one request at a time, 4 runs per prompt type in one session. The prose decode of 193 is the headline. The mean is 348, code 425 and tables 426 (1.8.0 mean 319); UD-Q4_K_M from the same session is a separate row. Number of simultaneous requests is 1 (the article states one request at a time). No per-run raw data, so this is a claim. Qualification: in a multi-task article prose is the headline; the page timestamp is 2026-12-14T00:31Z, one minute after the window end, kept under the 12-14 decision; the context limit is not stated.",
+    "tok_s": 193.0,
+    "concurrency": "单流",
+    "source_note": "博客，作者本人；无逐次原始数据；无逐次原始数据",
+    "en": {
+      "quant": "Unsloth UD-Q6_K_XL GGUF + the Inco DFlash2 drafter",
+      "hardware": "Mac Studio M5 Ultra 96GB unified memory (GPU limit raised to 84 GiB)",
+      "hardware_cost_text": "Not priced",
+      "concurrency": "single stream",
+      "source_note": "Blog by the author; no per-run raw data; no per-run raw data",
+      "engine_note": "Splash 1.8.1"
+    },
+    "model_family": "Qwen",
+    "tags": [
+      "6bit",
+      "MoE",
+      "speculative"
+    ],
+    "source_id": "src-ea47c7417b"
+  },
+  {
+    "id": "comm-13429",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "EXLR8 bit429（Kindling AI 的包）+ DFlash2 草稿（自适应）",
@@ -530238,7 +530276,7 @@
     "source_id": "src-feffb1c8bb"
   },
   {
-    "id": "comm-13429",
+    "id": "comm-13430",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "oQ8（mlx-community，oMLX 的 oQ 格式）+ 引擎默认的 MTP 草稿",
@@ -530277,7 +530315,7 @@
     "source_id": "src-1a003a7278"
   },
   {
-    "id": "comm-13430",
+    "id": "comm-13431",
     "category": "video-audio",
     "model": "ACE-Step 1.5 XL Turbo (music)",
     "quant": "未写（ComfyUI 模板自带的权重）",
@@ -530313,7 +530351,7 @@
     "source_id": "src-ba8a7320ce"
   },
   {
-    "id": "comm-13431",
+    "id": "comm-13432",
     "category": "text",
     "model": "Ternary-Bonsai-2-9B",
     "quant": "2bit",
@@ -530350,7 +530388,7 @@
     "source_id": "src-742f41ec82"
   },
   {
-    "id": "comm-13432",
+    "id": "comm-13433",
     "category": "text",
     "model": "Swift-Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -530387,7 +530425,7 @@
     "source_id": "src-4b785e871f"
   },
   {
-    "id": "comm-13433",
+    "id": "comm-13434",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -530423,7 +530461,7 @@
     "source_id": "src-93b62cfc79"
   },
   {
-    "id": "comm-13434",
+    "id": "comm-13435",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -530459,7 +530497,7 @@
     "source_id": "src-f208363e09"
   },
   {
-    "id": "comm-13435",
+    "id": "comm-13436",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "6bit（DFlash 开）",
@@ -530496,7 +530534,7 @@
     "source_id": "src-c926e6e578"
   },
   {
-    "id": "comm-13436",
+    "id": "comm-13437",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -530533,7 +530571,7 @@
     "source_id": "src-9dffdb92e4"
   },
   {
-    "id": "comm-13437",
+    "id": "comm-13438",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -530570,7 +530608,7 @@
     "source_id": "src-c72cb10322"
   },
   {
-    "id": "comm-13438",
+    "id": "comm-13439",
     "category": "text",
     "model": "Qwen3.8-27B-Uncensored",
     "quant": "4bit",
@@ -530606,7 +530644,7 @@
     "source_id": "src-3c61dce7a9"
   },
   {
-    "id": "comm-13439",
+    "id": "comm-13440",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit",
@@ -530642,7 +530680,7 @@
     "source_id": "src-5811ed602d"
   },
   {
-    "id": "comm-13440",
+    "id": "comm-13441",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -530679,7 +530717,7 @@
     "source_id": "src-edc7f7a496"
   },
   {
-    "id": "comm-13441",
+    "id": "comm-13442",
     "category": "text",
     "model": "Qwen3.8-Flash-Next-Uncensored",
     "quant": "6bit（页面模型名 Qwen3.8-Flash-Next-Uncensored-oQ6e-mtp，MTP 开）",
@@ -530717,7 +530755,7 @@
     "source_id": "src-f4dbc7fe68"
   },
   {
-    "id": "comm-13442",
+    "id": "comm-13443",
     "category": "text",
     "model": "Ternary-Bonsai-2-9B",
     "quant": "2bit",
@@ -530754,7 +530792,7 @@
     "source_id": "src-ff6358e883"
   },
   {
-    "id": "comm-13443",
+    "id": "comm-13444",
     "category": "text",
     "model": "Ternary-Bonsai-4B",
     "quant": "2bit",
@@ -530791,7 +530829,7 @@
     "source_id": "src-0b70f94344"
   },
   {
-    "id": "comm-13444",
+    "id": "comm-13445",
     "category": "text",
     "model": "Gemma 4 E4B",
     "quant": "4bit",
@@ -530826,7 +530864,7 @@
     "source_id": "src-c4efbdc28b"
   },
   {
-    "id": "comm-13445",
+    "id": "comm-13446",
     "category": "text",
     "model": "Qwen4-35B-A3B-abliterated",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-abliterated-oQ4-mtp，MTP 开）",
@@ -530865,7 +530903,7 @@
     "source_id": "src-4cfa78ad40"
   },
   {
-    "id": "comm-13446",
+    "id": "comm-13447",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6h-ngram-mtp，MTP 开）",
@@ -530903,7 +530941,7 @@
     "source_id": "src-9a1946e680"
   },
   {
-    "id": "comm-13447",
+    "id": "comm-13448",
     "category": "text",
     "model": "Qwen3.5-9B",
     "quant": "4bit",
@@ -530939,7 +530977,7 @@
     "source_id": "src-854b28a55e"
   },
   {
-    "id": "comm-13448",
+    "id": "comm-13449",
     "category": "text",
     "model": "Qwen3.5-9B",
     "quant": "4bit",
@@ -530975,7 +531013,7 @@
     "source_id": "src-33b4f204b6"
   },
   {
-    "id": "comm-13449",
+    "id": "comm-13450",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-Uncensored-oQ4h-mtp，MTP 开）",
@@ -531013,7 +531051,7 @@
     "source_id": "src-7dbdd1fc30"
   },
   {
-    "id": "comm-13450",
+    "id": "comm-13451",
     "category": "text",
     "model": "Qwen3.8-27B",
     "quant": "4bit",
@@ -531049,7 +531087,7 @@
     "source_id": "src-9725139b83"
   },
   {
-    "id": "comm-13451",
+    "id": "comm-13452",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored-v2",
     "quant": "8bit（页面模型名 Qwen4-35B-A3B-Uncensored-v2-MLX-8bit，MTP 开）",
@@ -531087,7 +531125,7 @@
     "source_id": "src-b76e53cb59"
   },
   {
-    "id": "comm-13452",
+    "id": "comm-13453",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit",
@@ -531123,7 +531161,7 @@
     "source_id": "src-b0e5020edf"
   },
   {
-    "id": "comm-13453",
+    "id": "comm-13454",
     "category": "text",
     "model": "supergemma4-26b-uncensored",
     "quant": "4bit",
@@ -531158,7 +531196,7 @@
     "source_id": "src-664c8ddb34"
   },
   {
-    "id": "comm-13454",
+    "id": "comm-13455",
     "category": "text",
     "model": "DeepSeek-V4.1-Flash-1017",
     "quant": "页面没写量化（页面模型名 DeepSeek-V4.1-Flash-1017-Abliterated-MLX，MTP 开）",
@@ -531195,7 +531233,7 @@
     "source_id": "src-186d598d01"
   },
   {
-    "id": "comm-13455",
+    "id": "comm-13456",
     "category": "text",
     "model": "Gemma 4 12B",
     "quant": "4bit",
@@ -531231,7 +531269,7 @@
     "source_id": "src-aa092a40d8"
   },
   {
-    "id": "comm-13456",
+    "id": "comm-13457",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -531268,7 +531306,7 @@
     "source_id": "src-b84cc5f76a"
   },
   {
-    "id": "comm-13457",
+    "id": "comm-13458",
     "category": "text",
     "model": "Gemma 4 31B",
     "quant": "4bit（页面模型名 gemma-4-31B-it-qat-oQ4e-mtp，MTP 开）",
@@ -531306,7 +531344,7 @@
     "source_id": "src-564c3cdf48"
   },
   {
-    "id": "comm-13458",
+    "id": "comm-13459",
     "category": "text",
     "model": "usermma--Huihui-MiniCPM5-1B-abliterated",
     "quant": "4bit",
@@ -531343,7 +531381,7 @@
     "source_id": "src-0f0a6ae60b"
   },
   {
-    "id": "comm-13459",
+    "id": "comm-13460",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -531379,7 +531417,7 @@
     "source_id": "src-14c609f750"
   },
   {
-    "id": "comm-13460",
+    "id": "comm-13461",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3h-mtp，MTP 开）",
@@ -531417,7 +531455,7 @@
     "source_id": "src-63afd26205"
   },
   {
-    "id": "comm-13461",
+    "id": "comm-13462",
     "category": "text",
     "model": "Swift-Qwen4-35B-A3B",
     "quant": "6bit（DFlash 开）",
@@ -531454,7 +531492,7 @@
     "source_id": "src-da616ecf29"
   },
   {
-    "id": "comm-13462",
+    "id": "comm-13463",
     "category": "text",
     "model": "Qwen3-Coder-Next",
     "quant": "4bit",
@@ -531489,7 +531527,7 @@
     "source_id": "src-b05854dcdb"
   },
   {
-    "id": "comm-13463",
+    "id": "comm-13464",
     "category": "text",
     "model": "ERNIE-5.5-Flash-Preview",
     "quant": "2bit",
@@ -531524,7 +531562,7 @@
     "source_id": "src-732bd356c6"
   },
   {
-    "id": "comm-13464",
+    "id": "comm-13465",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -531560,7 +531598,7 @@
     "source_id": "src-89cdc28a11"
   },
   {
-    "id": "comm-13465",
+    "id": "comm-13466",
     "category": "text",
     "model": "Nanbeige4-3B-Thinking-2511-gabliterated",
     "quant": "4bit",
@@ -531597,7 +531635,7 @@
     "source_id": "src-b7e04b7ede"
   },
   {
-    "id": "comm-13466",
+    "id": "comm-13467",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -531635,7 +531673,7 @@
     "source_id": "src-6437444116"
   },
   {
-    "id": "comm-13467",
+    "id": "comm-13468",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -531673,7 +531711,7 @@
     "source_id": "src-7ce98ef23b"
   },
   {
-    "id": "comm-13468",
+    "id": "comm-13469",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（DFlash 开）",
@@ -531710,7 +531748,7 @@
     "source_id": "src-cc0040bc68"
   },
   {
-    "id": "comm-13469",
+    "id": "comm-13470",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-Uncensored-oQ4e-mtp，MTP 开）",
@@ -531748,7 +531786,7 @@
     "source_id": "src-bc6c63fd6e"
   },
   {
-    "id": "comm-13470",
+    "id": "comm-13471",
     "category": "text",
     "model": "Qwen3.5-9B",
     "quant": "4bit",
@@ -531784,7 +531822,7 @@
     "source_id": "src-47d83edee3"
   },
   {
-    "id": "comm-13471",
+    "id": "comm-13472",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored-v2",
     "quant": "8bit（页面模型名 Qwen4-35B-A3B-Uncensored-v2-MLX-8bit，MTP 开）",
@@ -531822,7 +531860,7 @@
     "source_id": "src-5376a8a2cf"
   },
   {
-    "id": "comm-13472",
+    "id": "comm-13473",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -531858,7 +531896,7 @@
     "source_id": "src-891efe23ef"
   },
   {
-    "id": "comm-13473",
+    "id": "comm-13474",
     "category": "text",
     "model": "Qwen4-35B-A3B-abliterated",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-abliterated-oQ4-mtp，MTP 开）",
@@ -531897,7 +531935,7 @@
     "source_id": "src-c886fe85eb"
   },
   {
-    "id": "comm-13474",
+    "id": "comm-13475",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -531933,7 +531971,7 @@
     "source_id": "src-35dd10e565"
   },
   {
-    "id": "comm-13475",
+    "id": "comm-13476",
     "category": "text",
     "model": "Hy4-flash",
     "quant": "4bit（页面模型名 Hy4-flash-oQ4h-mtp，MTP 开）",
@@ -531970,7 +532008,7 @@
     "source_id": "src-1760854f3d"
   },
   {
-    "id": "comm-13476",
+    "id": "comm-13477",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -532006,7 +532044,7 @@
     "source_id": "src-baf586be86"
   },
   {
-    "id": "comm-13477",
+    "id": "comm-13478",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-Uncensored-oQ4e-mtp，MTP 开）",
@@ -532044,7 +532082,7 @@
     "source_id": "src-017153ab5a"
   },
   {
-    "id": "comm-13478",
+    "id": "comm-13479",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（页面模型名 Qwen4-35B-A3B-oQ8e-mtp，MTP 开）",
@@ -532082,7 +532120,7 @@
     "source_id": "src-54d6e460fb"
   },
   {
-    "id": "comm-13479",
+    "id": "comm-13480",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-mtp，MTP 开）",
@@ -532120,7 +532158,7 @@
     "source_id": "src-0a2feb0b80"
   },
   {
-    "id": "comm-13480",
+    "id": "comm-13481",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -532158,7 +532196,7 @@
     "source_id": "src-f12005a75f"
   },
   {
-    "id": "comm-13481",
+    "id": "comm-13482",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3e-fp16-ngram-mtp，MTP 开）",
@@ -532197,7 +532235,7 @@
     "source_id": "src-c3ab5ccc8f"
   },
   {
-    "id": "comm-13482",
+    "id": "comm-13483",
     "category": "text",
     "model": "Josiefied-Qwen3.5-0.8B-gabliterated-v1",
     "quant": "4bit",
@@ -532234,7 +532272,7 @@
     "source_id": "src-8b99ed55c6"
   },
   {
-    "id": "comm-13483",
+    "id": "comm-13484",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -532271,7 +532309,7 @@
     "source_id": "src-a00c472e2a"
   },
   {
-    "id": "comm-13484",
+    "id": "comm-13485",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -532309,7 +532347,7 @@
     "source_id": "src-e8d639dad3"
   },
   {
-    "id": "comm-13485",
+    "id": "comm-13486",
     "category": "text",
     "model": "Rice-Cracker-Qwen3.5-0.8B-Abliterated-Base",
     "quant": "3bit",
@@ -532346,7 +532384,7 @@
     "source_id": "src-55c9f85321"
   },
   {
-    "id": "comm-13486",
+    "id": "comm-13487",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -532384,7 +532422,7 @@
     "source_id": "src-8285f36fc5"
   },
   {
-    "id": "comm-13487",
+    "id": "comm-13488",
     "category": "text",
     "model": "Qwen3.8-35B-A3B-Distill",
     "quant": "4bit",
@@ -532420,7 +532458,7 @@
     "source_id": "src-c45b4d0092"
   },
   {
-    "id": "comm-13488",
+    "id": "comm-13489",
     "category": "text",
     "model": "CyberAgent-Qwen3.6-35B-A3B",
     "quant": "4bit",
@@ -532456,7 +532494,7 @@
     "source_id": "src-e4f0191e41"
   },
   {
-    "id": "comm-13489",
+    "id": "comm-13490",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（DFlash 开）",
@@ -532493,7 +532531,7 @@
     "source_id": "src-5a520482ca"
   },
   {
-    "id": "comm-13490",
+    "id": "comm-13491",
     "category": "text",
     "model": "Ornith-1.5-35B-A3B",
     "quant": "4bit",
@@ -532529,7 +532567,7 @@
     "source_id": "src-357b73a598"
   },
   {
-    "id": "comm-13491",
+    "id": "comm-13492",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "4bit（页面模型名 Qwen3.8-Flash-Next-oQ4e-mtp，MTP 开）",
@@ -532567,7 +532605,7 @@
     "source_id": "src-984b85eff5"
   },
   {
-    "id": "comm-13492",
+    "id": "comm-13493",
     "category": "text",
     "model": "CyberAgent-Qwen3.6-35B-A3B",
     "quant": "4bit（页面模型名 CyberAgent-Qwen3.6-35B-A3B-mlx-4bit-mtp-msq，MTP 开）",
@@ -532605,7 +532643,7 @@
     "source_id": "src-cbf07c9f56"
   },
   {
-    "id": "comm-13493",
+    "id": "comm-13494",
     "category": "text",
     "model": "Qwen4-35B-A3B-uncensored",
     "quant": "8bit（DFlash 开）",
@@ -532642,7 +532680,7 @@
     "source_id": "src-c91345f090"
   },
   {
-    "id": "comm-13494",
+    "id": "comm-13495",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -532679,7 +532717,7 @@
     "source_id": "src-5ddb7e2e43"
   },
   {
-    "id": "comm-13495",
+    "id": "comm-13496",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "8bit（DFlash 开）",
@@ -532716,7 +532754,7 @@
     "source_id": "src-6711b6c1a2"
   },
   {
-    "id": "comm-13496",
+    "id": "comm-13497",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -532753,7 +532791,7 @@
     "source_id": "src-0ed3f96961"
   },
   {
-    "id": "comm-13497",
+    "id": "comm-13498",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -532791,7 +532829,7 @@
     "source_id": "src-d4af7fc324"
   },
   {
-    "id": "comm-13498",
+    "id": "comm-13499",
     "category": "text",
     "model": "DeepSeek-V4-Flash-0731-2.4bit-mixed",
     "quant": "2bit（页面模型名 DeepSeek-V4-Flash-0731-2.4bit-mixed，MTP 开）",
@@ -532830,7 +532868,7 @@
     "source_id": "src-f127b360a4"
   },
   {
-    "id": "comm-13499",
+    "id": "comm-13500",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "3bit（页面模型名 Qwen3.8-Flash-Next-oQ3.5e-mtp，MTP 开）",
@@ -532868,7 +532906,7 @@
     "source_id": "src-52521831b6"
   },
   {
-    "id": "comm-13500",
+    "id": "comm-13501",
     "category": "text",
     "model": "Gemma 4 26B-A4B",
     "quant": "4bit（DFlash 开）",
@@ -532905,7 +532943,7 @@
     "source_id": "src-75ac474748"
   },
   {
-    "id": "comm-13501",
+    "id": "comm-13502",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -532941,7 +532979,7 @@
     "source_id": "src-c6613ede0f"
   },
   {
-    "id": "comm-13502",
+    "id": "comm-13503",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit",
@@ -532977,7 +533015,7 @@
     "source_id": "src-dc76166a38"
   },
   {
-    "id": "comm-13503",
+    "id": "comm-13504",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -533014,7 +533052,7 @@
     "source_id": "src-a5cb4472e7"
   },
   {
-    "id": "comm-13504",
+    "id": "comm-13505",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -533050,7 +533088,7 @@
     "source_id": "src-4fe635916b"
   },
   {
-    "id": "comm-13505",
+    "id": "comm-13506",
     "category": "text",
     "model": "Gemma 4 26B-A4B",
     "quant": "4bit",
@@ -533086,7 +533124,7 @@
     "source_id": "src-034a765b3a"
   },
   {
-    "id": "comm-13506",
+    "id": "comm-13507",
     "category": "text",
     "model": "GigaChat4-37B-A4B",
     "quant": "8bit",
@@ -533122,7 +533160,7 @@
     "source_id": "src-98e3b08f39"
   },
   {
-    "id": "comm-13507",
+    "id": "comm-13508",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -533158,7 +533196,7 @@
     "source_id": "src-8dee013a51"
   },
   {
-    "id": "comm-13508",
+    "id": "comm-13509",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-Uncensored-oQ4e-mtp，MTP 开）",
@@ -533196,7 +533234,7 @@
     "source_id": "src-4b4051ad94"
   },
   {
-    "id": "comm-13509",
+    "id": "comm-13510",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit",
@@ -533232,7 +533270,7 @@
     "source_id": "src-099e4aba3a"
   },
   {
-    "id": "comm-13510",
+    "id": "comm-13511",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（页面模型名 Qwen4-35B-A3B-oQ8-fp16-ngram-mtp，MTP 开）",
@@ -533271,7 +533309,7 @@
     "source_id": "src-9e7a7a8519"
   },
   {
-    "id": "comm-13511",
+    "id": "comm-13512",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "6bit（页面模型名 Qwen3.8-Flash-Next-oQ6-fp16-ngram-mtp，MTP 开）",
@@ -533310,7 +533348,7 @@
     "source_id": "src-288f6bfdee"
   },
   {
-    "id": "comm-13512",
+    "id": "comm-13513",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -533346,7 +533384,7 @@
     "source_id": "src-7fc9a2f6b3"
   },
   {
-    "id": "comm-13513",
+    "id": "comm-13514",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -533383,7 +533421,7 @@
     "source_id": "src-7e42834e6f"
   },
   {
-    "id": "comm-13514",
+    "id": "comm-13515",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6e-mtp，MTP 开）",
@@ -533421,7 +533459,7 @@
     "source_id": "src-075682e772"
   },
   {
-    "id": "comm-13515",
+    "id": "comm-13516",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit",
@@ -533457,7 +533495,7 @@
     "source_id": "src-b0640c3758"
   },
   {
-    "id": "comm-13516",
+    "id": "comm-13517",
     "category": "text",
     "model": "atomic-chat-qwen4",
     "quant": "4bit",
@@ -533492,7 +533530,7 @@
     "source_id": "src-daef1c18b8"
   },
   {
-    "id": "comm-13517",
+    "id": "comm-13518",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（DFlash 开）",
@@ -533529,7 +533567,7 @@
     "source_id": "src-4a3f7250d4"
   },
   {
-    "id": "comm-13518",
+    "id": "comm-13519",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -533567,7 +533605,7 @@
     "source_id": "src-be0e9b41f8"
   },
   {
-    "id": "comm-13519",
+    "id": "comm-13520",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "8bit（DFlash 开）",
@@ -533604,7 +533642,7 @@
     "source_id": "src-17900638a0"
   },
   {
-    "id": "comm-13520",
+    "id": "comm-13521",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored-Multilingual",
     "quant": "8bit（DFlash 开）",
@@ -533641,7 +533679,7 @@
     "source_id": "src-548985c2fd"
   },
   {
-    "id": "comm-13521",
+    "id": "comm-13522",
     "category": "text",
     "model": "Qwen3.8-27B",
     "quant": "5bit",
@@ -533677,7 +533715,7 @@
     "source_id": "src-e5144aa4d9"
   },
   {
-    "id": "comm-13522",
+    "id": "comm-13523",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -533715,7 +533753,7 @@
     "source_id": "src-f4e1abc4d4"
   },
   {
-    "id": "comm-13523",
+    "id": "comm-13524",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-ngram-mtp，MTP 开）",
@@ -533753,7 +533791,7 @@
     "source_id": "src-6ed004cdfd"
   },
   {
-    "id": "comm-13524",
+    "id": "comm-13525",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（DFlash 开）",
@@ -533790,7 +533828,7 @@
     "source_id": "src-acad278205"
   },
   {
-    "id": "comm-13525",
+    "id": "comm-13526",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -533826,7 +533864,7 @@
     "source_id": "src-dc1f55d231"
   },
   {
-    "id": "comm-13526",
+    "id": "comm-13527",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -533864,7 +533902,7 @@
     "source_id": "src-49430f57a8"
   },
   {
-    "id": "comm-13527",
+    "id": "comm-13528",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -533900,7 +533938,7 @@
     "source_id": "src-09e64a86ff"
   },
   {
-    "id": "comm-13528",
+    "id": "comm-13529",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "3bit（页面模型名 Qwen3.8-Flash-Next-oQ3.5e-mtp，MTP 开）",
@@ -533938,7 +533976,7 @@
     "source_id": "src-6aed43a9d4"
   },
   {
-    "id": "comm-13529",
+    "id": "comm-13530",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "2bit（页面模型名 Qwen3.8-Flash-Next-oQ2h-ngram-mtp，MTP 开）",
@@ -533976,7 +534014,7 @@
     "source_id": "src-8e777eb2d2"
   },
   {
-    "id": "comm-13530",
+    "id": "comm-13531",
     "category": "text",
     "model": "Gemma 4 26B-A4B",
     "quant": "8bit",
@@ -534012,7 +534050,7 @@
     "source_id": "src-7d7fd89ef6"
   },
   {
-    "id": "comm-13531",
+    "id": "comm-13532",
     "category": "text",
     "model": "Qwen3.6-35B-A3B",
     "quant": "4bit",
@@ -534048,7 +534086,7 @@
     "source_id": "src-46493030eb"
   },
   {
-    "id": "comm-13532",
+    "id": "comm-13533",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-mtp，MTP 开）",
@@ -534086,7 +534124,7 @@
     "source_id": "src-1f42b49d8d"
   },
   {
-    "id": "comm-13533",
+    "id": "comm-13534",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 mlx-community--Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -534124,7 +534162,7 @@
     "source_id": "src-104e8be620"
   },
   {
-    "id": "comm-13534",
+    "id": "comm-13535",
     "category": "text",
     "model": "Gemma 4 26B-A4B",
     "quant": "8bit",
@@ -534160,7 +534198,7 @@
     "source_id": "src-5e877c4a16"
   },
   {
-    "id": "comm-13535",
+    "id": "comm-13536",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-Uncensored-oQ4h-ngram-mtp，MTP 开）",
@@ -534198,7 +534236,7 @@
     "source_id": "src-6d5b9ee75b"
   },
   {
-    "id": "comm-13536",
+    "id": "comm-13537",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（页面模型名 Qwen4-35B-A3B-oQ8e-mtp，MTP 开）",
@@ -534236,7 +534274,7 @@
     "source_id": "src-68f0e85cd8"
   },
   {
-    "id": "comm-13537",
+    "id": "comm-13538",
     "category": "text",
     "model": "gpt-oss-20b",
     "quant": "8bit",
@@ -534272,7 +534310,7 @@
     "source_id": "src-698bdaeb58"
   },
   {
-    "id": "comm-13538",
+    "id": "comm-13539",
     "category": "text",
     "model": "Qwen3.8-27B",
     "quant": "4bit",
@@ -534308,7 +534346,7 @@
     "source_id": "src-0de8bfe134"
   },
   {
-    "id": "comm-13539",
+    "id": "comm-13540",
     "category": "text",
     "model": "Qwen3.6-35B-A3B",
     "quant": "4bit",
@@ -534344,7 +534382,7 @@
     "source_id": "src-074888eef0"
   },
   {
-    "id": "comm-13540",
+    "id": "comm-13541",
     "category": "text",
     "model": "Qwen3.8-27B",
     "quant": "6bit（页面模型名 Qwen3.8-27B-oQ6e-mtp，MTP 开）",
@@ -534382,7 +534420,7 @@
     "source_id": "src-277ba228d3"
   },
   {
-    "id": "comm-13541",
+    "id": "comm-13542",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "8bit（页面模型名 Qwen3.8-Flash-Next-oQ8e-mtp，MTP 开）",
@@ -534420,7 +534458,7 @@
     "source_id": "src-798986280c"
   },
   {
-    "id": "comm-13542",
+    "id": "comm-13543",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -534457,7 +534495,7 @@
     "source_id": "src-c3258d54ef"
   },
   {
-    "id": "comm-13543",
+    "id": "comm-13544",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit",
@@ -534493,7 +534531,7 @@
     "source_id": "src-9fb303462d"
   },
   {
-    "id": "comm-13544",
+    "id": "comm-13545",
     "category": "text",
     "model": "Qwen3.8-35B-A3B-Distill",
     "quant": "4bit",
@@ -534529,7 +534567,7 @@
     "source_id": "src-d60a2237b5"
   },
   {
-    "id": "comm-13545",
+    "id": "comm-13546",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -534567,7 +534605,7 @@
     "source_id": "src-fe9b3ccbdc"
   },
   {
-    "id": "comm-13546",
+    "id": "comm-13547",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "3bit（页面模型名 Inkling-2-Mini-oQ3e-mtp，MTP 开）",
@@ -534604,7 +534642,7 @@
     "source_id": "src-99ff17579c"
   },
   {
-    "id": "comm-13547",
+    "id": "comm-13548",
     "category": "text",
     "model": "Qwen3.5-9B",
     "quant": "4bit",
@@ -534640,7 +534678,7 @@
     "source_id": "src-8448d33899"
   },
   {
-    "id": "comm-13548",
+    "id": "comm-13549",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -534678,7 +534716,7 @@
     "source_id": "src-b18691c661"
   },
   {
-    "id": "comm-13549",
+    "id": "comm-13550",
     "category": "text",
     "model": "Gemma 4 E2B",
     "quant": "4bit",
@@ -534713,7 +534751,7 @@
     "source_id": "src-ca1c4a7195"
   },
   {
-    "id": "comm-13550",
+    "id": "comm-13551",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "2bit（页面模型名 Qwen4-35B-A3B-oQ2h-ngram-mtp，MTP 开）",
@@ -534751,7 +534789,7 @@
     "source_id": "src-5e1a5aa45a"
   },
   {
-    "id": "comm-13551",
+    "id": "comm-13552",
     "category": "text",
     "model": "blackboxai-org_defender-1.0-27b",
     "quant": "8bit（页面模型名 blackboxai-org_defender-1.0-27b-oQ8e-mtp，MTP 开）",
@@ -534788,7 +534826,7 @@
     "source_id": "src-cea0151454"
   },
   {
-    "id": "comm-13552",
+    "id": "comm-13553",
     "category": "text",
     "model": "Huihui-Qwen4-35B-A3B-abliterated",
     "quant": "6bit（页面模型名 mlx-community--Huihui-Qwen4-35B-A3B-abliterated-oQ6e-mtp，MTP 开）",
@@ -534827,7 +534865,7 @@
     "source_id": "src-b52e2ef462"
   },
   {
-    "id": "comm-13553",
+    "id": "comm-13554",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（DFlash 开）",
@@ -534864,7 +534902,7 @@
     "source_id": "src-69c36dac9f"
   },
   {
-    "id": "comm-13554",
+    "id": "comm-13555",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -534900,7 +534938,7 @@
     "source_id": "src-6c9d81f5ad"
   },
   {
-    "id": "comm-13555",
+    "id": "comm-13556",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 mlx-community--Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -534938,7 +534976,7 @@
     "source_id": "src-5edf065903"
   },
   {
-    "id": "comm-13556",
+    "id": "comm-13557",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored-Dynamic-oQe-mtp",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-Uncensored-Dynamic-oQe-mtp，MTP 开）",
@@ -534976,7 +535014,7 @@
     "source_id": "src-3015f70961"
   },
   {
-    "id": "comm-13557",
+    "id": "comm-13558",
     "category": "text",
     "model": "Qwen3.5-9B",
     "quant": "4bit",
@@ -535012,7 +535050,7 @@
     "source_id": "src-ca6735a31e"
   },
   {
-    "id": "comm-13558",
+    "id": "comm-13559",
     "category": "text",
     "model": "Qwen3.5-9B-OptiQ",
     "quant": "4bit",
@@ -535048,7 +535086,7 @@
     "source_id": "src-f22b4365da"
   },
   {
-    "id": "comm-13559",
+    "id": "comm-13560",
     "category": "text",
     "model": "Qwen4-35B-A3B-abliterated",
     "quant": "4bit",
@@ -535085,7 +535123,7 @@
     "source_id": "src-9322b1412f"
   },
   {
-    "id": "comm-13560",
+    "id": "comm-13561",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "4bit（页面模型名 Inkling-2-Mini-oQ4e-mtp，MTP 开）",
@@ -535122,7 +535160,7 @@
     "source_id": "src-c015345648"
   },
   {
-    "id": "comm-13561",
+    "id": "comm-13562",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-MLX-4bit，MTP 开）",
@@ -535160,7 +535198,7 @@
     "source_id": "src-20889dec65"
   },
   {
-    "id": "comm-13562",
+    "id": "comm-13563",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3h-mtp，MTP 开）",
@@ -535198,7 +535236,7 @@
     "source_id": "src-2af390bd77"
   },
   {
-    "id": "comm-13563",
+    "id": "comm-13564",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（DFlash 开）",
@@ -535235,7 +535273,7 @@
     "source_id": "src-b1cfd58cd3"
   },
   {
-    "id": "comm-13564",
+    "id": "comm-13565",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6e-mtp，MTP 开）",
@@ -535273,7 +535311,7 @@
     "source_id": "src-73dea2d3ee"
   },
   {
-    "id": "comm-13565",
+    "id": "comm-13566",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-mtp，MTP 开）",
@@ -535311,7 +535349,7 @@
     "source_id": "src-1cdfa822fe"
   },
   {
-    "id": "comm-13566",
+    "id": "comm-13567",
     "category": "text",
     "model": "Qwen3.5-9B",
     "quant": "4bit（DFlash 开）",
@@ -535348,7 +535386,7 @@
     "source_id": "src-1d5c23d523"
   },
   {
-    "id": "comm-13567",
+    "id": "comm-13568",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "4bit（页面模型名 GLM-5.3-Flash-oQ4h-mtp，MTP 开）",
@@ -535386,7 +535424,7 @@
     "source_id": "src-6ac1118351"
   },
   {
-    "id": "comm-13568",
+    "id": "comm-13569",
     "category": "text",
     "model": "Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-oQ6e-mtp，MTP 开）",
@@ -535424,7 +535462,7 @@
     "source_id": "src-2a6c8493b7"
   },
   {
-    "id": "comm-13569",
+    "id": "comm-13570",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -535460,7 +535498,7 @@
     "source_id": "src-37cb395cc9"
   },
   {
-    "id": "comm-13570",
+    "id": "comm-13571",
     "category": "text",
     "model": "Qwen4-35B-A3B-Heavy-Deckard-UNCENSORED-Turbo-Brilliance-2.0-200x",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-Heavy-Deckard-UNCENSORED-Turbo-Brilliance-2.0-200x-oQ6e-mtp，MTP 开）",
@@ -535498,7 +535536,7 @@
     "source_id": "src-4fa77cd1c7"
   },
   {
-    "id": "comm-13571",
+    "id": "comm-13572",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "2bit（DFlash 开）",
@@ -535535,7 +535573,7 @@
     "source_id": "src-744f2046b9"
   },
   {
-    "id": "comm-13572",
+    "id": "comm-13573",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "4bit（页面模型名 GLM-5.3-Flash-oQ4e-mtp，MTP 开）",
@@ -535573,7 +535611,7 @@
     "source_id": "src-99dcbe02fc"
   },
   {
-    "id": "comm-13573",
+    "id": "comm-13574",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6h-mtp，MTP 开）",
@@ -535611,7 +535649,7 @@
     "source_id": "src-ed382544a3"
   },
   {
-    "id": "comm-13574",
+    "id": "comm-13575",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -535647,7 +535685,7 @@
     "source_id": "src-36096959a5"
   },
   {
-    "id": "comm-13575",
+    "id": "comm-13576",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（DFlash 开）",
@@ -535684,7 +535722,7 @@
     "source_id": "src-338e1928d1"
   },
   {
-    "id": "comm-13576",
+    "id": "comm-13577",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "4bit（DFlash 开）",
@@ -535721,7 +535759,7 @@
     "source_id": "src-e1c4acb219"
   },
   {
-    "id": "comm-13577",
+    "id": "comm-13578",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -535759,7 +535797,7 @@
     "source_id": "src-27c1bf50e6"
   },
   {
-    "id": "comm-13578",
+    "id": "comm-13579",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "4bit（页面模型名 GLM-5.3-Flash-oQ4h-mtp，MTP 开）",
@@ -535797,7 +535835,7 @@
     "source_id": "src-c7a62760c5"
   },
   {
-    "id": "comm-13579",
+    "id": "comm-13580",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -535833,7 +535871,7 @@
     "source_id": "src-44c64ada8b"
   },
   {
-    "id": "comm-13580",
+    "id": "comm-13581",
     "category": "text",
     "model": "Qwen3.8-Flash-Next-Uncensored",
     "quant": "5bit（页面模型名 Qwen3.8-Flash-Next-Uncensored-oQ5e-mtp，MTP 开）",
@@ -535871,7 +535909,7 @@
     "source_id": "src-6c02d70bed"
   },
   {
-    "id": "comm-13581",
+    "id": "comm-13582",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6e-mtp，MTP 开）",
@@ -535909,7 +535947,7 @@
     "source_id": "src-7d41619ef5"
   },
   {
-    "id": "comm-13582",
+    "id": "comm-13583",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -535947,7 +535985,7 @@
     "source_id": "src-07be1d49e7"
   },
   {
-    "id": "comm-13583",
+    "id": "comm-13584",
     "category": "text",
     "model": "Huihui-Qwen4-35B-A3B-abliterated",
     "quant": "8bit（页面模型名 Huihui-Qwen4-35B-A3B-abliterated-oQ8e-mtp，MTP 开）",
@@ -535986,7 +536024,7 @@
     "source_id": "src-e5397e1613"
   },
   {
-    "id": "comm-13584",
+    "id": "comm-13585",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -536022,7 +536060,7 @@
     "source_id": "src-8d2fc59ddd"
   },
   {
-    "id": "comm-13585",
+    "id": "comm-13586",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -536060,7 +536098,7 @@
     "source_id": "src-b61fe76e2c"
   },
   {
-    "id": "comm-13586",
+    "id": "comm-13587",
     "category": "text",
     "model": "Ternary-Bonsai-2.5-27B-Uncensored-MTPLX",
     "quant": "2bit（页面模型名 Ternary-Bonsai-2.5-27B-Uncensored-MTPLX-2bit，MTP 开）",
@@ -536099,7 +536137,7 @@
     "source_id": "src-9db1f2f9fa"
   },
   {
-    "id": "comm-13587",
+    "id": "comm-13588",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -536136,7 +536174,7 @@
     "source_id": "src-509312be3b"
   },
   {
-    "id": "comm-13588",
+    "id": "comm-13589",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-Uncensored-MLX-oQ3，MTP 开）",
@@ -536174,7 +536212,7 @@
     "source_id": "src-c91fcf68b6"
   },
   {
-    "id": "comm-13589",
+    "id": "comm-13590",
     "category": "text",
     "model": "Qwen3.6-35B-A3B",
     "quant": "4bit",
@@ -536210,7 +536248,7 @@
     "source_id": "src-278eb8b81a"
   },
   {
-    "id": "comm-13590",
+    "id": "comm-13591",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "4bit（页面模型名 GLM-5.3-Flash-oQ4e-mtp，MTP 开）",
@@ -536248,7 +536286,7 @@
     "source_id": "src-17e2965692"
   },
   {
-    "id": "comm-13591",
+    "id": "comm-13592",
     "category": "text",
     "model": "Qwen3.5-35B-A3B",
     "quant": "4bit",
@@ -536284,7 +536322,7 @@
     "source_id": "src-3ed0863c42"
   },
   {
-    "id": "comm-13592",
+    "id": "comm-13593",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "4bit（DFlash 开）",
@@ -536321,7 +536359,7 @@
     "source_id": "src-43bdee0313"
   },
   {
-    "id": "comm-13593",
+    "id": "comm-13594",
     "category": "text",
     "model": "Swift-Qwen4-35B-A3B",
     "quant": "8bit",
@@ -536357,7 +536395,7 @@
     "source_id": "src-60fd1ab2dd"
   },
   {
-    "id": "comm-13594",
+    "id": "comm-13595",
     "category": "text",
     "model": "Swift-Qwen4-35B-A3B",
     "quant": "8bit",
@@ -536393,7 +536431,7 @@
     "source_id": "src-e593985d0f"
   },
   {
-    "id": "comm-13595",
+    "id": "comm-13596",
     "category": "text",
     "model": "Qwen3-4B-Instruct-2507",
     "quant": "4bit",
@@ -536429,7 +536467,7 @@
     "source_id": "src-8e5479e083"
   },
   {
-    "id": "comm-13596",
+    "id": "comm-13597",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -536466,7 +536504,7 @@
     "source_id": "src-192c65dfbd"
   },
   {
-    "id": "comm-13597",
+    "id": "comm-13598",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（DFlash 开）",
@@ -536503,7 +536541,7 @@
     "source_id": "src-c6422a024a"
   },
   {
-    "id": "comm-13598",
+    "id": "comm-13599",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -536540,7 +536578,7 @@
     "source_id": "src-b457f1add6"
   },
   {
-    "id": "comm-13599",
+    "id": "comm-13600",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -536578,7 +536616,7 @@
     "source_id": "src-34902d6f35"
   },
   {
-    "id": "comm-13600",
+    "id": "comm-13601",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -536616,7 +536654,7 @@
     "source_id": "src-57e2ed3d26"
   },
   {
-    "id": "comm-13601",
+    "id": "comm-13602",
     "category": "text",
     "model": "Qwen3.5-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -536653,7 +536691,7 @@
     "source_id": "src-5f5912dcf7"
   },
   {
-    "id": "comm-13602",
+    "id": "comm-13603",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -536689,7 +536727,7 @@
     "source_id": "src-1fbe86e9e6"
   },
   {
-    "id": "comm-13603",
+    "id": "comm-13604",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -536725,7 +536763,7 @@
     "source_id": "src-eba05aa1bb"
   },
   {
-    "id": "comm-13604",
+    "id": "comm-13605",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit",
@@ -536761,7 +536799,7 @@
     "source_id": "src-44284c8186"
   },
   {
-    "id": "comm-13605",
+    "id": "comm-13606",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit",
@@ -536797,7 +536835,7 @@
     "source_id": "src-155ddcbf4e"
   },
   {
-    "id": "comm-13606",
+    "id": "comm-13607",
     "category": "text",
     "model": "Qwen4-35B-A3B-Unbound",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-Unbound-MLX-4bit，MTP 开）",
@@ -536835,7 +536873,7 @@
     "source_id": "src-479aedb6bf"
   },
   {
-    "id": "comm-13607",
+    "id": "comm-13608",
     "category": "text",
     "model": "Qwen3.6-35B-A3B",
     "quant": "4bit",
@@ -536871,7 +536909,7 @@
     "source_id": "src-a877a06ab6"
   },
   {
-    "id": "comm-13608",
+    "id": "comm-13609",
     "category": "text",
     "model": "Gemma 4 26B-A4B",
     "quant": "4bit",
@@ -536907,7 +536945,7 @@
     "source_id": "src-3a28ee5952"
   },
   {
-    "id": "comm-13609",
+    "id": "comm-13610",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（页面模型名 Qwen4-35B-A3B-oQ8-fp16-ngram-mtp，MTP 开）",
@@ -536946,7 +536984,7 @@
     "source_id": "src-76b031f29b"
   },
   {
-    "id": "comm-13610",
+    "id": "comm-13611",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -536984,7 +537022,7 @@
     "source_id": "src-3e0177c37f"
   },
   {
-    "id": "comm-13611",
+    "id": "comm-13612",
     "category": "text",
     "model": "Gemma 4 31B",
     "quant": "4bit",
@@ -537020,7 +537058,7 @@
     "source_id": "src-10be4e9c34"
   },
   {
-    "id": "comm-13612",
+    "id": "comm-13613",
     "category": "text",
     "model": "Nanbeige4.3-3B",
     "quant": "4bit",
@@ -537056,7 +537094,7 @@
     "source_id": "src-33078e9de9"
   },
   {
-    "id": "comm-13613",
+    "id": "comm-13614",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6e-mtp，MTP 开）",
@@ -537094,7 +537132,7 @@
     "source_id": "src-affe094d50"
   },
   {
-    "id": "comm-13614",
+    "id": "comm-13615",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -537132,7 +537170,7 @@
     "source_id": "src-1181c3245f"
   },
   {
-    "id": "comm-13615",
+    "id": "comm-13616",
     "category": "text",
     "model": "Gemma 4 31B",
     "quant": "8bit（页面模型名 gemma-4-31B-it-oQ8e-mtp，MTP 开）",
@@ -537170,7 +537208,7 @@
     "source_id": "src-f49f65316d"
   },
   {
-    "id": "comm-13616",
+    "id": "comm-13617",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6h-ngram-mtp，MTP 开）",
@@ -537208,7 +537246,7 @@
     "source_id": "src-c8aff1b3b5"
   },
   {
-    "id": "comm-13617",
+    "id": "comm-13618",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "4bit（页面模型名 Qwen3.8-Flash-Next-oQ4e-mtp，MTP 开）",
@@ -537246,7 +537284,7 @@
     "source_id": "src-2f81719555"
   },
   {
-    "id": "comm-13618",
+    "id": "comm-13619",
     "category": "text",
     "model": "Qwen2.5-Coder-7B",
     "quant": "8bit",
@@ -537282,7 +537320,7 @@
     "source_id": "src-b50cdca05a"
   },
   {
-    "id": "comm-13619",
+    "id": "comm-13620",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（DFlash 开）",
@@ -537319,7 +537357,7 @@
     "source_id": "src-6e51d34b92"
   },
   {
-    "id": "comm-13620",
+    "id": "comm-13621",
     "category": "text",
     "model": "Qwen3.8-27B",
     "quant": "6bit（页面模型名 Qwen3.8-27B-oQ6e-mtp，MTP 开）",
@@ -537357,7 +537395,7 @@
     "source_id": "src-07232c4b17"
   },
   {
-    "id": "comm-13621",
+    "id": "comm-13622",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-mtp，MTP 开）",
@@ -537395,7 +537433,7 @@
     "source_id": "src-d4120980c3"
   },
   {
-    "id": "comm-13622",
+    "id": "comm-13623",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -537433,7 +537471,7 @@
     "source_id": "src-cd021f6b92"
   },
   {
-    "id": "comm-13623",
+    "id": "comm-13624",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（DFlash 开）",
@@ -537470,7 +537508,7 @@
     "source_id": "src-e9ee28970f"
   },
   {
-    "id": "comm-13624",
+    "id": "comm-13625",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -537507,7 +537545,7 @@
     "source_id": "src-5bccfd52da"
   },
   {
-    "id": "comm-13625",
+    "id": "comm-13626",
     "category": "text",
     "model": "Qwen3.5-4B",
     "quant": "4bit（页面模型名 Qwen3.5-4B-oQ4e-fp16-mtp，MTP 开）",
@@ -537546,7 +537584,7 @@
     "source_id": "src-72a8f29b7b"
   },
   {
-    "id": "comm-13626",
+    "id": "comm-13627",
     "category": "text",
     "model": "Gemma 4 12B",
     "quant": "6bit（页面模型名 gemma-4-12B-it-oQ6e-mtp，MTP 开）",
@@ -537584,7 +537622,7 @@
     "source_id": "src-c2658e8907"
   },
   {
-    "id": "comm-13627",
+    "id": "comm-13628",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -537621,7 +537659,7 @@
     "source_id": "src-f55d783495"
   },
   {
-    "id": "comm-13628",
+    "id": "comm-13629",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-mtp，MTP 开）",
@@ -537659,7 +537697,7 @@
     "source_id": "src-a9b7d737f2"
   },
   {
-    "id": "comm-13629",
+    "id": "comm-13630",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -537696,7 +537734,7 @@
     "source_id": "src-8e4cbb0960"
   },
   {
-    "id": "comm-13630",
+    "id": "comm-13631",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（DFlash 开）",
@@ -537733,7 +537771,7 @@
     "source_id": "src-f381d2a30f"
   },
   {
-    "id": "comm-13631",
+    "id": "comm-13632",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6e-mtp，MTP 开）",
@@ -537771,7 +537809,7 @@
     "source_id": "src-2d80434ace"
   },
   {
-    "id": "comm-13632",
+    "id": "comm-13633",
     "category": "text",
     "model": "Qwen3.8-Flash-Next-Uncensored",
     "quant": "5bit（页面模型名 Qwen3.8-Flash-Next-Uncensored-oQ5e-mtp，MTP 开）",
@@ -537809,7 +537847,7 @@
     "source_id": "src-0baa47d931"
   },
   {
-    "id": "comm-13633",
+    "id": "comm-13634",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -537847,7 +537885,7 @@
     "source_id": "src-811a9785f5"
   },
   {
-    "id": "comm-13634",
+    "id": "comm-13635",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "2bit（页面模型名 Qwen4-35B-A3B-oQ2.5e-mtp，MTP 开）",
@@ -537885,7 +537923,7 @@
     "source_id": "src-364923ab13"
   },
   {
-    "id": "comm-13635",
+    "id": "comm-13636",
     "category": "text",
     "model": "Gemma 4 26B-A4B-heretic",
     "quant": "4bit",
@@ -537921,7 +537959,7 @@
     "source_id": "src-388943a100"
   },
   {
-    "id": "comm-13636",
+    "id": "comm-13637",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -537959,7 +537997,7 @@
     "source_id": "src-709ff4d75e"
   },
   {
-    "id": "comm-13637",
+    "id": "comm-13638",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（DFlash 开）",
@@ -537996,7 +538034,7 @@
     "source_id": "src-4e38b8745b"
   },
   {
-    "id": "comm-13638",
+    "id": "comm-13639",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -538033,7 +538071,7 @@
     "source_id": "src-97a3d1b12c"
   },
   {
-    "id": "comm-13639",
+    "id": "comm-13640",
     "category": "text",
     "model": "Qwen3.5-9B",
     "quant": "4bit",
@@ -538069,7 +538107,7 @@
     "source_id": "src-fb9be3c6f1"
   },
   {
-    "id": "comm-13640",
+    "id": "comm-13641",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（页面模型名 Qwen4-35B-A3B-oQ8e-mtp，MTP 开）",
@@ -538107,7 +538145,7 @@
     "source_id": "src-19e2e33b8a"
   },
   {
-    "id": "comm-13641",
+    "id": "comm-13642",
     "category": "text",
     "model": "Qwen2.5-Coder-7B-Instruct",
     "quant": "4bit",
@@ -538143,7 +538181,7 @@
     "source_id": "src-ba352858ea"
   },
   {
-    "id": "comm-13642",
+    "id": "comm-13643",
     "category": "text",
     "model": "Gemma 4 26B-A4B",
     "quant": "4bit",
@@ -538179,7 +538217,7 @@
     "source_id": "src-443f52a086"
   },
   {
-    "id": "comm-13643",
+    "id": "comm-13644",
     "category": "text",
     "model": "Qwen3.5-4B-Heretic",
     "quant": "4bit",
@@ -538215,7 +538253,7 @@
     "source_id": "src-0880650b4f"
   },
   {
-    "id": "comm-13644",
+    "id": "comm-13645",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -538251,7 +538289,7 @@
     "source_id": "src-50060b70ee"
   },
   {
-    "id": "comm-13645",
+    "id": "comm-13646",
     "category": "text",
     "model": "Nanbeige4.3-3B",
     "quant": "8bit",
@@ -538287,7 +538325,7 @@
     "source_id": "src-6d3869abb1"
   },
   {
-    "id": "comm-13646",
+    "id": "comm-13647",
     "category": "text",
     "model": "Raon-1-nano",
     "quant": "页面没写量化",
@@ -538320,7 +538358,7 @@
     "source_id": "src-e15da04f96"
   },
   {
-    "id": "comm-13647",
+    "id": "comm-13648",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -538358,7 +538396,7 @@
     "source_id": "src-94f9e0636b"
   },
   {
-    "id": "comm-13648",
+    "id": "comm-13649",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（页面模型名 Qwen4-35B-A3B-oQ8e-fp16-mtp，MTP 开）",
@@ -538397,7 +538435,7 @@
     "source_id": "src-28fc46d294"
   },
   {
-    "id": "comm-13649",
+    "id": "comm-13650",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "4bit（页面模型名 GLM-5.3-Flash-oQ4h-mtp，MTP 开）",
@@ -538435,7 +538473,7 @@
     "source_id": "src-f5ab9f08fc"
   },
   {
-    "id": "comm-13650",
+    "id": "comm-13651",
     "category": "text",
     "model": "DeepSeek-V4.1-Flash-1017-abliterated",
     "quant": "页面没写量化（页面模型名 DeepSeek-V4.1-Flash-1017-abliterated-oQ4e-mtp，MTP 开）",
@@ -538474,7 +538512,7 @@
     "source_id": "src-e229b7d260"
   },
   {
-    "id": "comm-13651",
+    "id": "comm-13652",
     "category": "text",
     "model": "Qwen3.6-35B-A3B",
     "quant": "4bit",
@@ -538510,7 +538548,7 @@
     "source_id": "src-7d13a0fb73"
   },
   {
-    "id": "comm-13652",
+    "id": "comm-13653",
     "category": "text",
     "model": "MiMo-V2.6-Flash-RL",
     "quant": "4bit（页面模型名 MiMo-V2.6-Flash-RL-MLX-4bit-MTP，MTP 开）",
@@ -538547,7 +538585,7 @@
     "source_id": "src-7e5b004f9f"
   },
   {
-    "id": "comm-13653",
+    "id": "comm-13654",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -538585,7 +538623,7 @@
     "source_id": "src-61b217184c"
   },
   {
-    "id": "comm-13654",
+    "id": "comm-13655",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -538622,7 +538660,7 @@
     "source_id": "src-71f77e6f53"
   },
   {
-    "id": "comm-13655",
+    "id": "comm-13656",
     "category": "text",
     "model": "Swift-Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -538659,7 +538697,7 @@
     "source_id": "src-14448f98fe"
   },
   {
-    "id": "comm-13656",
+    "id": "comm-13657",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6e-mtp，MTP 开）",
@@ -538697,7 +538735,7 @@
     "source_id": "src-f21672f3f3"
   },
   {
-    "id": "comm-13657",
+    "id": "comm-13658",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -538733,7 +538771,7 @@
     "source_id": "src-384986f6dc"
   },
   {
-    "id": "comm-13658",
+    "id": "comm-13659",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "6bit（页面模型名 GLM-5.3-Flash-oQ6h-mtp，MTP 开）",
@@ -538771,7 +538809,7 @@
     "source_id": "src-544024cfb3"
   },
   {
-    "id": "comm-13659",
+    "id": "comm-13660",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6h-mtp，MTP 开）",
@@ -538809,7 +538847,7 @@
     "source_id": "src-3b6702ea48"
   },
   {
-    "id": "comm-13660",
+    "id": "comm-13661",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -538847,7 +538885,7 @@
     "source_id": "src-f4ce089358"
   },
   {
-    "id": "comm-13661",
+    "id": "comm-13662",
     "category": "text",
     "model": "LFM3-1.7B",
     "quant": "8bit",
@@ -538883,7 +538921,7 @@
     "source_id": "src-8ec32ea1c2"
   },
   {
-    "id": "comm-13662",
+    "id": "comm-13663",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3h-mtp，MTP 开）",
@@ -538921,7 +538959,7 @@
     "source_id": "src-ee0fb5b503"
   },
   {
-    "id": "comm-13663",
+    "id": "comm-13664",
     "category": "text",
     "model": "Qwen3-Coder-30B-A3B-Instruct",
     "quant": "4bit",
@@ -538957,7 +538995,7 @@
     "source_id": "src-bc9ed828db"
   },
   {
-    "id": "comm-13664",
+    "id": "comm-13665",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-Uncensored-oQ4h-ngram-mtp，MTP 开）",
@@ -538995,7 +539033,7 @@
     "source_id": "src-53e0713a8e"
   },
   {
-    "id": "comm-13665",
+    "id": "comm-13666",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6h-ngram-mtp，MTP 开）",
@@ -539033,7 +539071,7 @@
     "source_id": "src-1a30ab48f8"
   },
   {
-    "id": "comm-13666",
+    "id": "comm-13667",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -539070,7 +539108,7 @@
     "source_id": "src-e2f53d99ad"
   },
   {
-    "id": "comm-13667",
+    "id": "comm-13668",
     "category": "text",
     "model": "Swift-Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -539107,7 +539145,7 @@
     "source_id": "src-54bc04077e"
   },
   {
-    "id": "comm-13668",
+    "id": "comm-13669",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -539143,7 +539181,7 @@
     "source_id": "src-dba619046b"
   },
   {
-    "id": "comm-13669",
+    "id": "comm-13670",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "2bit（页面模型名 Qwen4-35B-A3B-oQ2e-mtp，MTP 开）",
@@ -539181,7 +539219,7 @@
     "source_id": "src-94c7668dd2"
   },
   {
-    "id": "comm-13670",
+    "id": "comm-13671",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -539218,7 +539256,7 @@
     "source_id": "src-39ba58bf91"
   },
   {
-    "id": "comm-13671",
+    "id": "comm-13672",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored-VL",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-Uncensored-VL-MLX-4bit，MTP 开）",
@@ -539256,7 +539294,7 @@
     "source_id": "src-dd05382aad"
   },
   {
-    "id": "comm-13672",
+    "id": "comm-13673",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "页面没写量化（DFlash 开）",
@@ -539291,7 +539329,7 @@
     "source_id": "src-fdc31e1e85"
   },
   {
-    "id": "comm-13673",
+    "id": "comm-13674",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6h-ngram-mtp，MTP 开）",
@@ -539329,7 +539367,7 @@
     "source_id": "src-576cab0fdd"
   },
   {
-    "id": "comm-13674",
+    "id": "comm-13675",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6e-mtp，MTP 开）",
@@ -539367,7 +539405,7 @@
     "source_id": "src-78e5284bc4"
   },
   {
-    "id": "comm-13675",
+    "id": "comm-13676",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（DFlash 开）",
@@ -539404,7 +539442,7 @@
     "source_id": "src-028f1b556d"
   },
   {
-    "id": "comm-13676",
+    "id": "comm-13677",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "4bit（页面模型名 Inkling-2-Mini-oQ4e-mtp，MTP 开）",
@@ -539441,7 +539479,7 @@
     "source_id": "src-0a701fffc3"
   },
   {
-    "id": "comm-13677",
+    "id": "comm-13678",
     "category": "text",
     "model": "lmstudio-community--Qwen4-35B-A3B",
     "quant": "4bit",
@@ -539477,7 +539515,7 @@
     "source_id": "src-00527c29d6"
   },
   {
-    "id": "comm-13678",
+    "id": "comm-13679",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-fp16-mtp，MTP 开）",
@@ -539516,7 +539554,7 @@
     "source_id": "src-0a89b4c78b"
   },
   {
-    "id": "comm-13679",
+    "id": "comm-13680",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 mlx-community--Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -539554,7 +539592,7 @@
     "source_id": "src-9efaf991fe"
   },
   {
-    "id": "comm-13680",
+    "id": "comm-13681",
     "category": "text",
     "model": "Qwen4-35B-A3B-Unbound",
     "quant": "4bit（DFlash 开）",
@@ -539591,7 +539629,7 @@
     "source_id": "src-c3b85f451e"
   },
   {
-    "id": "comm-13681",
+    "id": "comm-13682",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -539629,7 +539667,7 @@
     "source_id": "src-4e500f2d66"
   },
   {
-    "id": "comm-13682",
+    "id": "comm-13683",
     "category": "text",
     "model": "Qwen3.6-35B-A3B",
     "quant": "4bit（页面模型名 Qwen3.6-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -539667,7 +539705,7 @@
     "source_id": "src-5990c598b6"
   },
   {
-    "id": "comm-13683",
+    "id": "comm-13684",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-ngram-mtp，MTP 开）",
@@ -539705,7 +539743,7 @@
     "source_id": "src-73900e292c"
   },
   {
-    "id": "comm-13684",
+    "id": "comm-13685",
     "category": "text",
     "model": "Gemma 4 E2B-qat-OptiQ",
     "quant": "页面没写量化",
@@ -539738,7 +539776,7 @@
     "source_id": "src-e23d77cb44"
   },
   {
-    "id": "comm-13685",
+    "id": "comm-13686",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-mtp，MTP 开）",
@@ -539776,7 +539814,7 @@
     "source_id": "src-588eecd40c"
   },
   {
-    "id": "comm-13686",
+    "id": "comm-13687",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（DFlash 开）",
@@ -539813,7 +539851,7 @@
     "source_id": "src-5f0b2f88a3"
   },
   {
-    "id": "comm-13687",
+    "id": "comm-13688",
     "category": "text",
     "model": "Qwen3.8-27B",
     "quant": "4bit",
@@ -539849,7 +539887,7 @@
     "source_id": "src-bbf85246fc"
   },
   {
-    "id": "comm-13688",
+    "id": "comm-13689",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -539885,7 +539923,7 @@
     "source_id": "src-68b71e3d3e"
   },
   {
-    "id": "comm-13689",
+    "id": "comm-13690",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "2bit（页面模型名 GLM-5.3-Flash-oQ2h-mtp，MTP 开）",
@@ -539923,7 +539961,7 @@
     "source_id": "src-0457615ba1"
   },
   {
-    "id": "comm-13690",
+    "id": "comm-13691",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -539960,7 +539998,7 @@
     "source_id": "src-c0c6dd6275"
   },
   {
-    "id": "comm-13691",
+    "id": "comm-13692",
     "category": "text",
     "model": "Qwen-concept-3.8-27B",
     "quant": "4bit（页面模型名 Qwen-concept-3.8-27B-oQ4e-fp16-mtp，MTP 开）",
@@ -539999,7 +540037,7 @@
     "source_id": "src-77fe9bc670"
   },
   {
-    "id": "comm-13692",
+    "id": "comm-13693",
     "category": "text",
     "model": "Qwen3.5-35B-A3B",
     "quant": "4bit",
@@ -540035,7 +540073,7 @@
     "source_id": "src-f5431ba236"
   },
   {
-    "id": "comm-13693",
+    "id": "comm-13694",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -540073,7 +540111,7 @@
     "source_id": "src-21d7056837"
   },
   {
-    "id": "comm-13694",
+    "id": "comm-13695",
     "category": "text",
     "model": "Qwen-concept-3.8-27B",
     "quant": "4bit（页面模型名 Qwen-concept-3.8-27B-oQ4e-mtp，MTP 开）",
@@ -540111,7 +540149,7 @@
     "source_id": "src-2ce63ec64b"
   },
   {
-    "id": "comm-13695",
+    "id": "comm-13696",
     "category": "text",
     "model": "Qwen4-35B-A3B-uncensored",
     "quant": "4bit",
@@ -540147,7 +540185,7 @@
     "source_id": "src-451b304dee"
   },
   {
-    "id": "comm-13696",
+    "id": "comm-13697",
     "category": "text",
     "model": "Qwen3-4B",
     "quant": "4bit",
@@ -540183,7 +540221,7 @@
     "source_id": "src-ef116df47a"
   },
   {
-    "id": "comm-13697",
+    "id": "comm-13698",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-ngram-mtp，MTP 开）",
@@ -540221,7 +540259,7 @@
     "source_id": "src-05744963e7"
   },
   {
-    "id": "comm-13698",
+    "id": "comm-13699",
     "category": "text",
     "model": "Qwen-concept-3.8-27B",
     "quant": "4bit（页面模型名 Qwen-concept-3.8-27B-oQ4-mtp，MTP 开）",
@@ -540259,7 +540297,7 @@
     "source_id": "src-9eeb373089"
   },
   {
-    "id": "comm-13699",
+    "id": "comm-13700",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3h-mtp，MTP 开）",
@@ -540297,7 +540335,7 @@
     "source_id": "src-d786f138a4"
   },
   {
-    "id": "comm-13700",
+    "id": "comm-13701",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -540335,7 +540373,7 @@
     "source_id": "src-bb73fef003"
   },
   {
-    "id": "comm-13701",
+    "id": "comm-13702",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -540371,7 +540409,7 @@
     "source_id": "src-b0a171c590"
   },
   {
-    "id": "comm-13702",
+    "id": "comm-13703",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit",
@@ -540407,7 +540445,7 @@
     "source_id": "src-5afe9ef04c"
   },
   {
-    "id": "comm-13703",
+    "id": "comm-13704",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3h-mtp，MTP 开）",
@@ -540445,7 +540483,7 @@
     "source_id": "src-87dcaa1b81"
   },
   {
-    "id": "comm-13704",
+    "id": "comm-13705",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（DFlash 开）",
@@ -540482,7 +540520,7 @@
     "source_id": "src-c76001f8ef"
   },
   {
-    "id": "comm-13705",
+    "id": "comm-13706",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -540520,7 +540558,7 @@
     "source_id": "src-489a03b833"
   },
   {
-    "id": "comm-13706",
+    "id": "comm-13707",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -540558,7 +540596,7 @@
     "source_id": "src-a715dffd69"
   },
   {
-    "id": "comm-13707",
+    "id": "comm-13708",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -540595,7 +540633,7 @@
     "source_id": "src-7b9a809c73"
   },
   {
-    "id": "comm-13708",
+    "id": "comm-13709",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -540632,7 +540670,7 @@
     "source_id": "src-cda212b919"
   },
   {
-    "id": "comm-13709",
+    "id": "comm-13710",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "8bit",
@@ -540668,7 +540706,7 @@
     "source_id": "src-c3f6d7bc51"
   },
   {
-    "id": "comm-13710",
+    "id": "comm-13711",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6h-ngram-mtp，MTP 开）",
@@ -540706,7 +540744,7 @@
     "source_id": "src-2031ed34e8"
   },
   {
-    "id": "comm-13711",
+    "id": "comm-13712",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（DFlash 开）",
@@ -540743,7 +540781,7 @@
     "source_id": "src-cf0f66eda2"
   },
   {
-    "id": "comm-13712",
+    "id": "comm-13713",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -540779,7 +540817,7 @@
     "source_id": "src-6106d9aac5"
   },
   {
-    "id": "comm-13713",
+    "id": "comm-13714",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -540815,7 +540853,7 @@
     "source_id": "src-1a13f5a05b"
   },
   {
-    "id": "comm-13714",
+    "id": "comm-13715",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "3bit（页面模型名 Inkling-2-Mini-oQ3e-mtp，MTP 开）",
@@ -540852,7 +540890,7 @@
     "source_id": "src-3a3cadf48b"
   },
   {
-    "id": "comm-13715",
+    "id": "comm-13716",
     "category": "text",
     "model": "OsaurusAI--Nanbeige4.3-33B-JANG_4D",
     "quant": "4bit",
@@ -540888,7 +540926,7 @@
     "source_id": "src-0a7b3e02f3"
   },
   {
-    "id": "comm-13716",
+    "id": "comm-13717",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "4bit（页面模型名 Inkling-2-Mini-oQ4e-mtp，MTP 开）",
@@ -540925,7 +540963,7 @@
     "source_id": "src-6461b9dcff"
   },
   {
-    "id": "comm-13717",
+    "id": "comm-13718",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "6bit（页面模型名 Qwen3.8-Flash-Next-oQ6e-mtp，MTP 开）",
@@ -540963,7 +541001,7 @@
     "source_id": "src-39a1397dda"
   },
   {
-    "id": "comm-13718",
+    "id": "comm-13719",
     "category": "text",
     "model": "Gemma 4 31B",
     "quant": "4bit",
@@ -540999,7 +541037,7 @@
     "source_id": "src-81d9d85aad"
   },
   {
-    "id": "comm-13719",
+    "id": "comm-13720",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -541035,7 +541073,7 @@
     "source_id": "src-8b4be37221"
   },
   {
-    "id": "comm-13720",
+    "id": "comm-13721",
     "category": "text",
     "model": "Qwen4-Unbound",
     "quant": "4bit",
@@ -541070,7 +541108,7 @@
     "source_id": "src-78adb76e5e"
   },
   {
-    "id": "comm-13721",
+    "id": "comm-13722",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-ngram-mtp，MTP 开）",
@@ -541108,7 +541146,7 @@
     "source_id": "src-5a4f2cdb0e"
   },
   {
-    "id": "comm-13722",
+    "id": "comm-13723",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（DFlash 开）",
@@ -541145,7 +541183,7 @@
     "source_id": "src-dff2a7423b"
   },
   {
-    "id": "comm-13723",
+    "id": "comm-13724",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "2bit（页面模型名 Qwen3.8-Flash-Next-oQ2h-mtp，MTP 开）",
@@ -541183,7 +541221,7 @@
     "source_id": "src-23010c4c78"
   },
   {
-    "id": "comm-13724",
+    "id": "comm-13725",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-mtp，MTP 开）",
@@ -541221,7 +541259,7 @@
     "source_id": "src-448fbc3edb"
   },
   {
-    "id": "comm-13725",
+    "id": "comm-13726",
     "category": "text",
     "model": "Ornith-1.5-9B",
     "quant": "8bit",
@@ -541257,7 +541295,7 @@
     "source_id": "src-caab4e84d9"
   },
   {
-    "id": "comm-13726",
+    "id": "comm-13727",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（DFlash 开）",
@@ -541294,7 +541332,7 @@
     "source_id": "src-c748e97426"
   },
   {
-    "id": "comm-13727",
+    "id": "comm-13728",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3h-mtp，MTP 开）",
@@ -541332,7 +541370,7 @@
     "source_id": "src-43396ff530"
   },
   {
-    "id": "comm-13728",
+    "id": "comm-13729",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -541368,7 +541406,7 @@
     "source_id": "src-17d0218ba6"
   },
   {
-    "id": "comm-13729",
+    "id": "comm-13730",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（DFlash 开）",
@@ -541405,7 +541443,7 @@
     "source_id": "src-91fcfed3bd"
   },
   {
-    "id": "comm-13730",
+    "id": "comm-13731",
     "category": "text",
     "model": "Qwen4-35B-A3B-Unbound",
     "quant": "4bit（DFlash 开）",
@@ -541442,7 +541480,7 @@
     "source_id": "src-c625047e79"
   },
   {
-    "id": "comm-13731",
+    "id": "comm-13732",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -541480,7 +541518,7 @@
     "source_id": "src-38a9732937"
   },
   {
-    "id": "comm-13732",
+    "id": "comm-13733",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6e-mtp，MTP 开）",
@@ -541518,7 +541556,7 @@
     "source_id": "src-c558740652"
   },
   {
-    "id": "comm-13733",
+    "id": "comm-13734",
     "category": "text",
     "model": "Qwen4-35B-A3B-Unbound",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-Unbound-MLX-4bit，MTP 开）",
@@ -541556,7 +541594,7 @@
     "source_id": "src-74c144133b"
   },
   {
-    "id": "comm-13734",
+    "id": "comm-13735",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -541594,7 +541632,7 @@
     "source_id": "src-de1cfd7ab7"
   },
   {
-    "id": "comm-13735",
+    "id": "comm-13736",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -541630,7 +541668,7 @@
     "source_id": "src-dc0ede537b"
   },
   {
-    "id": "comm-13736",
+    "id": "comm-13737",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -541667,7 +541705,7 @@
     "source_id": "src-e992498994"
   },
   {
-    "id": "comm-13737",
+    "id": "comm-13738",
     "category": "text",
     "model": "Qwen3.5-9B",
     "quant": "4bit",
@@ -541703,7 +541741,7 @@
     "source_id": "src-68ef486078"
   },
   {
-    "id": "comm-13738",
+    "id": "comm-13739",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -541741,7 +541779,7 @@
     "source_id": "src-38fa17946e"
   },
   {
-    "id": "comm-13739",
+    "id": "comm-13740",
     "category": "text",
     "model": "NVIDIA-Nemotron-3-Nano-30B-A3B",
     "quant": "6bit",
@@ -541777,7 +541815,7 @@
     "source_id": "src-40142dac58"
   },
   {
-    "id": "comm-13740",
+    "id": "comm-13741",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -541815,7 +541853,7 @@
     "source_id": "src-b24dbc50e0"
   },
   {
-    "id": "comm-13741",
+    "id": "comm-13742",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6e-mtp，MTP 开）",
@@ -541853,7 +541891,7 @@
     "source_id": "src-b029448d26"
   },
   {
-    "id": "comm-13742",
+    "id": "comm-13743",
     "category": "text",
     "model": "DTDW-Sage-Evolve-35B",
     "quant": "6bit（页面模型名 DTDW-Sage-Evolve-35B-oQ6e-mtp，MTP 开）",
@@ -541891,7 +541929,7 @@
     "source_id": "src-4979db7d76"
   },
   {
-    "id": "comm-13743",
+    "id": "comm-13744",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-ngram-mtp，MTP 开）",
@@ -541929,7 +541967,7 @@
     "source_id": "src-0d2fedd8e9"
   },
   {
-    "id": "comm-13744",
+    "id": "comm-13745",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -541966,7 +542004,7 @@
     "source_id": "src-e43ee345ca"
   },
   {
-    "id": "comm-13745",
+    "id": "comm-13746",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（页面模型名 Qwen4-35B-A3B-oQ6e-mtp，MTP 开）",
@@ -542004,7 +542042,7 @@
     "source_id": "src-9d7d106aca"
   },
   {
-    "id": "comm-13746",
+    "id": "comm-13747",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "3bit（页面模型名 Qwen3.8-Flash-Next-oQ3h-ngram-mtp，MTP 开）",
@@ -542042,7 +542080,7 @@
     "source_id": "src-2718be0878"
   },
   {
-    "id": "comm-13747",
+    "id": "comm-13748",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-Uncensored-MLX-oQ4e，MTP 开）",
@@ -542080,7 +542118,7 @@
     "source_id": "src-bfaf551f35"
   },
   {
-    "id": "comm-13748",
+    "id": "comm-13749",
     "category": "text",
     "model": "Gemma 4 E2B",
     "quant": "4bit",
@@ -542115,7 +542153,7 @@
     "source_id": "src-a1e78b592e"
   },
   {
-    "id": "comm-13749",
+    "id": "comm-13750",
     "category": "text",
     "model": "Ornith-1.5-9B",
     "quant": "6bit（页面模型名 Ornith-1.5-9B-oQ6e-mtp，MTP 开）",
@@ -542153,7 +542191,7 @@
     "source_id": "src-ed26caac97"
   },
   {
-    "id": "comm-13750",
+    "id": "comm-13751",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（DFlash 开）",
@@ -542190,7 +542228,7 @@
     "source_id": "src-0715596e9d"
   },
   {
-    "id": "comm-13751",
+    "id": "comm-13752",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -542228,7 +542266,7 @@
     "source_id": "src-47cdbff01d"
   },
   {
-    "id": "comm-13752",
+    "id": "comm-13753",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-mtp，MTP 开）",
@@ -542266,7 +542304,7 @@
     "source_id": "src-5a3dd6fd23"
   },
   {
-    "id": "comm-13753",
+    "id": "comm-13754",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "2bit（页面模型名 Qwen4-35B-A3B-oQ2e-mtp，MTP 开）",
@@ -542304,7 +542342,7 @@
     "source_id": "src-33d47a2a17"
   },
   {
-    "id": "comm-13754",
+    "id": "comm-13755",
     "category": "text",
     "model": "pplx-decider-flash-v1.3",
     "quant": "4bit",
@@ -542339,7 +542377,7 @@
     "source_id": "src-28ab96169b"
   },
   {
-    "id": "comm-13755",
+    "id": "comm-13756",
     "category": "text",
     "model": "Mistral-Small-3.2-24B-Instruct-2506",
     "quant": "4bit",
@@ -542375,7 +542413,7 @@
     "source_id": "src-80617ecdd2"
   },
   {
-    "id": "comm-13756",
+    "id": "comm-13757",
     "category": "text",
     "model": "Qwen3.8-27B",
     "quant": "4bit（页面模型名 Qwen3.8-27B-oQ4e-mtp，MTP 开）",
@@ -542413,7 +542451,7 @@
     "source_id": "src-11a448314c"
   },
   {
-    "id": "comm-13757",
+    "id": "comm-13758",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -542451,7 +542489,7 @@
     "source_id": "src-74940b5c52"
   },
   {
-    "id": "comm-13758",
+    "id": "comm-13759",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（DFlash 开）",
@@ -542488,7 +542526,7 @@
     "source_id": "src-78148be093"
   },
   {
-    "id": "comm-13759",
+    "id": "comm-13760",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（DFlash 开）",
@@ -542525,7 +542563,7 @@
     "source_id": "src-8c3d722e62"
   },
   {
-    "id": "comm-13760",
+    "id": "comm-13761",
     "category": "text",
     "model": "medgemma-2-E4B-it",
     "quant": "4bit",
@@ -542560,7 +542598,7 @@
     "source_id": "src-801d905171"
   },
   {
-    "id": "comm-13761",
+    "id": "comm-13762",
     "category": "text",
     "model": "medgemma-2-E4B-it-bf16",
     "quant": "bf16",
@@ -542595,7 +542633,7 @@
     "source_id": "src-490ef6eb0d"
   },
   {
-    "id": "comm-13762",
+    "id": "comm-13763",
     "category": "text",
     "model": "medgemma-2-26B-A4B-it",
     "quant": "4bit",
@@ -542631,7 +542669,7 @@
     "source_id": "src-1c688d78a4"
   },
   {
-    "id": "comm-13763",
+    "id": "comm-13764",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -542669,7 +542707,7 @@
     "source_id": "src-1ff09509aa"
   },
   {
-    "id": "comm-13764",
+    "id": "comm-13765",
     "category": "text",
     "model": "Gemma 4 E2B",
     "quant": "4bit",
@@ -542704,7 +542742,7 @@
     "source_id": "src-ac77b30546"
   },
   {
-    "id": "comm-13765",
+    "id": "comm-13766",
     "category": "text",
     "model": "Qwen3.8-27B",
     "quant": "4bit（页面模型名 Qwen3.8-27B-oQ4e-fp16-mtp，MTP 开）",
@@ -542743,7 +542781,7 @@
     "source_id": "src-c6012b1337"
   },
   {
-    "id": "comm-13766",
+    "id": "comm-13767",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "4bit（DFlash 开）",
@@ -542780,7 +542818,7 @@
     "source_id": "src-d4e55c8921"
   },
   {
-    "id": "comm-13767",
+    "id": "comm-13768",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "5bit（DFlash 开）",
@@ -542817,7 +542855,7 @@
     "source_id": "src-0e4f644465"
   },
   {
-    "id": "comm-13768",
+    "id": "comm-13769",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（DFlash 开）",
@@ -542854,7 +542892,7 @@
     "source_id": "src-334fe4a4d4"
   },
   {
-    "id": "comm-13769",
+    "id": "comm-13770",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（DFlash 开）",
@@ -542891,7 +542929,7 @@
     "source_id": "src-967e92a8cc"
   },
   {
-    "id": "comm-13770",
+    "id": "comm-13771",
     "category": "text",
     "model": "medgemma-2-E4B-it",
     "quant": "8bit",
@@ -542926,7 +542964,7 @@
     "source_id": "src-a9fb742221"
   },
   {
-    "id": "comm-13771",
+    "id": "comm-13772",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit",
@@ -542962,7 +543000,7 @@
     "source_id": "src-cba5fd2a11"
   },
   {
-    "id": "comm-13772",
+    "id": "comm-13773",
     "category": "text",
     "model": "DeepSeek-V4.1-Flash-1017",
     "quant": "页面没写量化（页面模型名 DeepSeek-V4.1-Flash-1017-oQ2.9h-ngram-mtp，MTP 开）",
@@ -542999,7 +543037,7 @@
     "source_id": "src-c32f9e13fa"
   },
   {
-    "id": "comm-13773",
+    "id": "comm-13774",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -543036,7 +543074,7 @@
     "source_id": "src-ccad25ac05"
   },
   {
-    "id": "comm-13774",
+    "id": "comm-13775",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -543074,7 +543112,7 @@
     "source_id": "src-a9d7ca9d82"
   },
   {
-    "id": "comm-13775",
+    "id": "comm-13776",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "3bit（页面模型名 Qwen4-35B-A3B-oQ3e-mtp，MTP 开）",
@@ -543112,7 +543150,7 @@
     "source_id": "src-a06d859a2c"
   },
   {
-    "id": "comm-13776",
+    "id": "comm-13777",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -543149,7 +543187,7 @@
     "source_id": "src-4a3c41aef6"
   },
   {
-    "id": "comm-13777",
+    "id": "comm-13778",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "6bit（DFlash 开）",
@@ -543186,7 +543224,7 @@
     "source_id": "src-5689e4105e"
   },
   {
-    "id": "comm-13778",
+    "id": "comm-13779",
     "category": "text",
     "model": "Qwen3.8-27B-AWQ-4.85bpw",
     "quant": "页面没写量化（页面模型名 Qwen3.8-27B-AWQ-4.85bpw，MTP 开）",
@@ -543224,7 +543262,7 @@
     "source_id": "src-cbf2a780d3"
   },
   {
-    "id": "comm-13779",
+    "id": "comm-13780",
     "category": "text",
     "model": "GLM-5.3-Flash-Abliterated",
     "quant": "4bit（页面模型名 GLM-5.3-Flash-Abliterated-MLX-4bit，MTP 开）",
@@ -543263,7 +543301,7 @@
     "source_id": "src-cd78eafee3"
   },
   {
-    "id": "comm-13780",
+    "id": "comm-13781",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "4bit（页面模型名 Inkling-2-Mini-oQ4e-mtp，MTP 开）",
@@ -543300,7 +543338,7 @@
     "source_id": "src-4a8bd64351"
   },
   {
-    "id": "comm-13781",
+    "id": "comm-13782",
     "category": "text",
     "model": "Qwen4-35B-LayerFit",
     "quant": "6bit（页面模型名 Qwen4-35B-LayerFit-MLX-6bit，MTP 开）",
@@ -543338,7 +543376,7 @@
     "source_id": "src-4036ab0e50"
   },
   {
-    "id": "comm-13782",
+    "id": "comm-13783",
     "category": "text",
     "model": "Nanbeige4.3-3B",
     "quant": "8bit",
@@ -543374,7 +543412,7 @@
     "source_id": "src-ccc2a94fe9"
   },
   {
-    "id": "comm-13783",
+    "id": "comm-13784",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "4bit（页面模型名 Inkling-2-Mini-oQ4h-mtp，MTP 开）",
@@ -543411,7 +543449,7 @@
     "source_id": "src-7ca16abe58"
   },
   {
-    "id": "comm-13784",
+    "id": "comm-13785",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "4bit（页面模型名 GLM-5.3-Flash-oQ4e-mtp，MTP 开）",
@@ -543449,7 +543487,7 @@
     "source_id": "src-b406af037f"
   },
   {
-    "id": "comm-13785",
+    "id": "comm-13786",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "4bit",
@@ -543484,7 +543522,7 @@
     "source_id": "src-4f9c4a3a44"
   },
   {
-    "id": "comm-13786",
+    "id": "comm-13787",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "5bit（页面模型名 Qwen4-35B-A3B-Uncensored-MLX-oQ5，MTP 开）",
@@ -543522,7 +543560,7 @@
     "source_id": "src-f6726323ac"
   },
   {
-    "id": "comm-13787",
+    "id": "comm-13788",
     "category": "text",
     "model": "Nanbeige4.1-3B-heretic",
     "quant": "mxfp4",
@@ -543558,7 +543596,7 @@
     "source_id": "src-bae470a9cd"
   },
   {
-    "id": "comm-13788",
+    "id": "comm-13789",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -543596,7 +543634,7 @@
     "source_id": "src-42619d595c"
   },
   {
-    "id": "comm-13789",
+    "id": "comm-13790",
     "category": "text",
     "model": "Ornith-1.5-35B-A3B",
     "quant": "4bit（页面模型名 Ornith-1.5-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -543634,7 +543672,7 @@
     "source_id": "src-a8ae831578"
   },
   {
-    "id": "comm-13790",
+    "id": "comm-13791",
     "category": "text",
     "model": "Qwen3.8-Flash-Next-REAP-288",
     "quant": "2bit",
@@ -543670,7 +543708,7 @@
     "source_id": "src-135f2343a4"
   },
   {
-    "id": "comm-13791",
+    "id": "comm-13792",
     "category": "text",
     "model": "Qwen3.8-Flash-Next-REAP-288",
     "quant": "4bit",
@@ -543706,7 +543744,7 @@
     "source_id": "src-26171a8c40"
   },
   {
-    "id": "comm-13792",
+    "id": "comm-13793",
     "category": "text",
     "model": "flint-v1.1-int4",
     "quant": "页面没写量化",
@@ -543741,7 +543779,7 @@
     "source_id": "src-6b7a40c57c"
   },
   {
-    "id": "comm-13793",
+    "id": "comm-13794",
     "category": "text",
     "model": "Qwen3.8-27B",
     "quant": "4bit（页面模型名 Qwen3.8-27B-oQ4e-mtp，MTP 开）",
@@ -543779,7 +543817,7 @@
     "source_id": "src-3c0bbbc8ad"
   },
   {
-    "id": "comm-13794",
+    "id": "comm-13795",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（页面模型名 Qwen4-35B-A3B-oQ8e-mtp，MTP 开）",
@@ -543817,7 +543855,7 @@
     "source_id": "src-2e22d46d5e"
   },
   {
-    "id": "comm-13795",
+    "id": "comm-13796",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "4bit（页面模型名 Qwen3.8-Flash-Next-oQ4e-mtp，MTP 开）",
@@ -543855,7 +543893,7 @@
     "source_id": "src-78fa507c97"
   },
   {
-    "id": "comm-13796",
+    "id": "comm-13797",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -543892,7 +543930,7 @@
     "source_id": "src-467f44dcfa"
   },
   {
-    "id": "comm-13797",
+    "id": "comm-13798",
     "category": "text",
     "model": "Mistral-Small-4-119B-2603",
     "quant": "4bit",
@@ -543928,7 +543966,7 @@
     "source_id": "src-ff64552755"
   },
   {
-    "id": "comm-13798",
+    "id": "comm-13799",
     "category": "text",
     "model": "Qwen4-35B-A3B-Uncensored",
     "quant": "8bit（页面模型名 Qwen4-35B-A3B-Uncensored-oQ8h-mtp，MTP 开）",
@@ -543966,7 +544004,7 @@
     "source_id": "src-6f3aaa63e0"
   },
   {
-    "id": "comm-13799",
+    "id": "comm-13800",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "8bit（DFlash 开）",
@@ -544003,7 +544041,7 @@
     "source_id": "src-819fc0d955"
   },
   {
-    "id": "comm-13800",
+    "id": "comm-13801",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "3bit（页面模型名 Qwen3.8-Flash-Next-oQ3h-ngram-mtp，MTP 开）",
@@ -544041,7 +544079,7 @@
     "source_id": "src-27e62cd072"
   },
   {
-    "id": "comm-13801",
+    "id": "comm-13802",
     "category": "text",
     "model": "Gemma 4 E4B",
     "quant": "页面没写量化",
@@ -544074,7 +544112,7 @@
     "source_id": "src-62a320bcc0"
   },
   {
-    "id": "comm-13802",
+    "id": "comm-13803",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -544111,7 +544149,7 @@
     "source_id": "src-99ca296793"
   },
   {
-    "id": "comm-13803",
+    "id": "comm-13804",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4e-mtp，MTP 开）",
@@ -544149,7 +544187,7 @@
     "source_id": "src-4a7b3bd4b5"
   },
   {
-    "id": "comm-13804",
+    "id": "comm-13805",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "4bit（页面模型名 Inkling-2-Mini-oQ4e-mtp，MTP 开）",
@@ -544186,7 +544224,7 @@
     "source_id": "src-dfe3ff6e2e"
   },
   {
-    "id": "comm-13805",
+    "id": "comm-13806",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "6bit（页面模型名 Inkling-2-Mini-oQ6e-mtp，MTP 开）",
@@ -544223,7 +544261,7 @@
     "source_id": "src-a7445a6384"
   },
   {
-    "id": "comm-13806",
+    "id": "comm-13807",
     "category": "text",
     "model": "Swift-Qwen4-35B-A3B",
     "quant": "8bit（页面模型名 Swift-Qwen4-35B-A3B-oQ8e-mtp，MTP 开）",
@@ -544261,7 +544299,7 @@
     "source_id": "src-e6f83e6504"
   },
   {
-    "id": "comm-13807",
+    "id": "comm-13808",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "4bit（页面模型名 Inkling-2-Mini-oQ4h-mtp，MTP 开）",
@@ -544298,7 +544336,7 @@
     "source_id": "src-78e28457ac"
   },
   {
-    "id": "comm-13808",
+    "id": "comm-13809",
     "category": "text",
     "model": "GLM-5.3-Flash-Abliterated",
     "quant": "4bit（页面模型名 GLM-5.3-Flash-Abliterated-MLX-4bit，MTP 开）",
@@ -544337,7 +544375,7 @@
     "source_id": "src-f40ee88178"
   },
   {
-    "id": "comm-13809",
+    "id": "comm-13810",
     "category": "text",
     "model": "Swift-Qwen4-35B-A3B",
     "quant": "8bit（DFlash 开）",
@@ -544374,7 +544412,7 @@
     "source_id": "src-a50128678d"
   },
   {
-    "id": "comm-13810",
+    "id": "comm-13811",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "4bit（页面模型名 Qwen3.8-Flash-Next-oQ4e-fp16-mtp，MTP 开）",
@@ -544413,7 +544451,7 @@
     "source_id": "src-567aa08a55"
   },
   {
-    "id": "comm-13811",
+    "id": "comm-13812",
     "category": "text",
     "model": "GLM-5.3-Flash",
     "quant": "4bit（页面模型名 GLM-5.3-Flash-oQ4e-mtp，MTP 开）",
@@ -544451,7 +544489,7 @@
     "source_id": "src-8f400ee378"
   },
   {
-    "id": "comm-13812",
+    "id": "comm-13813",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（页面模型名 Qwen4-35B-A3B-oQ4h-mtp，MTP 开）",
@@ -544489,7 +544527,7 @@
     "source_id": "src-05fd7fa8ca"
   },
   {
-    "id": "comm-13813",
+    "id": "comm-13814",
     "category": "text",
     "model": "Qwen3.8-Flash-Next",
     "quant": "4bit（页面模型名 Qwen3.8-Flash-Next-oQ4e-mtp，MTP 开）",
@@ -544527,7 +544565,7 @@
     "source_id": "src-a801d67a97"
   },
   {
-    "id": "comm-13814",
+    "id": "comm-13815",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
@@ -544564,7 +544602,7 @@
     "source_id": "src-9d0c071f9b"
   },
   {
-    "id": "comm-13815",
+    "id": "comm-13816",
     "category": "text",
     "model": "Inkling 2 Mini",
     "quant": "4bit（DFlash 开）",
@@ -544600,7 +544638,7 @@
     "source_id": "src-08d6dcf87f"
   },
   {
-    "id": "comm-13816",
+    "id": "comm-13817",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（DFlash 开）",
