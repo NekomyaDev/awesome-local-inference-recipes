@@ -30,6 +30,8 @@ FAMILIES = [
     (r'^Qwopus', 'Qwopus'),
     # Reached 10 rows under 'Other' (2026-12-10 audit).
     (r'^Devstral', 'Devstral'),
+    # Reached 10 rows under 'Other' (2026-12-11 audit).
+    (r'^granite', 'Granite'),
 ]
 QUANT = [
     ('1bit', r'1-bit|\b1bit|\bI?Q1_'),
