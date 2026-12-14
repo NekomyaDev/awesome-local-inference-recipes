@@ -38568,14 +38568,14 @@
     "hardware_family": "Mac",
     "hardware_cost_text": "未核价",
     "hardware_cost_usd": null,
-    "context": null,
+    "context": "131072",
     "launch_command": null,
     "source_url": "https://github.com/LazyLocalLLM/m5-ultra-512-benchmarks/tree/main/findings/62_dsv41_tensorfold_142",
     "source_level": "宣称",
     "date": "2026-12-12",
     "measured_by": "LazyLocalLLM",
-    "metric": "GitHub 仓库（2026-12-12，@LazyLocalLLM）：作者的基准仓库 finding 62，单用户单台 Mac，TensorFold 1.4.2，默认草稿（DSpark 及其副本），关思考，模型自带采样器，4K 混合文本提示，输出 512 token，仓库汇总表的 5 次。混合文本的中位解码 73.4 作主值。5 次范围 70.8 到 76.2；贪心新代码最大值 108.6，代码中位 92.8；回复文本为答案。同时处理的请求数为 1（仓库写单用户）。公开的逐次原始数据没有核对，记为宣称。限定：风扇开到最大（不是功耗设置）；上下文没写具体值。 按规则 8（同一作者、同一台 Mac、同一模型和引擎）记在同一行的旧值，原文如下：TensorFold 1.3.4，贪心解码，Mac Studio M5 Ultra 512GB，原版 DeepSeek V4.1 Flash：105.7 作主值。同机同模型同提示，TensorFold 1.3.0（2026-11-20）为 75.2。作者把全部数字放在自己的数据站（帖内链接），帖内没有提示长度、上下文上限与同时处理的请求数，无逐次原始数据，记为宣称。",
-    "metric_en": "GitHub repo (2026-12-12, @LazyLocalLLM): Finding 62 in the author’s benchmark repo, a single user on one Mac, TensorFold 1.4.2 with the default drafts (DSpark and copies) and thinking off, the model’s own sampler, a 4K mixed-text prompt, 512 output tokens, 5 runs in the repo summary table. The median mixed-text decode of 73.4 is the headline. The 5 runs span 70.8 to 76.2; the greedy new-code maximum is 108.6 and the code median 92.8; the reply text is the answer. Number of simultaneous requests is 1 (the repo states a single user). Public per-run raw data was not verified, so this is a claim. Qualification: fans run at maximum (not a power setting); no context value is stated. Older values kept on this row under rule 8 (the same author, Mac, model and engine), as previously recorded: TensorFold 1.3.4, greedy decoding, Mac Studio M5 Ultra 512GB, the original DeepSeek V4.1 Flash: 105.7 is the headline. Same Mac, model and prompts on TensorFold 1.3.0 (2026-11-20): 75.2. The author keeps every number on his own data site (linked in the post); the post gives no prompt length, context limit or number of simultaneous requests and no per-run raw data, so this is a claim.",
+    "metric": "GitHub 仓库（2026-12-12，@LazyLocalLLM）：作者的基准仓库 finding 62，单用户单台 Mac，TensorFold 1.4.2，默认草稿（DSpark 及其副本），关思考，模型自带采样器，4K 混合文本提示，输出 512 token，仓库汇总表的 5 次。混合文本的中位解码 73.4 作主值。5 次范围 70.8 到 76.2；贪心新代码最大值 108.6，代码中位 92.8；回复文本为答案。同时处理的请求数为 1（仓库写单用户）。公开的逐次原始数据没有核对，记为宣称。限定：风扇开到最大（不是功耗设置）。 按规则 8（同一作者、同一台 Mac、同一模型和引擎）记在同一行的旧值，原文如下：TensorFold 1.3.4，贪心解码，Mac Studio M5 Ultra 512GB，原版 DeepSeek V4.1 Flash：105.7 作主值。同机同模型同提示，TensorFold 1.3.0（2026-11-20）为 75.2。作者把全部数字放在自己的数据站（帖内链接），帖内没有提示长度、上下文上限与同时处理的请求数，无逐次原始数据，记为宣称。",
+    "metric_en": "GitHub repo (2026-12-12, @LazyLocalLLM): Finding 62 in the author’s benchmark repo, a single user on one Mac, TensorFold 1.4.2 with the default drafts (DSpark and copies) and thinking off, the model’s own sampler, a 4K mixed-text prompt, 512 output tokens, 5 runs in the repo summary table. The median mixed-text decode of 73.4 is the headline. The 5 runs span 70.8 to 76.2; the greedy new-code maximum is 108.6 and the code median 92.8; the reply text is the answer. Number of simultaneous requests is 1 (the repo states a single user). Public per-run raw data was not verified, so this is a claim. Qualification: fans run at maximum (not a power setting). Older values kept on this row under rule 8 (the same author, Mac, model and engine), as previously recorded: TensorFold 1.3.4, greedy decoding, Mac Studio M5 Ultra 512GB, the original DeepSeek V4.1 Flash: 105.7 is the headline. Same Mac, model and prompts on TensorFold 1.3.0 (2026-11-20): 75.2. The author keeps every number on his own data site (linked in the post); the post gives no prompt length, context limit or number of simultaneous requests and no per-run raw data, so this is a claim.",
     "tok_s": 73.4,
     "concurrency": "单流",
     "source_note": "GitHub 仓库，作者本人；逐次原始数据未核对",
@@ -38585,11 +38585,13 @@
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
       "source_note": "GitHub repo by the author; per-run raw data not verified",
-      "engine_note": "TensorFold 1.4.2"
+      "engine_note": "TensorFold 1.4.2",
+      "context": "131072"
     },
     "model_family": "DeepSeek",
     "tags": [
       "MoE",
+      "long-context",
       "speculative"
     ],
     "source_id": "src-93e3148649"
@@ -489466,14 +489468,14 @@
     "hardware_family": "Mac",
     "hardware_cost_text": "未核价",
     "hardware_cost_usd": null,
-    "context": null,
+    "context": "262144",
     "launch_command": null,
     "source_url": "https://github.com/LazyLocalLLM/m5-ultra-512-benchmarks/tree/main/findings/59_tensorfold_142_refresh",
     "source_level": "宣称",
     "date": "2026-12-12",
     "measured_by": "LazyLocalLLM",
-    "metric": "GitHub 仓库（2026-12-12，@LazyLocalLLM）：作者的基准仓库 finding 59，单用户单台 Mac，TensorFold 1.4.2 加 z-lab 的 DFlash2 草稿，默认设置，模型自带采样器，4K 混合文本提示，输出 512 token，仓库汇总表的 5 次。混合文本的中位解码 140.4 作主值。5 次范围 124.0 到 146.4；贪心新代码最大值 323.2，代码中位 215.1；回复文本为答案。同时处理的请求数为 1（仓库写单用户）。公开的逐次原始数据没有核对，记为宣称。限定：风扇开到最大（不是功耗设置）；上下文没写具体值。",
-    "metric_en": "GitHub repo (2026-12-12, @LazyLocalLLM): Finding 59 in the author’s benchmark repo, a single user on one Mac, TensorFold 1.4.2 with the z-lab DFlash2 drafter at defaults, the model’s own sampler, a 4K mixed-text prompt, 512 output tokens, 5 runs in the repo summary table. The median mixed-text decode of 140.4 is the headline. The 5 runs span 124.0 to 146.4; the greedy new-code maximum is 323.2 and the code median 215.1; the reply text is the answer. Number of simultaneous requests is 1 (the repo states a single user). Public per-run raw data was not verified, so this is a claim. Qualification: fans run at maximum (not a power setting); no context value is stated.",
+    "metric": "GitHub 仓库（2026-12-12，@LazyLocalLLM）：作者的基准仓库 finding 59，单用户单台 Mac，TensorFold 1.4.2 加 z-lab 的 DFlash2 草稿，默认设置，模型自带采样器，4K 混合文本提示，输出 512 token，仓库汇总表的 5 次。混合文本的中位解码 140.4 作主值。5 次范围 124.0 到 146.4；贪心新代码最大值 323.2，代码中位 215.1；回复文本为答案。同时处理的请求数为 1（仓库写单用户）。公开的逐次原始数据没有核对，记为宣称。限定：风扇开到最大（不是功耗设置）。",
+    "metric_en": "GitHub repo (2026-12-12, @LazyLocalLLM): Finding 59 in the author’s benchmark repo, a single user on one Mac, TensorFold 1.4.2 with the z-lab DFlash2 drafter at defaults, the model’s own sampler, a 4K mixed-text prompt, 512 output tokens, 5 runs in the repo summary table. The median mixed-text decode of 140.4 is the headline. The 5 runs span 124.0 to 146.4; the greedy new-code maximum is 323.2 and the code median 215.1; the reply text is the answer. Number of simultaneous requests is 1 (the repo states a single user). Public per-run raw data was not verified, so this is a claim. Qualification: fans run at maximum (not a power setting).",
     "tok_s": 140.4,
     "concurrency": "单流",
     "source_note": "GitHub 仓库，作者本人；逐次原始数据未核对",
@@ -489483,12 +489485,14 @@
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
       "source_note": "GitHub repo by the author; per-run raw data not verified",
-      "engine_note": "TensorFold 1.4.2"
+      "engine_note": "TensorFold 1.4.2",
+      "context": "262144"
     },
     "model_family": "Qwen",
     "tags": [
       "4bit",
       "dense",
+      "long-context",
       "speculative"
     ],
     "source_id": "src-1236888b48"
@@ -489503,14 +489507,14 @@
     "hardware_family": "Mac",
     "hardware_cost_text": "未核价",
     "hardware_cost_usd": null,
-    "context": null,
+    "context": "131072",
     "launch_command": null,
     "source_url": "https://github.com/LazyLocalLLM/m5-ultra-512-benchmarks/tree/main/findings/59_tensorfold_142_refresh",
     "source_level": "宣称",
     "date": "2026-12-12",
     "measured_by": "LazyLocalLLM",
-    "metric": "GitHub 仓库（2026-12-12，@LazyLocalLLM）：作者的基准仓库 finding 59，单用户单台 Mac，TensorFold 1.4.2 加 incoai 的 DFlash2 草稿，关思考，模型自带采样器，4K 混合文本提示，输出 512 token，仓库汇总表的 5 次。混合文本的中位解码 84.7 作主值。5 次范围 79.4 到 86.8；贪心新代码最大值 106.5，代码中位 93.7；回复文本为答案。同时处理的请求数为 1（仓库写单用户）。公开的逐次原始数据没有核对，记为宣称。限定：风扇开到最大（不是功耗设置）；上下文没写具体值。",
-    "metric_en": "GitHub repo (2026-12-12, @LazyLocalLLM): Finding 59 in the author’s benchmark repo, a single user on one Mac, TensorFold 1.4.2 with the incoai DFlash2 drafter and thinking off, the model’s own sampler, a 4K mixed-text prompt, 512 output tokens, 5 runs in the repo summary table. The median mixed-text decode of 84.7 is the headline. The 5 runs span 79.4 to 86.8; the greedy new-code maximum is 106.5 and the code median 93.7; the reply text is the answer. Number of simultaneous requests is 1 (the repo states a single user). Public per-run raw data was not verified, so this is a claim. Qualification: fans run at maximum (not a power setting); no context value is stated.",
+    "metric": "GitHub 仓库（2026-12-12，@LazyLocalLLM）：作者的基准仓库 finding 59，单用户单台 Mac，TensorFold 1.4.2 加 incoai 的 DFlash2 草稿，关思考，模型自带采样器，4K 混合文本提示，输出 512 token，仓库汇总表的 5 次。混合文本的中位解码 84.7 作主值。5 次范围 79.4 到 86.8；贪心新代码最大值 106.5，代码中位 93.7；回复文本为答案。同时处理的请求数为 1（仓库写单用户）。公开的逐次原始数据没有核对，记为宣称。限定：风扇开到最大（不是功耗设置）。",
+    "metric_en": "GitHub repo (2026-12-12, @LazyLocalLLM): Finding 59 in the author’s benchmark repo, a single user on one Mac, TensorFold 1.4.2 with the incoai DFlash2 drafter and thinking off, the model’s own sampler, a 4K mixed-text prompt, 512 output tokens, 5 runs in the repo summary table. The median mixed-text decode of 84.7 is the headline. The 5 runs span 79.4 to 86.8; the greedy new-code maximum is 106.5 and the code median 93.7; the reply text is the answer. Number of simultaneous requests is 1 (the repo states a single user). Public per-run raw data was not verified, so this is a claim. Qualification: fans run at maximum (not a power setting).",
     "tok_s": 84.7,
     "concurrency": "单流",
     "source_note": "GitHub 仓库，作者本人；逐次原始数据未核对",
@@ -489520,12 +489524,14 @@
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
       "source_note": "GitHub repo by the author; per-run raw data not verified",
-      "engine_note": "TensorFold 1.4.2"
+      "engine_note": "TensorFold 1.4.2",
+      "context": "131072"
     },
     "model_family": "GLM",
     "tags": [
       "4bit",
       "MoE",
+      "long-context",
       "speculative",
       "MTP"
     ],
@@ -510554,7 +510560,7 @@
     "model": "Qwen4-35B-A3B",
     "quant": "4bit（30.5GB）",
     "engine": "oMLX",
-    "hardware": "Mac Studio M2 Ultra 64GB 统一内存",
+    "hardware": "Apple M2 Ultra 64GB 统一内存（机型没写）",
     "hardware_family": "Mac",
     "hardware_cost_text": "未核价",
     "hardware_cost_usd": null,
@@ -510571,7 +510577,7 @@
     "source_note": "X 帖，测试者本人；无逐次原始数据",
     "en": {
       "quant": "4bit (30.5GB)",
-      "hardware": "Mac Studio M2 Ultra 64GB unified memory",
+      "hardware": "Apple M2 Ultra 64GB unified memory (machine model not stated)",
       "hardware_cost_text": "Not priced",
       "concurrency": "not stated",
       "source_note": "X post by the tester; no per-run raw data",
@@ -510675,8 +510681,8 @@
     "source_level": "宣称",
     "date": "2026-12-12",
     "measured_by": "GenomicAthlete",
-    "metric": "X 帖（2026-12-12，@GenomicAthlete）：Inferencer 2.5.7，从内置 SSD 冷加载后热生成 412 token。热生成解码 17.6 作主值。峰值内存约 437 GiB，没有 swap。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：一次热生成；上下文和同时请求数没写。",
-    "metric_en": "X post (2026-12-12, @GenomicAthlete): Inferencer 2.5.7, a warm generation of 412 tokens after a cold load from the internal SSD. The warm-generation decode of 17.6 is the headline. Peak memory is about 437 GiB with no swap. Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: a single warm generation; the context and the number of simultaneous requests are not stated.",
+    "metric": "X 帖（2026-12-12，@GenomicAthlete）：Inferencer 2.5.7，冷加载后热生成 412 token。热生成解码 17.6 作主值。峰值内存约 437 GiB，没有 swap。同时处理的请求数未写。没有逐次原始数据，记为宣称。限定：一次热生成；上下文和同时请求数没写。",
+    "metric_en": "X post (2026-12-12, @GenomicAthlete): Inferencer 2.5.7, a warm generation of 412 tokens after a cold load. The warm-generation decode of 17.6 is the headline. Peak memory is about 437 GiB with no swap. Number of simultaneous requests not stated. No per-run raw data, so this is a claim. Qualification: a single warm generation; the context and the number of simultaneous requests are not stated.",
     "tok_s": 17.6,
     "concurrency": "未写",
     "source_note": "X 帖，测试者本人；无逐次原始数据",
@@ -510690,8 +510696,7 @@
     },
     "model_family": "Other",
     "tags": [
-      "3bit",
-      "offload"
+      "3bit"
     ],
     "source_id": "src-783ece5d84"
   },
@@ -510832,7 +510837,7 @@
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
       "source_note": "X post by the tester; no per-run raw data",
-      "engine_note": "TorcLM 0.3.0 (docker image; the post names the version, the tag behind the link was not checked)"
+      "engine_note": "TorcLM 0.3.0 (ghcr.io/torclm/torclm:0.3.0, the docker pull link in the post)"
     },
     "model_family": "Qwen",
     "tags": [
