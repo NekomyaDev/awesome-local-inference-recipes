@@ -1,12 +1,12 @@
 <h1 align="center">本地推理配方精选 <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a></h1>
 
-<p align="center">你的硬件到底能跑多快？13134 条有出处的本地 AI 配方（其中实测 602 条），从 650 美元的显卡到 3 万美元的整机。</p>
+<p align="center">你的硬件到底能跑多快？13730 条有出处的本地 AI 配方（其中实测 602 条），从 650 美元的显卡到 3 万美元的整机。</p>
 
 <p align="center"><a href="README.md">English</a> · <b>简体中文</b> · <a href="README.ja.md">日本語</a></p>
 
 > **⚠️ 2026 年 11 月硬件涨价：** 2026 年 11 月 DDR5 和 GDDR7 内存价格大涨（64GB DDR5 套条最低约 $900、中位约 $1,330），新旧显卡和自组 DDR5 整机随之上涨（二手 RTX 4090 成交约 $3,282，10 月初约 $2,214）。内存焊在板上的整机（Mac Studio、Strix Halo、DGX Spark）当月变化较小。配方里的价格是收录当日的公开价格；最新行情见 [价格快照](data/prices.json)（截至 2026-12-01，下次复核 2026-12-15）。
 
-<p align="center"><a href="https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?lang=zh-CN"><img src="https://img.shields.io/badge/recipes-13134-0891B2?style=flat-square" alt="13134 recipes"></a> <a href="https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?level=%E5%AE%9E%E6%B5%8B&lang=zh-CN"><img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B-602-16A34A?style=flat-square" alt="602 实测"></a> <img src="https://img.shields.io/badge/data%20as%20of-2026--12--11-4B5563?style=flat-square" alt="data as of 2026-12-11"> <a href="https://github.com/raytone-lab/awesome-local-inference-recipes/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/raytone-lab/awesome-local-inference-recipes/validate.yml?branch=main&style=flat-square&label=validate" alt="validate"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-22C55E?style=flat-square" alt="MIT"></a> <a href="LICENSE-DATA"><img src="https://img.shields.io/badge/data-CC%20BY%204.0-22C55E?style=flat-square" alt="CC BY 4.0"></a> <a href="https://github.com/raytone-lab/awesome-local-inference-recipes/stargazers"><img src="https://img.shields.io/github/stars/raytone-lab/awesome-local-inference-recipes?style=flat-square" alt="GitHub stars"></a> <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-7C3AED?style=flat-square" alt="PRs welcome"></a></p>
+<p align="center"><a href="https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?lang=zh-CN"><img src="https://img.shields.io/badge/recipes-13730-0891B2?style=flat-square" alt="13730 recipes"></a> <a href="https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?level=%E5%AE%9E%E6%B5%8B&lang=zh-CN"><img src="https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B-602-16A34A?style=flat-square" alt="602 实测"></a> <img src="https://img.shields.io/badge/data%20as%20of-2026--12--12-4B5563?style=flat-square" alt="data as of 2026-12-12"> <a href="https://github.com/raytone-lab/awesome-local-inference-recipes/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/raytone-lab/awesome-local-inference-recipes/validate.yml?branch=main&style=flat-square&label=validate" alt="validate"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-22C55E?style=flat-square" alt="MIT"></a> <a href="LICENSE-DATA"><img src="https://img.shields.io/badge/data-CC%20BY%204.0-22C55E?style=flat-square" alt="CC BY 4.0"></a> <a href="https://github.com/raytone-lab/awesome-local-inference-recipes/stargazers"><img src="https://img.shields.io/github/stars/raytone-lab/awesome-local-inference-recipes?style=flat-square" alt="GitHub stars"></a> <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-7C3AED?style=flat-square" alt="PRs welcome"></a></p>
 
 <p align="center"><a href="https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?lang=zh-CN"><b>在线配方库</b></a> · <a href="recipes/README.zh-CN.md"><b>配方指南</b></a> · <a href="docs/getting-started.zh-CN.md"><b>入门指南</b></a> · <a href="https://raytone-lab.github.io/awesome-local-inference-recipes/submit.html?lang=zh-CN"><b>提交配方</b></a></p>
 
@@ -18,7 +18,7 @@
 
 <p align="center">同一段回答、真实 Qwen3 token，以 10 / 20 / 50 / 100 / 200 / 500 tok/s（对数间隔）输出，对比默读速度（英文约 5 tok/s，Brysbaert 2019）和云端 API 中位速度（Artificial Analysis）。 <a href="https://raytone-lab.github.io/awesome-local-inference-recipes/speed.html?lang=zh-CN"><b>在线互动体验 →</b></a></p>
 
-**13134 条配方**（其中实测 602 条；文字 13078 · 图像 28 · 影音 28）· **6 类硬件** · **193 种引擎** · **39 个模型系列** · 每个数字都有出处 · 预算 **3 万美元以内**
+**13730 条配方**（其中实测 602 条；文字 13674 · 图像 28 · 影音 28）· **6 类硬件** · **197 种引擎** · **41 个模型系列** · 每个数字都有出处 · 预算 **3 万美元以内**
 
 ### 亮点数据
 
@@ -81,10 +81,10 @@
 
 ## 快速问答
 
-数据截至 2026-12-11。每条回答取单台桌面设备上实测最快的单路文字生成结果（不含笔记本、平板、混搭和多卡组合），与「按硬件浏览」中的 ⚡ 数值一致；✅ = 发帖人实测。不同回答的模型不同。
+数据截至 2026-12-12。每条回答取单台桌面设备上实测最快的单路文字生成结果（不含笔记本、平板、混搭和多卡组合），与「按硬件浏览」中的 ⚡ 数值一致；✅ = 发帖人实测。不同回答的模型不同。
 
 **单张 RTX 5090 跑本地大模型有多快？**  
-实测最快：**538.1 tok/s**，Qwen3.8-27B · TensorFold，硬件 1× RTX 5090（✅ 实测，2026-10-26，[来源](https://x.com/BobClawblaw/status/2114570274511405354)）。该硬件共 112 条配方，其中实测 39 条。
+实测最快：**538.1 tok/s**，Qwen3.8-27B · TensorFold，硬件 1× RTX 5090（✅ 实测，2026-10-26，[来源](https://x.com/BobClawblaw/status/2114570274511405354)）。该硬件共 113 条配方，其中实测 39 条。
 
 **单张 RTX 4090 跑本地大模型有多快？**  
 实测最快：**121 tok/s**，Qwen3.8-27B · DFlash，硬件 RTX 4090 24GB（✅ 实测，日期未注明，[来源](https://x.com/yume_arasaki/status/2100595901006008791)）。该硬件共 40 条配方，其中实测 6 条。
@@ -93,10 +93,10 @@
 实测最快：**384 tok/s**，LFM3-1.7B · llama.cpp，硬件 RTX 3090 24GB（✅ 实测，2026-10-28，[来源](https://x.com/Layton_Gott/status/2115244678056464384)）。该硬件共 77 条配方，其中实测 17 条。
 
 **Mac Studio M3 Ultra 跑本地大模型有多快？**  
-实测最快：**130 tok/s**，Qwen3.8-Flash-Next · TensorFold，硬件 Mac Studio M3 Ultra（✅ 实测，日期未注明，[来源](https://x.com/ivanfioravanti/status/2104183112611614780)）。该硬件共 771 条配方，其中实测 8 条。
+实测最快：**130 tok/s**，Qwen3.8-Flash-Next · TensorFold，硬件 Mac Studio M3 Ultra（✅ 实测，日期未注明，[来源](https://x.com/ivanfioravanti/status/2104183112611614780)）。该硬件共 810 条配方，其中实测 8 条。
 
 **一台 NVIDIA DGX Spark 跑本地大模型有多快？**  
-实测最快：**130.1 tok/s**，Qwen3.8-Flash-Next · TensorFold，硬件 1× DGX Spark（✅ 实测，2026-10-28，[来源](https://x.com/Leoskie_L/status/2115262189506535697)）。该硬件共 120 条配方，其中实测 36 条。
+实测最快：**130.1 tok/s**，Qwen3.8-Flash-Next · TensorFold，硬件 1× DGX Spark（✅ 实测，2026-10-28，[来源](https://x.com/Leoskie_L/status/2115262189506535697)）。该硬件共 123 条配方，其中实测 36 条。
 
 **AMD Strix Halo（Ryzen AI Max+ 395）跑本地大模型有多快？**  
 实测最快：**98 tok/s**，Recursive Flint 40B-A2.5B · Halogen，硬件 AMD Ryzen AI Max+ 395 128GB（✅ 实测，2026-10-23，[来源](https://www.reddit.com/r/StrixHalo/comments/1xcxjpv/)）。该硬件共 49 条配方，其中实测 9 条。
@@ -124,58 +124,60 @@ X 上互动最多的配方帖（按 点赞 + 3×转发 排序；同一帖子只�
 
 | 类别                              | 设备（配方数 · ⚡ 实测最快 tok/s）                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Apple&nbsp;芯片                   | [M5 Pro / M5 Max](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/mac-m5.html) (3337 · ⚡**279.7**) &nbsp;·&nbsp; [M5 Ultra](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=M5%20Ultra&lang=zh-CN) (1361 · ⚡**153.8**) &nbsp;·&nbsp; [M4 Max](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/mac-m4-max.html) (1035 · ⚡**78.7**) &nbsp;·&nbsp; [M4 Pro](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=M4%20Pro&lang=zh-CN) (1021 · ⚡**74**) &nbsp;·&nbsp; [M3 Ultra](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/mac-studio-m3-ultra.html) (779 · ⚡**130**) &nbsp;·&nbsp; [M2 Ultra](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=M2%20Ultra&lang=zh-CN) (276 · ⚡**59.9**)                                                                                                                     |
-| NVIDIA&nbsp;RTX                 | [RTX 5090](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/rtx-5090.html) (158 · ⚡**538.1**) &nbsp;·&nbsp; [RTX 3090](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/rtx-3090.html) (118 · ⚡**384**) &nbsp;·&nbsp; [RTX 3060](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=RTX%203060&lang=zh-CN) (62 · ⚡**244**) &nbsp;·&nbsp; [RTX 5060 Ti](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/rtx-5060-ti.html) (56 · ⚡**162**) &nbsp;·&nbsp; [RTX 5070 / 5070 Ti](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=RTX%205070&lang=zh-CN) (54 · ⚡**141.3**) &nbsp;·&nbsp; [RTX 4090](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/rtx-4090.html) (51 · ⚡**121**) &nbsp;·&nbsp; [RTX PRO 6000](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/rtx-pro-6000.html) (40 · ⚡**300**) |
-| GB10&nbsp;/&nbsp;DGX&nbsp;Spark | [DGX Spark](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/dgx-spark.html) (243 · ⚡**130.1**)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Apple&nbsp;芯片                   | [M5 Pro / M5 Max](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/mac-m5.html) (3452 · ⚡**279.7**) &nbsp;·&nbsp; [M5 Ultra](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=M5%20Ultra&lang=zh-CN) (1410 · ⚡**153.8**) &nbsp;·&nbsp; [M4 Max](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/mac-m4-max.html) (1108 · ⚡**78.7**) &nbsp;·&nbsp; [M4 Pro](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=M4%20Pro&lang=zh-CN) (1075 · ⚡**74**) &nbsp;·&nbsp; [M3 Ultra](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/mac-studio-m3-ultra.html) (818 · ⚡**130**) &nbsp;·&nbsp; [M2 Ultra](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=M2%20Ultra&lang=zh-CN) (293 · ⚡**59.9**)                                                                                                                     |
+| NVIDIA&nbsp;RTX                 | [RTX 5090](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/rtx-5090.html) (159 · ⚡**538.1**) &nbsp;·&nbsp; [RTX 3090](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/rtx-3090.html) (118 · ⚡**384**) &nbsp;·&nbsp; [RTX 3060](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=RTX%203060&lang=zh-CN) (62 · ⚡**244**) &nbsp;·&nbsp; [RTX 5060 Ti](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/rtx-5060-ti.html) (57 · ⚡**162**) &nbsp;·&nbsp; [RTX 5070 / 5070 Ti](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=RTX%205070&lang=zh-CN) (55 · ⚡**141.3**) &nbsp;·&nbsp; [RTX 4090](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/rtx-4090.html) (51 · ⚡**121**) &nbsp;·&nbsp; [RTX PRO 6000](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/rtx-pro-6000.html) (40 · ⚡**300**) |
+| GB10&nbsp;/&nbsp;DGX&nbsp;Spark | [DGX Spark](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/dgx-spark.html) (246 · ⚡**130.1**)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | AMD                             | [Radeon R9700 / RX 7900](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/amd-radeon.html) (121 · ⚡**109.9**) &nbsp;·&nbsp; [Strix Halo](https://raytone-lab.github.io/awesome-local-inference-recipes/hw/zh-CN/strix-halo.html) (71 · ⚡**98**) &nbsp;·&nbsp; [Instinct MI50](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=MI50&lang=zh-CN) (7 · ⚡**36.8**)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| 多卡及其他                           | [多卡组合](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=multi-GPU&lang=zh-CN) (315 · ⚡**370**) &nbsp;·&nbsp; [Tesla V100](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=V100&lang=zh-CN) (24 · ⚡**74.7**) &nbsp;·&nbsp; [iPhone](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=iPhone&lang=zh-CN) (4) &nbsp;·&nbsp; [Tesla P40](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=Tesla%20P40&lang=zh-CN) (2 · ⚡**60.8**)                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| 多卡及其他                           | [多卡组合](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=multi-GPU&lang=zh-CN) (316 · ⚡**370**) &nbsp;·&nbsp; [Tesla V100](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=V100&lang=zh-CN) (24 · ⚡**74.7**) &nbsp;·&nbsp; [iPhone](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=iPhone&lang=zh-CN) (4) &nbsp;·&nbsp; [Tesla P40](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?q=Tesla%20P40&lang=zh-CN) (2 · ⚡**60.8**)                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
 ## 按模型系列浏览
 
-点击系列名即可打开已筛选的配方库。标签：[`MoE`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=MoE&lang=zh-CN) 8660, [`speculative`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=speculative&lang=zh-CN) 8323, [`4bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=4bit&lang=zh-CN) 8029, [`MTP`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=MTP&lang=zh-CN) 7040, [`dense`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=dense&lang=zh-CN) 2387, [`8bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=8bit&lang=zh-CN) 1624, [`6bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=6bit&lang=zh-CN) 1185, [`3bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=3bit&lang=zh-CN) 836, [`long-context`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=long-context&lang=zh-CN) 699, [`2bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=2bit&lang=zh-CN) 468, [`bf16`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=bf16&lang=zh-CN) 420, [`multi-GPU`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=multi-GPU&lang=zh-CN) 315, [`offload`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=offload&lang=zh-CN) 190, [`abliterated`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=abliterated&lang=zh-CN) 180, [`5bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=5bit&lang=zh-CN) 172, [`ternary`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=ternary&lang=zh-CN) 114, [`1bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=1bit&lang=zh-CN) 47, [`few-step`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=few-step&lang=zh-CN) 21, [`gpu-unlock`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=gpu-unlock&lang=zh-CN) 7。`gpu-unlock` 标签表示原厂显卡使用了固件或驱动解锁（无硬件改装）。
+点击系列名即可打开已筛选的配方库。标签：[`MoE`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=MoE&lang=zh-CN) 9085, [`speculative`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=speculative&lang=zh-CN) 8682, [`4bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=4bit&lang=zh-CN) 8396, [`MTP`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=MTP&lang=zh-CN) 7308, [`dense`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=dense&lang=zh-CN) 2493, [`8bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=8bit&lang=zh-CN) 1692, [`6bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=6bit&lang=zh-CN) 1249, [`3bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=3bit&lang=zh-CN) 891, [`long-context`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=long-context&lang=zh-CN) 711, [`2bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=2bit&lang=zh-CN) 481, [`bf16`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=bf16&lang=zh-CN) 437, [`multi-GPU`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=multi-GPU&lang=zh-CN) 316, [`abliterated`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=abliterated&lang=zh-CN) 199, [`offload`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=offload&lang=zh-CN) 194, [`5bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=5bit&lang=zh-CN) 180, [`ternary`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=ternary&lang=zh-CN) 119, [`1bit`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=1bit&lang=zh-CN) 47, [`few-step`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=few-step&lang=zh-CN) 21, [`gpu-unlock`](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?tag=gpu-unlock&lang=zh-CN) 7。`gpu-unlock` 标签表示原厂显卡使用了固件或驱动解锁（无硬件改装）。
 
 | 系列                                                                                                                      | 配方数  | 文字   | 图像  | 影音  |
 | ----------------------------------------------------------------------------------------------------------------------- | ---- | ---- | --- | --- |
-| [Qwen](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Qwen&lang=zh-CN)               | 8956 | 8956 |     |     |
-| [Inkling](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Inkling&lang=zh-CN)         | 1488 | 1488 |     |     |
-| [Gemma](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Gemma&lang=zh-CN)             | 671  | 671  |     |     |
-| [DeepSeek](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=DeepSeek&lang=zh-CN)       | 421  | 421  |     |     |
-| [GLM](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=GLM&lang=zh-CN)                 | 253  | 253  |     |     |
-| [Ornith](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Ornith&lang=zh-CN)           | 190  | 190  |     |     |
-| [Bonsai](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Bonsai&lang=zh-CN)           | 118  | 118  |     |     |
-| [LFM](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=LFM&lang=zh-CN)                 | 118  | 118  |     |     |
-| [Nemotron](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Nemotron&lang=zh-CN)       | 95   | 95   |     |     |
-| [gpt-oss](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=gpt-oss&lang=zh-CN)         | 90   | 90   |     |     |
-| [Hy4](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Hy4&lang=zh-CN)                 | 51   | 51   |     |     |
-| [MiniCPM](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=MiniCPM&lang=zh-CN)         | 40   | 40   |     |     |
-| [Nanbeige](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Nanbeige&lang=zh-CN)       | 40   | 40   |     |     |
-| [Flint](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Flint&lang=zh-CN)             | 39   | 39   |     |     |
+| [Qwen](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Qwen&lang=zh-CN)               | 9383 | 9383 |     |     |
+| [Inkling](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Inkling&lang=zh-CN)         | 1518 | 1518 |     |     |
+| [Gemma](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Gemma&lang=zh-CN)             | 710  | 710  |     |     |
+| [DeepSeek](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=DeepSeek&lang=zh-CN)       | 433  | 433  |     |     |
+| [GLM](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=GLM&lang=zh-CN)                 | 264  | 264  |     |     |
+| [Ornith](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Ornith&lang=zh-CN)           | 194  | 194  |     |     |
+| [LFM](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=LFM&lang=zh-CN)                 | 131  | 131  |     |     |
+| [Bonsai](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Bonsai&lang=zh-CN)           | 123  | 123  |     |     |
+| [Nemotron](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Nemotron&lang=zh-CN)       | 99   | 99   |     |     |
+| [gpt-oss](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=gpt-oss&lang=zh-CN)         | 95   | 95   |     |     |
+| [Hy4](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Hy4&lang=zh-CN)                 | 52   | 52   |     |     |
+| [Nanbeige](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Nanbeige&lang=zh-CN)       | 47   | 47   |     |     |
+| [Flint](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Flint&lang=zh-CN)             | 43   | 43   |     |     |
+| [MiniCPM](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=MiniCPM&lang=zh-CN)         | 42   | 42   |     |     |
 | [ERNIE](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=ERNIE&lang=zh-CN)             | 34   | 34   |     |     |
+| [Muse](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Muse&lang=zh-CN)               | 29   | 29   |     |     |
 | [Hy](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Hy&lang=zh-CN)                   | 27   | 27   |     |     |
 | [MiniMax H3](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=MiniMax%20H3&lang=zh-CN) | 25   |      | 7   | 18  |
-| [Muse](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Muse&lang=zh-CN)               | 24   | 24   |     |     |
 | [Caveling](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Caveling&lang=zh-CN)       | 20   | 20   |     |     |
+| [Granite](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Granite&lang=zh-CN)         | 18   | 18   |     |     |
 | [Llama](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Llama&lang=zh-CN)             | 17   | 17   |     |     |
 | [Mistral](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Mistral&lang=zh-CN)         | 17   | 17   |     |     |
 | [Recursive](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Recursive&lang=zh-CN)     | 17   | 17   |     |     |
 | [Qwen-Image](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Qwen-Image&lang=zh-CN)   | 16   |      | 16  |     |
+| [Spark](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Spark&lang=zh-CN)             | 16   | 16   |     |     |
+| [Ling](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Ling&lang=zh-CN)               | 15   | 15   |     |     |
 | [SenseNova](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=SenseNova&lang=zh-CN)     | 15   | 15   |     |     |
-| [Granite](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Granite&lang=zh-CN)         | 14   | 14   |     |     |
-| [Ling](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Ling&lang=zh-CN)               | 14   | 14   |     |     |
+| [Qwopus](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Qwopus&lang=zh-CN)           | 14   | 14   |     |     |
 | [DaisyRose](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=DaisyRose&lang=zh-CN)     | 13   | 13   |     |     |
-| [Spark](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Spark&lang=zh-CN)             | 13   | 13   |     |     |
 | [Edge0](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Edge0&lang=zh-CN)             | 12   | 12   |     |     |
-| [Qwopus](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Qwopus&lang=zh-CN)           | 12   | 12   |     |     |
-| [MiniMax](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=MiniMax&lang=zh-CN)         | 11   | 11   |     |     |
+| [MiniMax](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=MiniMax&lang=zh-CN)         | 12   | 12   |     |     |
+| [Ministral](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Ministral&lang=zh-CN)     | 11   | 11   |     |     |
 | [Devstral](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Devstral&lang=zh-CN)       | 10   | 10   |     |     |
-| [Ministral](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Ministral&lang=zh-CN)     | 10   | 10   |     |     |
+| [Laguna](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Laguna&lang=zh-CN)           | 10   | 10   |     |     |
+| [Mellum](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Mellum&lang=zh-CN)           | 10   | 10   |     |     |
 | [Flux](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Flux&lang=zh-CN)               | 4    | 1    | 3   |     |
 | [Kimi](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Kimi&lang=zh-CN)               | 4    | 4    |     |     |
 | [LTX](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=LTX&lang=zh-CN)                 | 4    |      |     | 4   |
 | [ACE-Step](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=ACE-Step&lang=zh-CN)       | 3    |      |     | 3   |
 | [Wan](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Wan&lang=zh-CN)                 | 3    |      |     | 3   |
 | [Z-Image](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Z-Image&lang=zh-CN)         | 2    |      | 2   |     |
-| [Other](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Other&lang=zh-CN)             | 223  | 223  |     |     |
+| [Other](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?family=Other&lang=zh-CN)             | 218  | 218  |     |     |
 
 ## 按引擎浏览
 
@@ -183,16 +185,16 @@ X 上互动最多的配方帖（按 点赞 + 3×转发 排序；同一帖子只�
 
 | 引擎                                                                                                                                                                                                          | 配方数   |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- |
-| [oMLX](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=oMLX&lang=zh-CN)                                                                                                   | 11458 |
-| [Strata](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Strata&lang=zh-CN)                                                                                               | 344   |
-| [llama.cpp](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=llama.cpp&lang=zh-CN)                                                                                         | 293   |
-| [TensorFold](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=TensorFold&lang=zh-CN)                                                                                       | 122   |
+| [oMLX](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=oMLX&lang=zh-CN)                                                                                                   | 12024 |
+| [Strata](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Strata&lang=zh-CN)                                                                                               | 345   |
+| [llama.cpp](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=llama.cpp&lang=zh-CN)                                                                                         | 309   |
+| [TensorFold](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=TensorFold&lang=zh-CN)                                                                                       | 126   |
 | [vLLM](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=vLLM&lang=zh-CN)                                                                                                   | 111   |
 | [Project Maya](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Project%20Maya&lang=zh-CN)                                                                                 | 48    |
 | [MLX](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=MLX&lang=zh-CN)                                                                                                     | 41    |
-| [Splash](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Splash&lang=zh-CN)                                                                                               | 40    |
+| [Splash](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Splash&lang=zh-CN)                                                                                               | 41    |
 | [SGLang](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=SGLang&lang=zh-CN)                                                                                               | 38    |
-| [Basalt](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Basalt&lang=zh-CN)                                                                                               | 31    |
+| [Basalt](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Basalt&lang=zh-CN)                                                                                               | 34    |
 | [TensorRT Edge-LLM](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=TensorRT%20Edge-LLM&lang=zh-CN)                                                                       | 23    |
 | [ExLlama](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=ExLlama&lang=zh-CN)                                                                                             | 21    |
 | [ComfyUI](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=ComfyUI&lang=zh-CN)                                                                                             | 19    |
@@ -252,6 +254,7 @@ X 上互动最多的配方帖（按 点赞 + 3×转发 排序；同一帖子只�
 | [Gufo](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Gufo&lang=zh-CN)                                                                                                   | 2     |
 | [Infernix](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Infernix&lang=zh-CN)                                                                                           | 2     |
 | [Kindi](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Kindi&lang=zh-CN)                                                                                                 | 2     |
+| [LeanSonic](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=LeanSonic&lang=zh-CN)                                                                                         | 2     |
 | [MLX Swift](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=MLX%20Swift&lang=zh-CN)                                                                                       | 2     |
 | [NVIDIA Flare](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=NVIDIA%20Flare&lang=zh-CN)                                                                                 | 2     |
 | [NanoAttention](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=NanoAttention&lang=zh-CN)                                                                                 | 2     |
@@ -282,7 +285,9 @@ X 上互动最多的配方帖（按 点赞 + 3×转发 排序；同一帖子只�
 | [BARE](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=BARE&lang=zh-CN)                                                                                                   | 1     |
 | [BeeLLama-Low](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=BeeLLama-Low&lang=zh-CN)                                                                                   | 1     |
 | [CIRU](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=CIRU&lang=zh-CN)                                                                                                   | 1     |
+| [DUNNO](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=DUNNO&lang=zh-CN)                                                                                                 | 1     |
 | [DankAttn](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=DankAttn&lang=zh-CN)                                                                                           | 1     |
+| [Dlúth](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Dl%C3%BAth&lang=zh-CN)                                                                                            | 1     |
 | [FLE Link](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=FLE%20Link&lang=zh-CN)                                                                                         | 1     |
 | [FLYX](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=FLYX&lang=zh-CN)                                                                                                   | 1     |
 | [Frankengine](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Frankengine&lang=zh-CN)                                                                                     | 1     |
@@ -290,6 +295,7 @@ X 上互动最多的配方帖（按 点赞 + 3×转发 排序；同一帖子只�
 | [Halowin Bubo](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Halowin%20Bubo&lang=zh-CN)                                                                                 | 1     |
 | [HyperInkling](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=HyperInkling&lang=zh-CN)                                                                                   | 1     |
 | [HyperQwen](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=HyperQwen&lang=zh-CN)                                                                                         | 1     |
+| [Inferencer](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Inferencer&lang=zh-CN)                                                                                       | 1     |
 | [Inkling](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Inkling&lang=zh-CN)                                                                                             | 1     |
 | [InklingEngine](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=InklingEngine&lang=zh-CN)                                                                                 | 1     |
 | [IronMLX](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=IronMLX&lang=zh-CN)                                                                                             | 1     |
@@ -297,7 +303,6 @@ X 上互动最多的配方帖（按 点赞 + 3×转发 排序；同一帖子只�
 | [JustFit](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=JustFit&lang=zh-CN)                                                                                             | 1     |
 | [Kapitsa 0.2.19 + KFlash](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Kapitsa%200.2.19%20%2B%20KFlash&lang=zh-CN)                                                     | 1     |
 | [LM Studio](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=LM%20Studio&lang=zh-CN)                                                                                       | 1     |
-| [LeanSonic](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=LeanSonic&lang=zh-CN)                                                                                         | 1     |
 | [LightX2V](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=LightX2V&lang=zh-CN)                                                                                           | 1     |
 | [LlamAmpere](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=LlamAmpere&lang=zh-CN)                                                                                       | 1     |
 | [Loom](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Loom&lang=zh-CN)                                                                                                   | 1     |
@@ -331,6 +336,7 @@ X 上互动最多的配方帖（按 点赞 + 3×转发 排序；同一帖子只�
 | [TensorFold (BLACKFURY fork)](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=TensorFold%20%28BLACKFURY%20fork%29&lang=zh-CN)                                             | 1     |
 | [TensorFold (SergiioB fork)](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=TensorFold%20%28SergiioB%20fork%29&lang=zh-CN)                                               | 1     |
 | [TensorFold (mcclanahanaman fork)](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=TensorFold%20%28mcclanahanaman%20fork%29&lang=zh-CN)                                   | 1     |
+| [TorcLM](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=TorcLM&lang=zh-CN)                                                                                               | 1     |
 | [Torch](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=Torch&lang=zh-CN)                                                                                                 | 1     |
 | [VoidInfer](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=VoidInfer&lang=zh-CN)                                                                                         | 1     |
 | [XeMaya](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?engine=XeMaya&lang=zh-CN)                                                                                               | 1     |
@@ -481,7 +487,7 @@ X 上互动最多的配方帖（按 点赞 + 3×转发 排序；同一帖子只�
 
 ## 第 4 档 · 14,000–30,000 美元
 
-*3–4 台 Spark 集群、多卡工作站* · 共 51 条 · 先列实测，再列官方，然后是宣称和转述；同一等级内按速度从快到慢
+*3–4 台 Spark 集群、多卡工作站* · 共 50 条 · 先列实测，再列官方，然后是宣称和转述；同一等级内按速度从快到慢
 
 
 **📝 文字**
@@ -496,11 +502,11 @@ X 上互动最多的配方帖（按 点赞 + 3×转发 排序；同一帖子只�
 - **DeepSeek-V4.1-Flash-1017** · TensorFold `LakyFx EXL3 3.5bpw` — 3× DGX Spark（TP3） → **126.1 tok/s** ✅ [来源](https://x.com/laky_fx/status/2113654994847117605)
 - **DeepSeek-V4.1-Flash** · TensorFold `官方权重（MiaAI_lab recipe）` — 4× DGX Spark（GB10，无交换机环） → **111 tok/s** ✅ [来源](https://x.com/kevintheo/status/2114654160293433558)
 - **Qwen3.8-Flash-Next** · llama.cpp `Unsloth UD-Q4_K_XL · MTP 3` — RTX PRO 6000 Blackwell 96GB @ 600W + 96GB DDR4 + Ryzen 5 56… → **108 tok/s** ✅ [来源](https://demietrich.com/blog/q3.8fn_engine_comparison/)
-- *……另有 41 条，见 [配方库](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?lang=zh-CN)。*
+- *……另有 40 条，见 [配方库](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?lang=zh-CN)。*
 
 ## 价格未公开
 
-按张计价的多卡组合、未注明内存（因而无法定价）的 Mac 以及其他没有单一公开价格的配方 · 共 12761 条。靠前的文字配方（先列实测，再列官方，然后是宣称；同一等级内按速度从快到慢）：
+按张计价的多卡组合、未注明内存（因而无法定价）的 Mac 以及其他没有单一公开价格的配方 · 共 13358 条。靠前的文字配方（先列实测，再列官方，然后是宣称；同一等级内按速度从快到慢）：
 
 - **Qwen3.8-27B** · TensorFold `z-lab DFlash2 草稿（BobClawbla…` — 1× RTX 5090 → **538.1 tok/s** ✅ [来源](https://x.com/BobClawblaw/status/2114570274511405354)
 - **LFM3-1.7B** · llama.cpp `未注明` — RTX 3090 24GB → **384 tok/s** ✅ [来源](https://x.com/Layton_Gott/status/2115244678056464384)
@@ -514,7 +520,7 @@ X 上互动最多的配方帖（按 点赞 + 3×转发 排序；同一帖子只�
 - **LFM3-1.7B** · llama.cpp `QAD-Q4_0 GGUF，q8_0 KV` — RTX 3060 12GB → **244 tok/s** ✅ [来源](https://x.com/DogukanUrker/status/2115163944788566445)
 - **LFM3-VL-2B** · llama.cpp `LiquidAI QAD Q4_0（LFM3-VL-2…` — Apple M5 Max 128GB（40 核 GPU） → **237.7 tok/s** ✅ [来源](https://github.com/sybil-solutions/local-ai-registry/pull/554)
 - **Qwen3.8-Flash-Next** · Radiance `qwen3.8-next-flash-fp8-iq4r…` — 4× Radeon AI PRO R9700 32GB（PCIe5 x16，每卡限 211W）+ 122GB RAM → **236 tok/s** ✅ [来源](https://www.reddit.com/r/LocalLLaMA/comments/1xe1u1i/)
-- *……全部 12761 条见 [配方库](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?lang=zh-CN)。*
+- *……全部 13358 条见 [配方库](https://raytone-lab.github.io/awesome-local-inference-recipes/explore.html?lang=zh-CN)。*
 
 
 ## 引擎与工具
