@@ -28,6 +28,8 @@ FAMILIES = [
     (r'^Spark-X', 'Spark'), (r'Ministral', 'Ministral'),
     # Reached 10 rows under 'Other' (2026-12-09 audit).
     (r'^Qwopus', 'Qwopus'),
+    # Reached 10 rows under 'Other' (2026-12-10 audit).
+    (r'^Devstral', 'Devstral'),
 ]
 QUANT = [
     ('1bit', r'1-bit|\b1bit|\bI?Q1_'),
