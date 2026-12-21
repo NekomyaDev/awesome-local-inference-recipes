@@ -34,6 +34,8 @@ FAMILIES = [
     (r'^granite', 'Granite'),
     # Reached 10 rows under 'Other' (2026-12-12 audit).
     (r'^Laguna', 'Laguna'), (r'^Mellum2', 'Mellum'),
+    # Reached 10 rows under 'Other' (2026-12-21 ingest).
+    (r'NemoChonk', 'NemoChonk'),
 ]
 QUANT = [
     ('1bit', r'1-bit|\b1bit|\bI?Q1_'),
@@ -93,6 +95,10 @@ def tags(r):
     if re.search(r'MTP', allf, re.I): t.append('MTP')
     if re.search(MULTI, (r.get('hardware') or '') + ' ' + (r.get('quant') or ''), re.I): t.append('multi-GPU')
     off = ' '.join(filter(None, [mq, r.get('hardware'), current_run(r.get('metric') or '')]))
+    # Wording that says CPU offload or SSD use was not used is not an offload run.
+    off = re.sub(r'不做\s*(?:CPU\s*)?卸载|不用\s*SSD', '', off)
+    # A clause that describes a result left out of the dataset does not describe this run.
+    off = ''.join(c for c in re.split(r'(?<=[。；;])', off) if '未收录' not in c)
     if re.search(r'卸载|offload|NVMe|SSD(?! ?前缀)|闪存|流式读取|放内存|系统内存|RAM 卸载', off, re.I) or re.search(r'流式|stream', mq, re.I): t.append('offload')
     if r['category'] != 'text' and re.search(r'Turbo|蒸馏|distill|\b[1-8]\s*步', mq, re.I): t.append('few-step')
     if re.search(r'Abliterated|去拒答', r['model'], re.I): t.append('abliterated')
