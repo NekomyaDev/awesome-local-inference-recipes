@@ -43,7 +43,7 @@ QUANT = [
     ('2bit', r'\bI?Q2|2-bit|\b2bit|\b2\.\d+\s?bpw|\bW2\b|-W2'),
     ('3bit', r'\bW3(?=A\d|\b)|\bI?Q3|(?<![\w.])3-bit|\b3bit|(?<![\w.])3(\.\d+)?\s?bpw|q3_k'),
     ('4bit', r'\bI?Q4|(?<![\d.])4-bit|\b4bit|\bint4|MXFP4|NVFP4|\bFP4|\b4\.\d+\s?bpw|mixed-4|mixed 4/8|oQ4|\bAWQ\b'),
-    ('5bit', r'\bQ5|5-bit|\b5bit'),
+    ('5bit', r'\bQ5|(?<![\d.])5-bit|\b5bit'),
     ('6bit', r'\bQ6|6-bit|\b6bit|mix6|\bINT6'),
     ('8bit', r'\bQ8|q8_0|8-bit|\b8bit|\bINT8|\bFP8|int8'),
     ('bf16', r'\bBF16\b|\bFP16\b|bf16'),
