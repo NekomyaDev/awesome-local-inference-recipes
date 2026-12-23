@@ -591742,13 +591742,13 @@
     "metric_en": "GitHub PR (2026-12-23, @p4cs-974): local-ai-registry recipe PR #772 (opened 2026-12-22, still not merged), Apple M4 Pro 24GB, on AC power with the default GPU memory limit; all six gates pass. The speed-gate C1 decode of 139.0 is the headline. The context-gate prefill is 468; 3-wave sweep C1 median 140.1. The PR carries lab run records and sweep files whose digests match the recipe proof (I recomputed them with the lab/evidence.py algorithm), but the PR was still not merged at the 2026-12-23 recheck, so under the hash rule in force since 2026-11-30 (a pinned commit must be merged into the main line) this is a claim. Number of simultaneous requests is 1 (the launch has -np 1). ",
     "tok_s": 139.0,
     "concurrency": "单流",
-    "source_note": "GitHub PR，提交者本人；PR 未合并，无哈希验证",
+    "source_note": "GitHub PR，提交者本人；PR 未合并，运行记录和扫描文件的摘要与配方 proof 一致，但固定提交未合入主分支",
     "en": {
       "quant": "LiquidAI/LFM3-1.7B-GGUF@cd0c74c5, QAD-Q4_0; q8_0 KV",
       "hardware": "Apple M4 Pro 24GB unified memory (16-core GPU)",
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
-      "source_note": "GitHub PR by the submitter; PR not merged, no hash verification",
+      "source_note": "GitHub PR by the submitter; PR not merged; run-record and sweep digests match the recipe proof, but the pinned commit is not merged into the main line",
       "engine_note": "llama.cpp Metal, official b12588 macOS arm64 build (pinned by sha256)",
       "context": "262144"
     },
@@ -591780,13 +591780,13 @@
     "metric_en": "GitHub PR (2026-12-23, @p4cs-974): local-ai-registry recipe PR #772 (opened 2026-12-22, still not merged), Apple M4 Pro 24GB, on AC power with the default GPU memory limit; all six gates pass. The speed-gate C1 decode of 133.3 is the headline. The context-gate prefill is 773; 3-wave sweep C1 median 140.2. the PR says it was tested with text only and the gates send no images; the launch uses -c 256000 and -np 2, and the launch config ctx is 128000. The PR carries lab run records and sweep files whose digests match the recipe proof (I recomputed them with the lab/evidence.py algorithm), but the PR was still not merged at the 2026-12-23 recheck, so under the hash rule in force since 2026-11-30 (a pinned commit must be merged into the main line) this is a claim. Number of simultaneous requests is 1 (the speed gate measures one request). ",
     "tok_s": 133.3,
     "concurrency": "单流",
-    "source_note": "GitHub PR，提交者本人；PR 未合并，无哈希验证",
+    "source_note": "GitHub PR，提交者本人；PR 未合并，运行记录和扫描文件的摘要与配方 proof 一致，但固定提交未合入主分支",
     "en": {
       "quant": "LiquidAI/LFM3-VL-2B-GGUF@1add221a, QAD-Q4_0; q8_0 KV",
       "hardware": "Apple M4 Pro 24GB unified memory (16-core GPU)",
       "hardware_cost_text": "Not priced",
       "concurrency": "single stream",
-      "source_note": "GitHub PR by the submitter; PR not merged, no hash verification",
+      "source_note": "GitHub PR by the submitter; PR not merged; run-record and sweep digests match the recipe proof, but the pinned commit is not merged into the main line",
       "engine_note": "llama.cpp Metal, official b12588 macOS arm64 build (pinned by sha256)",
       "context": "128000"
     },
@@ -592359,8 +592359,8 @@
     "source_level": "宣称",
     "date": "2026-12-23",
     "measured_by": "Niko1221",
-    "metric": "GitHub release（2026-12-23，@Niko1221）：Strata v0.2.39 发布说明的 DeepSeek-V4.1-Flash-1214 完整硬件表，「Plain Speed」列，开箱即用、不手动设置。不开草稿的速度 83 作主值。开 DSpark 草稿 118 – 221（区间）；预填充 4K / 8K / 32K 为 2,005 / 2,853 / 3,595；8 路合计 188；同一块卡 1.5 / 2.0 不开草稿 81 / 71。预填充列标题写 4K / 8K / 32K+，这是提示长度，不是上下文上限；上下文上限没写。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
-    "metric_en": "GitHub release (2026-12-23, @Niko1221): The DeepSeek-V4.1-Flash-1214 full hardware matrix of the Strata v0.2.39 release notes, \"Plain Speed\" column, out of the box with zero manual settings; 1.25 quant, no drafting. The plain speed of 83 is the headline. With DSpark drafting 118 - 221 (a range); prefill at 4K / 8K / 32K is 2,005 / 2,853 / 3,595; 8-stream aggregate 188; on the same card, 1.5 / 2.0 plain gives 81 / 71. the prefill column header says 4K / 8K / 32K+, which is prompt length, not the context limit; the context limit is not stated. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
+    "metric": "GitHub release（2026-12-23，@Niko1221）：Strata v0.2.39 发布说明的 DeepSeek-V4.1-Flash-1214 完整硬件表，「Plain Speed」列，开箱即用、不手动设置。不开草稿的速度 83 作主值。开 DSpark 草稿 118 – 221（区间）；预填充 4K / 8K / 32K+ 为 2,005 / 2,853 / 3,595；8 路合计 188；同一块卡 1.5 / 2.0 不开草稿 81 / 71。预填充列标题写 4K / 8K / 32K+，这是提示长度，不是上下文上限；上下文上限没写。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
+    "metric_en": "GitHub release (2026-12-23, @Niko1221): The DeepSeek-V4.1-Flash-1214 full hardware matrix of the Strata v0.2.39 release notes, \"Plain Speed\" column, out of the box with zero manual settings; 1.25 quant, no drafting. The plain speed of 83 is the headline. With DSpark drafting 118 - 221 (a range); prefill at 4K / 8K / 32K+ is 2,005 / 2,853 / 3,595; 8-stream aggregate 188; on the same card, 1.5 / 2.0 plain gives 81 / 71. The prefill column header says 4K / 8K / 32K+, which is prompt length, not the context limit; the context limit is not stated. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
     "tok_s": 83.0,
     "concurrency": "未写",
     "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据",
@@ -592374,7 +592374,6 @@
     },
     "model_family": "DeepSeek",
     "tags": [
-      "5bit",
       "MoE",
       "speculative"
     ],
@@ -592396,8 +592395,8 @@
     "source_level": "宣称",
     "date": "2026-12-23",
     "measured_by": "Niko1221",
-    "metric": "GitHub release（2026-12-23，@Niko1221）：Strata v0.2.39 发布说明的 DeepSeek-V4.1-Flash-1214 完整硬件表，「Plain Speed」列，开箱即用、不手动设置。不开草稿的速度 26 作主值。开 DSpark 草稿 35 – 60（区间）；预填充 4K / 8K / 32K 为 405 / 572 / 637；4 路合计 52。预填充列标题写 4K / 8K / 32K+，这是提示长度，不是上下文上限；上下文上限没写。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
-    "metric_en": "GitHub release (2026-12-23, @Niko1221): The DeepSeek-V4.1-Flash-1214 full hardware matrix of the Strata v0.2.39 release notes, \"Plain Speed\" column, out of the box with zero manual settings; 1.25 quant, no drafting. The plain speed of 26 is the headline. With DSpark drafting 35 - 60 (a range); prefill at 4K / 8K / 32K is 405 / 572 / 637; 4-stream aggregate 52. the prefill column header says 4K / 8K / 32K+, which is prompt length, not the context limit; the context limit is not stated. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
+    "metric": "GitHub release（2026-12-23，@Niko1221）：Strata v0.2.39 发布说明的 DeepSeek-V4.1-Flash-1214 完整硬件表，「Plain Speed」列，开箱即用、不手动设置。不开草稿的速度 26 作主值。开 DSpark 草稿 35 – 60（区间）；预填充 4K / 8K / 32K+ 为 405 / 572 / 637；4 路合计 52。预填充列标题写 4K / 8K / 32K+，这是提示长度，不是上下文上限；上下文上限没写。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
+    "metric_en": "GitHub release (2026-12-23, @Niko1221): The DeepSeek-V4.1-Flash-1214 full hardware matrix of the Strata v0.2.39 release notes, \"Plain Speed\" column, out of the box with zero manual settings; 1.25 quant, no drafting. The plain speed of 26 is the headline. With DSpark drafting 35 - 60 (a range); prefill at 4K / 8K / 32K+ is 405 / 572 / 637; 4-stream aggregate 52. The prefill column header says 4K / 8K / 32K+, which is prompt length, not the context limit; the context limit is not stated. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
     "tok_s": 26.0,
     "concurrency": "未写",
     "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据",
@@ -592411,7 +592410,6 @@
     },
     "model_family": "DeepSeek",
     "tags": [
-      "5bit",
       "MoE",
       "speculative"
     ],
