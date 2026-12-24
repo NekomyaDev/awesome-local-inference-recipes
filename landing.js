@@ -17,7 +17,7 @@ const xl=id=>'explore.html?id='+encodeURIComponent(id);
  const run=()=>{const on=vis&&!document.hidden;if(on&&!raf){if(paused)t0+=performance.now()-paused;paused=0;raf=requestAnimationFrame(f)}else if(!on&&raf){cancelAnimationFrame(raf);raf=0;paused=performance.now()}};
  if('IntersectionObserver' in window)new IntersectionObserver(es=>{vis=es[es.length-1].isIntersecting;run()}).observe(el);
  document.addEventListener('visibilitychange',run);run()})();
-fetch('data/recipes.json').then(r=>r.json()).then(d=>{const D=d.map(r=>localizeRecipe(r,LANG));
+fetch('data/recipes.json').then(r=>r.json()).then(d=>{const D=d.filter(r=>!r.archived).map(r=>localizeRecipe(r,LANG));
  const n=f=>D.filter(f).length,nd=D.map(r=>r.date).filter(Boolean).sort().pop();
  $('ks').innerHTML=[[D.length,T('k1')],[n(r=>r.source_level==MEA),T('k5')],[new Set(D.map(r=>r.engine.split(/[ （]/)[0])).size,T('k2')],...(nd?[[nd,T('k6')]]:[])].map(([a,b])=>`<div class="k"><b>${e(a)}</b>${e(b)}</div>`).join('');
  // like-for-like only: card-only and whole-system prices are ranked separately (costKind, cost.js); self-reported (自称) rows are left out

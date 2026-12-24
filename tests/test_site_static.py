@@ -64,7 +64,7 @@ class SiteStatic(unittest.TestCase):
         self.assertIn('href="claimed/index.html"', s)
         app = (R/'app.js').read_text(encoding='utf-8')
         self.assertIn("fetch('data/recipes.json')", app)  # ?id= and ?cmp= resolve from the full data, not from the static rows
-        self.assertIn("D.some(r=>r.id==id)", app)
+        self.assertIn("ALL.some(r=>r.id==id)", app)  # archived rows stay resolvable in ?cmp= links
     def test_sitemap_lists_only_indexable_existing_pages(self):
         base = 'https://raytone-lab.github.io/awesome-local-inference-recipes/'
         for u in re.findall(r'<loc>([^<]+)</loc>', self.sm):

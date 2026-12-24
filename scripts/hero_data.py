@@ -40,7 +40,7 @@ def dedupe_setups(rows):
 
 
 def priced_text_rows(recipes):
-    return [r for r in recipes if r['category'] == 'text' and r['tok_s'] and r['hardware_cost_usd']]
+    return [r for r in recipes if r['category'] == 'text' and r['tok_s'] and r['hardware_cost_usd'] and not r.get('archived')]
 
 
 def annotate(rows):
