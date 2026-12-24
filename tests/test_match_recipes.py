@@ -43,7 +43,7 @@ class IndexInSync(unittest.TestCase):
 
     def test_schema(self):
         self.assertEqual(IDX['schema_version'], 1)
-        self.assertEqual(IDX['count'], len(json.loads((R / 'data/recipes.json').read_text(encoding='utf-8'))))
+        self.assertEqual(IDX['count'], len([r for r in json.loads((R / 'data/recipes.json').read_text(encoding='utf-8')) if not r.get('archived')]))
         self.assertEqual(M.check(IDX), IDX)
         for x in IDX['recipes']:
             self.assertTrue(M.REQUIRED <= set(x), x['id'])

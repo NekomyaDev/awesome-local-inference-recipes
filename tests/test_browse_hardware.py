@@ -16,7 +16,7 @@ def explorer_count(D, link):
 
 class BrowseByHardware(unittest.TestCase):
     def setUp(self):
-        self.D = json.loads((R/'data/recipes.json').read_text(encoding='utf-8'))
+        self.D = [r for r in json.loads((R/'data/recipes.json').read_text(encoding='utf-8')) if not r.get('archived')]
 
     def section(self, lang):
         s = (R/README[lang]).read_text(encoding='utf-8')
@@ -59,7 +59,7 @@ class BrowseByHardware(unittest.TestCase):
 
 class SparkHeadline(unittest.TestCase):
     def test_readme_headline_matches_the_dgx_spark_chip(self):
-        D = json.loads((R/'data/recipes.json').read_text(encoding='utf-8'))
+        D = [r for r in json.loads((R/'data/recipes.json').read_text(encoding='utf-8')) if not r.get('archived')]
         b = hi.fastest_on_page(D, 'dgx-spark')
         for lang, label in [('en', 'Fastest on one DGX Spark'), ('zh', '单台 DGX Spark 最快'), ('ja', 'DGX Spark 1 台で最速')]:
             s = (R/README[lang]).read_text(encoding='utf-8')
@@ -71,7 +71,7 @@ class Headlines(unittest.TestCase):
     LABELS = {'en': 'Fastest on one RTX 5090', 'zh': '单张 RTX 5090 最快', 'ja': 'RTX 5090 1 枚で最速'}
 
     def setUp(self):
-        self.D = json.loads((R/'data/recipes.json').read_text(encoding='utf-8'))
+        self.D = [r for r in json.loads((R/'data/recipes.json').read_text(encoding='utf-8')) if not r.get('archived')]
         self.H = dict(hi.headline_rows(self.D))
 
     def test_device_headlines_equal_the_grid(self):

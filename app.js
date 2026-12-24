@@ -10,7 +10,7 @@ const MET=r=>r.metric;
 const TE=x=>displayValue(x,LANG);
 const NA=`<span class="na">${T('na')}</span>`,CAT={text:TC('text'),image:TC('image'),'video-audio':TC('video-audio')};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const v=x=>x==null||x===''?NA:esc(x),KC=r=>r.kind?`<small class="kc">${T('kc_'+r.kind)}</small>`:'';let D=[],sk='trust',sd=-1;const $=id=>document.getElementById(id);
+const v=x=>x==null||x===''?NA:esc(x),KC=r=>r.kind?`<small class="kc">${T('kc_'+r.kind)}</small>`:'';let D=[],ALL=[],sk='trust',sd=-1;const $=id=>document.getElementById(id);
 const LV=['官方','实测','转述','宣称'],MEA='实测',MEMS=[8,12,16,24,32,48,64,96,128,192,256,512],BUDS=[1000,2500,5000,7000,14000,30000];
 const REPO='https://github.com/raytone-lab/awesome-local-inference-recipes';
 const mobile=matchMedia('(max-width: 860px)');
@@ -26,7 +26,7 @@ function memGB(h){if(!h||/\s\/|\/\s|\svs\s/i.test(h))return null;
   if(x==null)return null;sum+=n*x;ok=true}
  return ok?sum:null}
 
-fetch('data/recipes.json').then(r=>r.json()).then(d=>{D=d.map(r=>({...localizeRecipe(r,LANG),cpt:r.tok_s&&r.hardware_cost_usd?Math.round(r.hardware_cost_usd/r.tok_s):null,mem:memGB(r.hardware),kind:costKind(r)}));
+fetch('data/recipes.json').then(r=>r.json()).then(d=>{ALL=d.map(r=>({...localizeRecipe(r,LANG),cpt:r.tok_s&&r.hardware_cost_usd?Math.round(r.hardware_cost_usd/r.tok_s):null,mem:memGB(r.hardware),kind:costKind(r)}));D=ALL.filter(r=>!r.archived);
  const cnt=k=>{const c={};D.forEach(r=>c[r[k]]=(c[r[k]]||0)+1);return Object.entries(c).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]))};
  for(const [id,k] of [['eng','engine'],['mf','model_family'],['fam','hardware_family']])cnt(k).forEach(([x,n])=>$(id).add(new Option(`${k=='hardware_family'?TF(x):TE(x)} (${n})`,x)));
  MEMS.forEach(m=>$('mem').add(new Option(T('af_mem',{n:m}),m)));
@@ -36,7 +36,7 @@ fetch('data/recipes.json').then(r=>r.json()).then(d=>{D=d.map(r=>({...localizeRe
  $('stats').innerHTML=[[D.length,T('st_all')],[D.filter(r=>r.source_level==MEA).length,T('st_mea')],[D.filter(r=>r.category=='text').length,T('st_text')],[D.filter(r=>r.category=='image').length,T('st_img')],[D.filter(r=>r.category=='video-audio').length,T('st_va')],[D.filter(r=>r.launch_command).length,T('st_cmd')]].map(([b,a])=>`<span class="stat"><b>${b}</b>${a}</span>`).join('');
  initPicker();
  const U=applyParams();render();
- if(U.cmp.length>=2)openCmp();else if(U.id&&D.some(r=>r.id==U.id))GP.then(()=>open(U.id));
+ if(U.cmp.length>=2)openCmp();else if(U.id&&(D.some(r=>r.id==U.id)||ALL.some(r=>r.id==U.id)))GP.then(()=>open(U.id));
  const nd=D.map(r=>r.date).filter(Boolean).sort().pop();if(nd)$('xd').textContent=T('xfootd',{d:nd});});
 
 let TG=new Set(),CMP=[],VIEW=null,SHOW=30,OPEN=null;
@@ -123,7 +123,7 @@ function hideAll(){
  BACK=null;const any=$('drawer').classList.contains('open')||$('cmp').classList.contains('open')||$('filters').classList.contains('open');
  $('drawer').classList.remove('open');$('cmp').classList.remove('open');closeFilters(true);$('mask').classList.remove('open');document.body.style.overflow='';
  if(OPEN){OPEN=null;sync()}if(any&&RET&&RET.focus){if(RET.disabled||!RET.offsetParent)($('q')||document.body).focus();else RET.focus()}}
-function open(id){const r=D.find(x=>x.id==id);if(!r)return;OPEN=id;const inC=CMP.includes(id),fromCmp=$('cmp').classList.contains('open');BACK=fromCmp?id:null;
+function open(id){const r=D.find(x=>x.id==id)||ALL.find(x=>x.id==id);if(!r)return;OPEN=id;const inC=CMP.includes(id),fromCmp=$('cmp').classList.contains('open');BACK=fromCmp?id:null;
  $('dc').innerHTML=`<h2 id="dh">${esc(r.model)}</h2><p><span class="tag">${CAT[r.category]}</span> <span class="lv ${esc(r.source_level)}">${TL(r.source_level)}</span> <span class="tag">${esc(r.id)}</span>${r.superseded_by?` <span class="tag">${T('d_sup',{id:esc(r.superseded_by)})}</span>`:''}</p>
 <div class="dacts"><button type="button" class="btn btn-sm${inC?' btn-p':''}" id="dcmp">${T(inC?'cmp_rm':'cmp_add')}</button><a class="btn btn-sm" href="${esc(r.source_url)}" target="_blank" rel="noopener">${T('d_open')}</a></div>
 <dl><dt>${T('d_tok')}</dt><dd><b>${v(r.tok_s)}</b></dd><dt>${T('d_cost')}</dt><dd>${v(r.hardware_cost_text)}${KC(r)}</dd><dt>$/tok/s</dt><dd>${v(r.cpt)}</dd><dt>${T('d_quant')}</dt><dd>${v(r.quant)}</dd><dt>${T('d_mf')}</dt><dd>${esc(TE(r.model_family))}</dd><dt>${T('d_tags')}</dt><dd>${r.tags.map(t=>`<span class="tg">${esc(t)}</span>`).join('')||'—'}</dd><dt>${T('d_eng')}</dt><dd>${esc(TE(r.engine))}${r.engine_note?` (${T('d_orig')}${esc(r.engine_note)})`:''}</dd><dt>${T('d_hw')}</dt><dd>${esc(r.hardware)} (${esc(TF(r.hardware_family))})</dd><dt>${T('d_mem')}</dt><dd>${r.mem!=null?r.mem+' GB':NA}</dd><dt>${T('d_perf')}</dt><dd>${v(MET(r))}</dd><dt>${T('d_conc')}</dt><dd>${v(r.concurrency)}</dd><dt>${T('d_ctx')}</dt><dd>${v(r.context)}</dd><dt>${T('d_date')}</dt><dd>${v(r.date)}</dd><dt>${T('d_note')}</dt><dd>${v(r.source_note)}</dd></dl>
@@ -153,11 +153,11 @@ function toggleCmp(id,box){const i=CMP.indexOf(id);if(i>=0)CMP.splice(i,1);else 
 function flash(msg){const t=$('tl');t.textContent=msg;setTimeout(updTray,1800)}
 function updTray(){const on=CMP.length>0;$('tray').classList.toggle('on',on);document.body.classList.toggle('has-tray',on);
  $('tl').textContent=CMP.length<2?T('cmp_need'):T('cmp_n',{n:CMP.length});$('tgo').disabled=CMP.length<2;
- $('tchips').innerHTML=CMP.map(id=>{const r=D.find(x=>x.id==id);return r?`<span class="tchip"><span>${esc(r.model)}</span><button type="button" data-id="${esc(id)}" aria-label="${T('cmp_remove')}: ${esc(r.model)}">✕</button></span>`:''}).join('');
+ $('tchips').innerHTML=CMP.map(id=>{const r=D.find(x=>x.id==id)||ALL.find(x=>x.id==id);return r?`<span class="tchip"><span>${esc(r.model)}</span><button type="button" data-id="${esc(id)}" aria-label="${T('cmp_remove')}: ${esc(r.model)}">✕</button></span>`:''}).join('');
  $('tchips').querySelectorAll('button').forEach(b=>b.onclick=()=>toggleCmp(b.dataset.id))}
 $('tgo').onclick=openCmp;$('tclear').onclick=()=>{[...CMP].forEach(id=>toggleCmp(id))};
 function openCmp(){if(CMP.length<2)return;renderCmp();$('drawer').classList.remove('open');OPEN=null;showLayer($('cmp'),$('cx'));sync()}
-function renderCmp(){const R=CMP.map(id=>D.find(x=>x.id==id)).filter(Boolean);
+function renderCmp(){const R=CMP.map(id=>D.find(x=>x.id==id)||ALL.find(x=>x.id==id)).filter(Boolean);
  // ★ only among Official / Measured speeds (others get †); cost ★ only when every priced column shares one price basis (GPU only vs whole system)
  const ok=r=>r.source_level==MEA||r.source_level=='官方',kinds=new Set(R.filter(r=>r.hardware_cost_usd!=null).map(r=>r.kind)),same=kinds.size==1&&!kinds.has(null);
  const best=(k,f,rs)=>{const xs=rs.map(r=>r[k]).filter(x=>x!=null);return xs.length>1?f(...xs):null},bt=best('tok_s',Math.max,R.filter(ok)),bc=same?best('cpt',Math.min,R.filter(ok)):null,bh=same?best('hardware_cost_usd',Math.min,R):null;
@@ -201,7 +201,7 @@ function applyParams(){const U=new URLSearchParams(location.search);if(U.get('ma
  if(U.get('tag'))U.get('tag').split(',').filter(Boolean).forEach(t=>TG.add(t));if(U.get('q'))$('q').value=U.get('q');if(U.get('unk')=='0')$('unk').checked=false;
  const so=U.get('sort');if(so){if(so.replace(/^-/,'')=='trust'){sk='trust';sd=-1}else{sd=so[0]=='-'?-1:1;sk=so.replace(/^-/,'')}}
  if(['table','cards'].includes(U.get('view')))VIEW=U.get('view');
- const cmp=(U.get('cmp')||'').split(',').filter(id=>D.some(r=>r.id==id)).slice(0,4);CMP.push(...cmp);
+ const cmp=(U.get('cmp')||'').split(',').filter(id=>ALL.some(r=>r.id==id)).slice(0,4);CMP.push(...cmp);
  if(U.get('pick')||U.get('pfam')||U.get('pmem')||U.get('pmax')||location.hash=='#picker'){PK.fam=U.get('pfam')||'';PK.mem=+U.get('pmem')||0;PK.max=+U.get('pmax')||0;PK.mea=U.get('pall')!='1';$('picker').open=true;pick()}
  if(!mobile.matches)$('viz').open=true;
  return {id:U.get('id'),cmp}}

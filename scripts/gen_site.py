@@ -17,7 +17,8 @@ PAGES = 'https://raytone-lab.github.io/awesome-local-inference-recipes/'
 REPO = 'https://github.com/raytone-lab/awesome-local-inference-recipes'
 STATIC_ROWS_START = '<!--static:rows (scripts/gen_site.py)-->'
 STATIC_ROWS_END = '<!--/static-->'
-D = json.load(open(R/'data/recipes.json', encoding='utf-8'))
+ALL = json.load(open(R/'data/recipes.json', encoding='utf-8'))
+D = [r for r in ALL if not r.get('archived')]  # archived rows are kept in the data but not shown, except in the claimed/ archive
 ASOF = DATA_ASOF
 LV = {'官方':'Official','实测':'Measured','转述':'Relayed','宣称':'Claimed'}
 HWF = {'NVIDIA 消费级':'NVIDIA consumer','二手数据中心卡':'Used datacenter','其他':'Other'}
@@ -142,7 +143,7 @@ def archive_row(r, lang, up):
             f'<td>{e(f("hardware"))}</td><td class="n">{tok}</td><td>{e(met)}</td>'
             f'<td><a href="{e(safe_url(r["source_url"]))}" rel="nofollow noopener">{LVL[lang][r["source_level"]]}{sr}</a></td><td>{e(r.get("date") or "")}</td></tr>')
 def archive():
-    rows = trust_order([r for r in D if r['source_level'] == ARCHIVE_LEVEL])
+    rows = trust_order([r for r in ALL if r['source_level'] == ARCHIVE_LEVEL])
     pages = [rows[i:i + PAGE_SIZE] for i in range(0, len(rows), PAGE_SIZE)] or [[]]  # explore.html always links to the first page
     total = len(pages); urls = []; written = set()
     for lang, pre, _, hl in LANGS:

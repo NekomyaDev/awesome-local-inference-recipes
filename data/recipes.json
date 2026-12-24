@@ -51223,7 +51223,8 @@
       "MoE",
       "speculative"
     ],
-    "source_id": "src-89296b740d"
+    "source_id": "src-89296b740d",
+    "archived": true
   },
   {
     "id": "comm-716",
@@ -51518,7 +51519,8 @@
       "6bit",
       "MoE"
     ],
-    "source_id": "src-583f720c45"
+    "source_id": "src-583f720c45",
+    "archived": true
   },
   {
     "id": "comm-724",
@@ -51742,7 +51744,8 @@
       "MoE",
       "speculative"
     ],
-    "source_id": "src-349df6210f"
+    "source_id": "src-349df6210f",
+    "archived": true
   },
   {
     "id": "comm-730",
@@ -53115,7 +53118,8 @@
       "6bit",
       "MoE"
     ],
-    "source_id": "src-db4a245513"
+    "source_id": "src-db4a245513",
+    "archived": true
   },
   {
     "id": "comm-767",
@@ -59158,7 +59162,8 @@
       "MoE",
       "abliterated"
     ],
-    "source_id": "src-8940308a93"
+    "source_id": "src-8940308a93",
+    "archived": true
   },
   {
     "id": "comm-919",
@@ -59194,7 +59199,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-b7de59cb4b"
+    "source_id": "src-b7de59cb4b",
+    "archived": true
   },
   {
     "id": "comm-920",
@@ -60774,7 +60780,8 @@
       "MoE",
       "speculative"
     ],
-    "source_id": "src-0a6863310e"
+    "source_id": "src-0a6863310e",
+    "archived": true
   },
   {
     "id": "comm-963",
@@ -62658,7 +62665,8 @@
       "MoE",
       "speculative"
     ],
-    "source_id": "src-3c16c2cbbc"
+    "source_id": "src-3c16c2cbbc",
+    "archived": true
   },
   {
     "id": "comm-1014",
@@ -63954,7 +63962,8 @@
       "6bit",
       "MoE"
     ],
-    "source_id": "src-71595a4fdb"
+    "source_id": "src-71595a4fdb",
+    "archived": true
   },
   {
     "id": "comm-1049",
@@ -65730,7 +65739,8 @@
     "tags": [
       "6bit"
     ],
-    "source_id": "src-ab9f4cb219"
+    "source_id": "src-ab9f4cb219",
+    "archived": true
   },
   {
     "id": "comm-1097",
@@ -69280,7 +69290,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-ec991e1aff"
+    "source_id": "src-ec991e1aff",
+    "archived": true
   },
   {
     "id": "comm-1193",
@@ -78370,7 +78381,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-2f493ccb62"
+    "source_id": "src-2f493ccb62",
+    "archived": true
   },
   {
     "id": "comm-1439",
@@ -80246,7 +80258,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-021403440b"
+    "source_id": "src-021403440b",
+    "archived": true
   },
   {
     "id": "comm-1490",
@@ -84613,7 +84626,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-001c47c4fd"
+    "source_id": "src-001c47c4fd",
+    "archived": true
   },
   {
     "id": "comm-1609",
@@ -85392,7 +85406,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-fa139b86ae"
+    "source_id": "src-fa139b86ae",
+    "archived": true
   },
   {
     "id": "comm-1630",
@@ -85989,7 +86004,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-9ff800e6d0"
+    "source_id": "src-9ff800e6d0",
+    "archived": true
   },
   {
     "id": "comm-1646",
@@ -88576,7 +88592,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-4d46a0f2fc"
+    "source_id": "src-4d46a0f2fc",
+    "archived": true
   },
   {
     "id": "comm-1716",
@@ -89162,7 +89179,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-483cd1820a"
+    "source_id": "src-483cd1820a",
+    "archived": true
   },
   {
     "id": "comm-1732",
@@ -93354,7 +93372,8 @@
       "2bit",
       "MoE"
     ],
-    "source_id": "src-d7e02c41cc"
+    "source_id": "src-d7e02c41cc",
+    "archived": true
   },
   {
     "id": "comm-1845",
@@ -93949,7 +93968,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-322875719f"
+    "source_id": "src-322875719f",
+    "archived": true
   },
   {
     "id": "comm-1861",
@@ -97756,7 +97776,8 @@
       "6bit",
       "MoE"
     ],
-    "source_id": "src-fe19e56cf7"
+    "source_id": "src-fe19e56cf7",
+    "archived": true
   },
   {
     "id": "comm-1953",
@@ -99111,7 +99132,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-1489105b08"
+    "source_id": "src-1489105b08",
+    "archived": true
   },
   {
     "id": "comm-1990",
@@ -101426,7 +101448,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-e7dcdbcec2"
+    "source_id": "src-e7dcdbcec2",
+    "archived": true
   },
   {
     "id": "comm-2053",
@@ -104713,7 +104736,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-abf5f02d13"
+    "source_id": "src-abf5f02d13",
+    "archived": true
   },
   {
     "id": "comm-2143",
@@ -109404,7 +109428,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-672d3b872a"
+    "source_id": "src-672d3b872a",
+    "archived": true
   },
   {
     "id": "comm-2270",
@@ -109511,7 +109536,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-0fffe1a561"
+    "source_id": "src-0fffe1a561",
+    "archived": true
   },
   {
     "id": "comm-2273",
@@ -110244,7 +110270,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-d88f2a110f"
+    "source_id": "src-d88f2a110f",
+    "archived": true
   },
   {
     "id": "comm-2293",
@@ -116363,7 +116390,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-6febce683d"
+    "source_id": "src-6febce683d",
+    "archived": true
   },
   {
     "id": "comm-2459",
@@ -116988,7 +117016,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-485fc2ff64"
+    "source_id": "src-485fc2ff64",
+    "archived": true
   },
   {
     "id": "comm-2476",
@@ -120313,7 +120342,8 @@
       "2bit",
       "MoE"
     ],
-    "source_id": "src-d469ead6cd"
+    "source_id": "src-d469ead6cd",
+    "archived": true
   },
   {
     "id": "comm-2559",
@@ -121047,7 +121077,8 @@
       "2bit",
       "MoE"
     ],
-    "source_id": "src-06a37f7a8b"
+    "source_id": "src-06a37f7a8b",
+    "archived": true
   },
   {
     "id": "comm-2579",
@@ -121120,7 +121151,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-494a57f01b"
+    "source_id": "src-494a57f01b",
+    "archived": true
   },
   {
     "id": "comm-2581",
@@ -121340,7 +121372,8 @@
       "2bit",
       "MoE"
     ],
-    "source_id": "src-586b5377e7"
+    "source_id": "src-586b5377e7",
+    "archived": true
   },
   {
     "id": "comm-2587",
@@ -121702,7 +121735,8 @@
       "2bit",
       "MoE"
     ],
-    "source_id": "src-ddab785545"
+    "source_id": "src-ddab785545",
+    "archived": true
   },
   {
     "id": "comm-2597",
@@ -151926,7 +151960,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-40d38f8158"
+    "source_id": "src-40d38f8158",
+    "archived": true
   },
   {
     "id": "comm-3415",
@@ -231285,7 +231320,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-61cc2de320"
+    "source_id": "src-61cc2de320",
+    "archived": true
   },
   {
     "id": "comm-5514",
@@ -259895,7 +259931,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-4ad6da85f0"
+    "source_id": "src-4ad6da85f0",
+    "archived": true
   },
   {
     "id": "comm-6281",
@@ -285651,7 +285688,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-d599dcce5a"
+    "source_id": "src-d599dcce5a",
+    "archived": true
   },
   {
     "id": "comm-6973",
@@ -295551,7 +295589,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-7d774a5c6b"
+    "source_id": "src-7d774a5c6b",
+    "archived": true
   },
   {
     "id": "comm-7238",
@@ -296071,7 +296110,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-2be3001a15"
+    "source_id": "src-2be3001a15",
+    "archived": true
   },
   {
     "id": "comm-7252",
@@ -320158,7 +320198,8 @@
       "dense",
       "abliterated"
     ],
-    "source_id": "src-8a6a14fddd"
+    "source_id": "src-8a6a14fddd",
+    "archived": true
   },
   {
     "id": "comm-7897",
@@ -326292,7 +326333,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-7054d49181"
+    "source_id": "src-7054d49181",
+    "archived": true
   },
   {
     "id": "comm-8061",
@@ -364164,7 +364206,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-f062ac1d75"
+    "source_id": "src-f062ac1d75",
+    "archived": true
   },
   {
     "id": "comm-9076",
@@ -381788,7 +381831,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-6d1c7c6380"
+    "source_id": "src-6d1c7c6380",
+    "archived": true
   },
   {
     "id": "comm-9506",
@@ -386785,7 +386829,8 @@
     "tags": [
       "4bit"
     ],
-    "source_id": "src-39d06db9ec"
+    "source_id": "src-39d06db9ec",
+    "archived": true
   },
   {
     "id": "comm-9640",
@@ -388713,7 +388758,8 @@
     "tags": [
       "4bit"
     ],
-    "source_id": "src-c31a0659f6"
+    "source_id": "src-c31a0659f6",
+    "archived": true
   },
   {
     "id": "comm-9692",
@@ -404051,7 +404097,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-0321b63994"
+    "source_id": "src-0321b63994",
+    "archived": true
   },
   {
     "id": "comm-10106",
@@ -426383,7 +426430,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-abb5f3ac5c"
+    "source_id": "src-abb5f3ac5c",
+    "archived": true
   },
   {
     "id": "comm-10682",
@@ -430940,7 +430988,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-ed3b9eb882"
+    "source_id": "src-ed3b9eb882",
+    "archived": true
   },
   {
     "id": "comm-10805",
@@ -462661,7 +462710,8 @@
       "4bit",
       "MoE"
     ],
-    "source_id": "src-f38dc913da"
+    "source_id": "src-f38dc913da",
+    "archived": true
   },
   {
     "id": "comm-11648",
@@ -483467,7 +483517,8 @@
       "4bit",
       "dense"
     ],
-    "source_id": "src-8c9c1da00b"
+    "source_id": "src-8c9c1da00b",
+    "archived": true
   },
   {
     "id": "comm-12200",
@@ -508179,7 +508230,8 @@
       "8bit",
       "MoE"
     ],
-    "source_id": "src-972038e0fc"
+    "source_id": "src-972038e0fc",
+    "archived": true
   },
   {
     "id": "comm-12850",

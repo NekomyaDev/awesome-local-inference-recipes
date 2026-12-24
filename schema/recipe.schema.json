@@ -249,6 +249,10 @@
     "pattern": "^https://[^\\s()<>\\[\\]]+$"
    },
    "description": "where to download the model files the recipe uses (Hugging Face repos that the recipe setup downloads)"
+  },
+  "archived": {
+   "type": "boolean",
+   "description": "true when the row is kept in the data but left out of the active tables, the explorer, the hardware/model pages and the counts; claimed rows stay in the claimed/ archive"
   }
  },
  "additionalProperties": false

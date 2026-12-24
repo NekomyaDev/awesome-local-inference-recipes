@@ -158,6 +158,7 @@ def recipe_pages():
 
 def build(R=None):
     R = R if R is not None else json.loads((ROOT / 'data/recipes.json').read_text(encoding='utf-8'))
+    R = [r for r in R if not r.get('archived')]
     repos = {p['name']: p.get('url') for p in json.loads((ROOT / 'data/repos.json').read_text(encoding='utf-8'))}
     REPOS_JSON.clear(); REPOS_JSON.update(repos)
     params = json.loads((ROOT / 'data/model-params.json').read_text(encoding='utf-8'))['models']

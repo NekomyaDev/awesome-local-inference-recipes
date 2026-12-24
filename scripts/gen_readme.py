@@ -7,7 +7,7 @@ from scope_text import SCOPE, SEP
 import prices as price_snap, ja_text
 import hardware_index
 R = Path(__file__).resolve().parent.parent
-D = json.load(open(R/'data/recipes.json'))
+D = [r for r in json.load(open(R/'data/recipes.json')) if not r.get('archived')]  # archived rows are kept in the data but not shown
 NM = sum(1 for r in D if r['source_level'] == '实测')
 REPOS = json.load(open(R/'data/repos.json'))
 PRICES = json.load(open(R/'data/prices.json'))
