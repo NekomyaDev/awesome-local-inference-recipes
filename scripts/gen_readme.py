@@ -19,6 +19,18 @@ HWF_JA = {'NVIDIA 消费级':'NVIDIA コンシューマー','二手数据中心�
 PAGES = 'https://raytone-lab.github.io/awesome-local-inference-recipes/'
 GUIDES = set(json.load(open(R/'data/guides.json'))) if (R/'data/guides.json').exists() else set()
 LVI = {'官方':'🏛️','实测':'✅','转述':'🔁','宣称':'📣'}
+XENG = json.load(open(R/'data/x_engagement.json')) if (R/'data/x_engagement.json').exists() else None
+XID = re.compile(r'https://(?:x|twitter)\.com/[^/]+/status/(\d+)')
+def x_id(r):
+    m = XID.search(r.get('source_url') or '')
+    return m.group(1) if m else None
+def x_metrics(r):
+    """Engagement of the row's X post: the refreshed snapshot when it has the post, else the counts stored on the row."""
+    i = x_id(r)
+    if XENG and i in XENG['posts']:
+        p = XENG['posts'][i]
+        return {'author': p.get('author') or (r.get('x_post') or {}).get('author'), 'likes': p['likes'], 'reposts': p['reposts']}
+    return r.get('x_post')
 CJK_CHAR = re.compile(r'[\u3000-\u303f\u3400-\u9fff\uff00-\uffef]')
 CJK_OR_CURLY_QUOTE = re.compile(r'[\u3000-\u303f\u3400-\u9fff\uff00-\uffef“”]')
 L = {
@@ -199,6 +211,90 @@ QAT = {
 # Budget-tier lists (and the unpriced list): measured first, then official, then claimed, then relayed; within a level,
 # fastest first; the id breaks ties so the order is deterministic.
 LEVEL_ORDER = {'实测':0,'官方':1,'宣称':2,'转述':3}
+
+LEVEL_ORDER_EARLY = None
+def model_key(m):
+    """Model name without parenthetical notes, for matching the same model across rows."""
+    return re.sub(r'\s*[（(][^）)]*[）)]', '', m or '').strip().lower()
+SPARK_N = re.compile(r'(\d)\s*[×x]\s*(?:nvidia\s+)?(?:dgx\s+spark|gb10)', re.I)
+def spark_count(hw):
+    m = SPARK_N.search(hw or '')
+    if m: return int(m.group(1))
+    return 1 if re.search(r'dgx spark|gb10', hw or '', re.I) else None
+def chip_label(r):
+    for c in hardware_index.CHIPS:
+        if c.tag: continue
+        if r in hardware_index.speed_rows(hardware_index.chip_rows([r], c), c): return c.label
+    return None
+def faster_note(r, lang, E):
+    """If a faster measured/official text result exists for the same model on the same single device or the same DGX Spark count, say so."""
+    if r['category'] != 'text' or not r['tok_s']: return ''
+    mk = model_key(r['model'])
+    sc = spark_count(r['hardware'])
+    cands = []
+    for o in D:
+        if o['id'] == r['id'] or o['category'] != 'text' or not o['tok_s'] or o['source_level'] not in ('实测', '官方'): continue
+        if not hardware_index.single_stream(o): continue
+        if model_key(o['model']) != mk or o['tok_s'] <= r['tok_s']: continue
+        if sc is not None:
+            if spark_count(o['hardware']) != sc: continue
+            # a Spark rig that also uses other GPUs is a different setup
+            if re.search(r'RTX|EPYC|3090|4090|5090', o['hardware']): continue
+            if sc > 1 and re.search(r'RTX|EPYC', r['hardware']): continue
+        else:
+            if not hardware_index.single(o) or not hardware_index.single(r): continue
+            if chip_label(o) is None or chip_label(o) != chip_label(r): continue
+        cands.append(o)
+    if not cands: return ''
+    o = max(cands, key=lambda o: (o['tok_s'], o['id']))
+    eg = E(o['engine']); eg = f" · {eg}" if eg and o['engine'] != 'Unspecified' else ''
+    txt = {
+      'en': f" — faster result on the same model and hardware in the data: **{o['tok_s']:g} tok/s**{eg} ({LVI[o['source_level']]}, {o.get('date') or 'date not stated'}, [source]({o['source_url']}))",
+      'zh': f" — 数据中同一模型、同一硬件有更快的结果：**{o['tok_s']:g} tok/s**{eg}（{ {'实测':'实测','官方':'官方'}[o['source_level']] }，{o.get('date') or '日期未注明'}，[来源]({o['source_url']})）",
+      'ja': f" — 同じモデル・同じハードウェアでより速い結果がデータにあります：**{o['tok_s']:g} tok/s**{eg}（{'実測' if o['source_level']=='实测' else '公式'}、{o.get('date') or '日付不明'}、[出典]({o['source_url']})）",
+    }
+    return txt[lang]
+
+RECENT = [
+    ('Qwen4', r'qwen4'),
+    ('Mistral 5', r'mistral[ -]?5\b'),
+    ('NemoChonk', r'nemochonk'),
+    ('Muse-Glimmer', r'muse[- ]glimmer'),
+    ('GLM-5.3', r'glm[- ]5\.3'),
+    ('Inkling 2', r'inkling[ -]?2'),
+    ('DeepSeek-V4.1', r'deepseek[ -]?v4\.1'),
+    ('LFM3', r'lfm3'),
+]
+RT = {
+ 'en': dict(h='Recent models', d='Recently released models in this list, computed from the data (as of {d}). "Fastest measured or official" and "Fastest claimed" are the highest single-stream text tok/s recorded for that model, with the hardware. Claimed results are not independently verified.',
+            th='| Model | Recipes | Earliest recipe date | Fastest measured or official | Fastest claimed |', none='none yet'),
+ 'zh': dict(h='近期新增模型', d='本列表中近期发布的模型，由数据计算（截至 {d}）。「最快实测或官方」和「最快宣称」是该模型记录到的最高单流文本 tok/s，并列出硬件。宣称结果未经独立验证。',
+            th='| 模型 | 配方数 | 最早日期 | 最快实测或官方 | 最快宣称 |', none='暂无'),
+ 'ja': dict(h='最近のモデル', d='このリストにある最近のモデル。データから計算しています（{d} 時点）。「最速の実測または公式」と「最速の主張」は、そのモデルで記録された単一ストリームのテキスト tok/s の最大値と、そのハードウェアです。主張の結果は独立に検証されていません。',
+            th='| モデル | レシピ数 | 最も古い日付 | 最速の実測または公式 | 最速の主張 |', none='まだなし'),
+}
+def recent_models(lang, E):
+    T = RT[lang]
+    groups = []
+    for label, pat in RECENT:
+        rs = [r for r in D if re.search(pat, r['model'], re.I)]
+        if not rs: continue
+        dates = sorted(r['date'] for r in rs if r.get('date'))
+        groups.append((dates[0] if dates else '', label, pat, rs))
+    groups.sort(key=lambda g: g[0], reverse=True)
+    def cell(rs, levels):
+        c = [r for r in rs if r['category'] == 'text' and r['tok_s'] and r['source_level'] in levels and hardware_index.single_stream(r)]
+        if not c: return T['none']
+        r = max(c, key=lambda r: (r['tok_s'], r['id']))
+        eg = E(r['engine']); eg = f" · {eg}" if eg and r['engine'] != 'Unspecified' else ''
+        return f"**{r['tok_s']:g} tok/s** {LVI[r['source_level']]} {E(r['model'])}{eg} — {clip(E(r['hardware']) or r['hardware'], 40)} ([source]({r['source_url']}))" if lang == 'en' else \
+               f"**{r['tok_s']:g} tok/s** {LVI[r['source_level']]} {E(r['model'])}{eg} — {clip(E(r['hardware']) or r['hardware'], 40)} ([{'来源' if lang=='zh' else '出典'}]({r['source_url']}))"
+    from urllib.parse import quote
+    out = [f"\n## {T['h']}\n", T['d'].format(d=DATA_ASOF) + '\n', T['th'], '|---|--:|---|---|---|']
+    for first, label, pat, rs in groups:
+        out.append(f"| [{label}]({PAGES}explore.html?q={quote(label)}) | {len(rs)} | {first or '—'} | {cell(rs, ('实测', '官方'))} | {cell(rs, ('宣称',))} |")
+    return out
+
 def tier_key(r): return (LEVEL_ORDER.get(r['source_level'],9), -(r['tok_s'] or 0), r['id'])
 def qa_rows(slug):
     """Text rows of one hardware page that pass the shared single-desktop, single-stream predicate."""
@@ -238,12 +334,34 @@ def build(lang):
         return f"- **{E(r['model'])}**{eg}{q} — {clip(E(r['hardware']) or ({'en':HWF_EN,'ja':HWF_JA}.get(lang,{}).get(r['hardware_family'],r['hardware_family'])),60)} → {key(r)} {LVI.get(r['source_level'],'')} [{T['src']}]({r['source_url']})"+(f" · [{T['guide']}](recipes/{r['id']}{T['gsuf']})" if r['id'] in GUIDES else '')
     out=[];toc=[]
     def sec(t): out.append(f"\n## {t}\n"); toc.append(f"- [{t}](#{slug(t)})")
-    seen=set();hot=[r for r in sorted([r for r in D if r.get('x_post') and r['source_level']!='宣称'],key=lambda r:-(r['x_post']['likes']+3*r['x_post']['reposts'])) if not (r['source_url'] in seen or seen.add(r['source_url']))][:8]
+    pool=[]
+    for r in D:
+        if r['source_level']=='宣称': continue
+        xm=x_metrics(r)
+        if not xm or not x_id(r): continue
+        if XENG and x_id(r) not in XENG['posts'] and not r.get('x_post'): continue
+        pool.append((r,xm))
+    # one entry per post: prefer the row that carried the stored counts, then measured, official, relayed, then fastest
+    pool.sort(key=lambda t:-(t[1]['likes']+3*t[1]['reposts']))
+    best={}
+    for r,xm in pool:
+        k=x_id(r)
+        rank=(0 if r.get('x_post') else 1, LEVEL_ORDER.get(r['source_level'],9), -(r['tok_s'] or 0), r['id'])
+        if k not in best or rank<best[k][0]: best[k]=(rank,r,xm)
+    hot=[(r,xm) for _,r,xm in sorted(best.values(),key=lambda t:(-(t[2]['likes']+3*t[2]['reposts']),t[1]['id']))][:8]
     sec(QAT[lang]['h']); out.append(qa(lang,E))
-    sec(T['hot']); asof=max((r['x_post'].get('as_of') or '' for r in hot),default=''); out.append(T['hotdesc'].format(asof=asof)+'\n')
-    for r in hot:
+    sec(T['hot']); asof=XENG['as_of'] if XENG else max(((r['x_post'] or {}).get('as_of') or '' for r,_ in hot),default=''); out.append(T['hotdesc'].format(asof=asof)+'\n')
+    for r,xm in hot:
         eg=E(r['engine']); eg=f" · {eg}" if eg and r['engine']!='Unspecified' else ''
-        out.append(f"- **{E(r['model'])}**{eg} — {clip(E(r['hardware']),50)} → {key(r)} {LVI[r['source_level']]} [@{r['x_post']['author']}]({r['source_url']}) ♥{r['x_post']['likes']}")
+        out.append(f"- **{E(r['model'])}**{eg} — {clip(E(r['hardware']),50)} → {key(r)} {LVI[r['source_level']]} [@{xm['author']}]({r['source_url']}) ♥{xm['likes']}"+faster_note(r,lang,E))
+    rm=recent_models(lang,E)
+    if rm:
+        toc.append(f"- [{RT[lang]['h']}](#{slug(RT[lang]['h'])})")
+        # keep Contents order aligned with section order
+        i=[k for k,t in enumerate(toc) if t.startswith(f"- [{T['hot']}]")]
+        if i:
+            toc.insert(i[0]+1, toc.pop())
+    out+=rm
     from collections import Counter
     from urllib.parse import quote
     sec(T['hwidx']); out.append(T['hwdesc'].format(m=hardware_index.MIN_ROWS)+'\n'); out.append(T['th4']); out.append('|---|---|')
