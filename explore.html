@@ -28,6 +28,8 @@
 <div class="pk-res" id="pk_res" aria-live="polite"></div>
 </details>
 
+<section class="lenses" id="lenses" aria-label="Headline lenses" data-i18n-al="al_lenses" hidden><div class="lens-hd"><div class="seg lens-tabs" id="lens_tabs" role="tablist"><button type="button" role="tab" data-lens="highest" aria-selected="true" data-i18n="ln_highest">Highest recorded</button><button type="button" role="tab" data-lens="ge4bit" aria-selected="false" data-i18n="ln_ge4">Fastest ≥4-bit</button><button type="button" role="tab" data-lens="recent" aria-selected="false" data-i18n="ln_recent">Recent results</button></div><div class="lens-meta" id="lens_meta"></div></div><div class="lens-lanes" id="lens_body"></div></section>
+
 <div class="toolbar">
 <label class="searchbox"><span class="sr-only" data-i18n="ph">Search model / hardware / engine / quant…</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg><input id="q" type="search" data-i18n-ph="ph" placeholder="Search model / hardware / engine / quant…" autocomplete="off"></label>
 <button class="btn fbtn" id="fbtn" type="button" aria-controls="filters" aria-expanded="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v2H3zM6 11h12v2H6zM9 17h6v2H9z"/></svg><span data-i18n="filters">Filters</span><span class="n" id="fcount" hidden></span></button>
@@ -49,6 +51,7 @@
 <div class="frow">
 <label class="budget"><span class="flabel" data-i18n="budget">Budget ≤</span> <b id="bv">$30,000</b><input id="budget" type="range" min="500" max="30000" step="500" value="30000" aria-label="Budget" data-i18n-al="al_budget"></label>
 <label class="chk"><input type="checkbox" id="unk" checked><span data-i18n="unk">Include unknown cost</span></label>
+<label class="chk"><input type="checkbox" id="rawver"><span data-i18n="raw_ver">Show all oMLX versions</span></label>
 </div>
 <div class="tagbox" id="tagbox"><div class="flabel" data-i18n="tags">Tags</div><div class="chips" id="chips" role="group" style="margin-top:6px"></div><button type="button" class="linkbtn tagmore" id="tagmore" data-i18n="moretags">More tags</button></div>
 <div class="fd-ft"><button class="btn" type="button" id="fclear" data-i18n="clear">Clear all</button><button class="btn btn-p" type="button" id="fdone"></button></div>

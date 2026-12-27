@@ -5,9 +5,11 @@ from pathlib import Path
 from dataset_constants import BUDGET_TIER_BOUNDS_USD, DATA_ASOF
 from scope_text import SCOPE, SEP
 import prices as price_snap, ja_text
-import hardware_index
+import hardware_index, rankings as rankings_mod
 R = Path(__file__).resolve().parent.parent
-D = [r for r in json.load(open(R/'data/recipes.json')) if not r.get('archived')]  # archived rows are kept in the data but not shown
+ALL_ROWS = json.load(open(R/'data/recipes.json', encoding='utf-8'))
+D = [r for r in ALL_ROWS if not r.get('archived')]  # archived rows are kept in the data but not shown
+RANKINGS = json.load(open(R/'data/rankings.json', encoding='utf-8')) if (R/'data/rankings.json').exists() else rankings_mod.build_rankings(ALL_ROWS)
 NM = sum(1 for r in D if r['source_level'] == '实测')
 REPOS = json.load(open(R/'data/repos.json'))
 PRICES = json.load(open(R/'data/prices.json'))
@@ -227,73 +229,203 @@ def chip_label(r):
         if r in hardware_index.speed_rows(hardware_index.chip_rows([r], c), c): return c.label
     return None
 def faster_note(r, lang, E):
-    """If a faster measured/official text result exists for the same model on the same single device or the same DGX Spark count, say so."""
-    if r['category'] != 'text' or not r['tok_s']: return ''
-    mk = model_key(r['model'])
-    sc = spark_count(r['hardware'])
-    cands = []
-    for o in D:
-        if o['id'] == r['id'] or o['category'] != 'text' or not o['tok_s'] or o['source_level'] not in ('实测', '官方'): continue
-        if not hardware_index.single_stream(o): continue
-        if model_key(o['model']) != mk or o['tok_s'] <= r['tok_s']: continue
-        if sc is not None:
-            if spark_count(o['hardware']) != sc: continue
-            # a Spark rig that also uses other GPUs is a different setup
-            if re.search(r'RTX|EPYC|3090|4090|5090', o['hardware']): continue
-            if sc > 1 and re.search(r'RTX|EPYC', r['hardware']): continue
-        else:
-            if not hardware_index.single(o) or not hardware_index.single(r): continue
-            if chip_label(o) is None or chip_label(o) != chip_label(r): continue
-        cands.append(o)
-    if not cands: return ''
-    o = max(cands, key=lambda o: (o['tok_s'], o['id']))
-    eg = E(o['engine']); eg = f" · {eg}" if eg and o['engine'] != 'Unspecified' else ''
-    txt = {
-      'en': f" — faster result on the same model and hardware in the data: **{o['tok_s']:g} tok/s**{eg} ({LVI[o['source_level']]}, {o.get('date') or 'date not stated'}, [source]({o['source_url']}))",
-      'zh': f" — 数据中同一模型、同一硬件有更快的结果：**{o['tok_s']:g} tok/s**{eg}（{ {'实测':'实测','官方':'官方'}[o['source_level']] }，{o.get('date') or '日期未注明'}，[来源]({o['source_url']})）",
-      'ja': f" — 同じモデル・同じハードウェアでより速い結果がデータにあります：**{o['tok_s']:g} tok/s**{eg}（{'実測' if o['source_level']=='实测' else '公式'}、{o.get('date') or '日付不明'}、[出典]({o['source_url']})）",
-    }
+    """Consume the shared surpassed-number annotation (comparable vs higher_recorded)."""
+    ann = (RANKINGS.get('surpassed') or {}).get(r['id'])
+    if not ann:
+        ann = rankings_mod.surpassed_annotation(r, D)
+    if not ann:
+        return ''
+    eg = E(ann['engine'])
+    eg = f" · {eg}" if eg and ann['engine'] != 'Unspecified' else ''
+    dt_s = ann.get('date') or {'en': 'date not stated', 'zh': '日期未注明', 'ja': '日付不明'}[lang]
+    if ann['kind'] == 'comparable':
+        txt = {
+            'en': f" — surpassed under comparable conditions: **{ann['tok_s']:g} tok/s**{eg} ({LVI[ann['source_level']]}, {dt_s}, [source]({ann['source_url']}))",
+            'zh': f" — 同条件下已有更高记录：**{ann['tok_s']:g} tok/s**{eg}（{'实测' if ann['source_level']=='实测' else '官方'}，{dt_s}，[来源]({ann['source_url']})）",
+            'ja': f" — 同条件で上回る記録あり：**{ann['tok_s']:g} tok/s**{eg}（{'実測' if ann['source_level']=='实测' else '公式'}、{dt_s}、[出典]({ann['source_url']})）",
+        }
+    else:
+        txt = {
+            'en': f" — higher recorded result on the same model and hardware (conditions differ or unstated): **{ann['tok_s']:g} tok/s**{eg} ({LVI[ann['source_level']]}, {dt_s}, [source]({ann['source_url']}))",
+            'zh': f" — 同一模型、同一硬件有更高记录（测试条件不同或未注明）：**{ann['tok_s']:g} tok/s**{eg}（{'实测' if ann['source_level']=='实测' else '官方'}，{dt_s}，[来源]({ann['source_url']})）",
+            'ja': f" — 同じモデル・同じハードウェアでより高い記録あり（条件が異なるか未記載）：**{ann['tok_s']:g} tok/s**{eg}（{'実測' if ann['source_level']=='实测' else '公式'}、{dt_s}、[出典]({ann['source_url']})）",
+        }
     return txt[lang]
 
-RECENT = [
-    ('Qwen4', r'qwen4'),
-    ('Mistral 5', r'mistral[ -]?5\b'),
-    ('NemoChonk', r'nemochonk'),
-    ('Muse-Glimmer', r'muse[- ]glimmer'),
-    ('GLM-5.3', r'glm[- ]5\.3'),
-    ('Inkling 2', r'inkling[ -]?2'),
-    ('DeepSeek-V4.1', r'deepseek[ -]?v4\.1'),
-    ('LFM3', r'lfm3'),
-]
-RT = {
- 'en': dict(h='Recent models', d='Recently released models in this list, computed from the data (as of {d}). "Fastest measured or official" and "Fastest claimed" are the highest single-stream text tok/s recorded for that model, with the hardware. Claimed results are not independently verified.',
-            th='| Model | Recipes | Earliest recipe date | Fastest measured or official | Fastest claimed |', none='none yet'),
- 'zh': dict(h='近期新增模型', d='本列表中近期发布的模型，由数据计算（截至 {d}）。「最快实测或官方」和「最快宣称」是该模型记录到的最高单流文本 tok/s，并列出硬件。宣称结果未经独立验证。',
-            th='| 模型 | 配方数 | 最早日期 | 最快实测或官方 | 最快宣称 |', none='暂无'),
- 'ja': dict(h='最近のモデル', d='このリストにある最近のモデル。データから計算しています（{d} 時点）。「最速の実測または公式」と「最速の主張」は、そのモデルで記録された単一ストリームのテキスト tok/s の最大値と、そのハードウェアです。主張の結果は独立に検証されていません。',
-            th='| モデル | レシピ数 | 最も古い日付 | 最速の実測または公式 | 最速の主張 |', none='まだなし'),
+
+MODE_LAB = {
+    'en': {'plain': 'draft-off', 'mtp': 'MTP', 'speculative': 'speculative', 'unknown': 'mode unstated'},
+    'zh': {'plain': '常规解码', 'mtp': 'MTP', 'speculative': '投机解码', 'unknown': '解码模式未注明'},
+    'ja': {'plain': '通常デコード', 'mtp': 'MTP', 'speculative': '投機的デコード', 'unknown': 'モード未記載'},
 }
-def recent_models(lang, E):
-    T = RT[lang]
-    groups = []
-    for label, pat in RECENT:
-        rs = [r for r in D if re.search(pat, r['model'], re.I)]
-        if not rs: continue
-        dates = sorted(r['date'] for r in rs if r.get('date'))
-        groups.append((dates[0] if dates else '', label, pat, rs))
-    groups.sort(key=lambda g: g[0], reverse=True)
-    def cell(rs, levels):
-        c = [r for r in rs if r['category'] == 'text' and r['tok_s'] and r['source_level'] in levels and hardware_index.single_stream(r)]
-        if not c: return T['none']
-        r = max(c, key=lambda r: (r['tok_s'], r['id']))
-        eg = E(r['engine']); eg = f" · {eg}" if eg and r['engine'] != 'Unspecified' else ''
-        return f"**{r['tok_s']:g} tok/s** {LVI[r['source_level']]} {E(r['model'])}{eg} — {clip(E(r['hardware']) or r['hardware'], 40)} ([source]({r['source_url']}))" if lang == 'en' else \
-               f"**{r['tok_s']:g} tok/s** {LVI[r['source_level']]} {E(r['model'])}{eg} — {clip(E(r['hardware']) or r['hardware'], 40)} ([{'来源' if lang=='zh' else '出典'}]({r['source_url']}))"
+BADGE_LAB = {
+    'en': {'raw_log': 'raw log', 'repro_cmd': 'cmd', 'independent_repro': 'reproduced', 'multi_run': 'multi-run'},
+    'zh': {'raw_log': '原始日志', 'repro_cmd': '启动命令', 'independent_repro': '独立复现', 'multi_run': '多次运行'},
+    'ja': {'raw_log': '生ログ', 'repro_cmd': 'コマンド', 'independent_repro': '独立再現', 'multi_run': '複数回'},
+}
+FRESH_LAB = {
+    'en': {'current': '', 'stale': ' (>30d)', 'historical': ' (>90d historical)', 'undated': ''},
+    'zh': {'current': '', 'stale': '（>30 天）', 'historical': '（>90 天历史）', 'undated': ''},
+    'ja': {'current': '', 'stale': '（>30日）', 'historical': '（>90日・過去）', 'undated': ''},
+}
+HLT = {
+    'en': dict(
+        h='Measured highlights (model × hardware)',
+        d='Snapshot as of {d} (current record window: 90 days; confirmed single-stream text decode only). Both **Highest recorded** (any quant, including unstated) and **Fastest ≥4-bit** are shown side by side so ultra-low-bit or unstated-quant runs never hide ≥4-bit baselines. Measured/Official and Claimed stay strictly separated.',
+        th='| Model × hardware | Highest recorded (✅/🏛️) | Fastest ≥4-bit (✅/🏛️) | Evidence coverage |',
+        none='no qualifying result',
+        src='source',
+        cov='{m} measured · {o} official · {c} claimed',
+        qt_unk='quant unstated',
+    ),
+    'zh': dict(
+        h='实测亮点（模型 × 硬件）',
+        d='快照截至 {d}（当前记录窗口：90 天；仅统计明确单流的文字解码）。同时展示**最高记录**（不限量化，含未注明量化）与**最快 ≥4-bit**，避免超低比特或未注明量化遮住 ≥4-bit 基线。实测/官方与宣称严格分栏。',
+        th='| 模型 × 硬件 | 最高记录（✅/🏛️） | 最快 ≥4-bit（✅/🏛️） | 证据覆盖 |',
+        none='暂无符合条件的记录',
+        src='来源',
+        cov='{m} 实测 · {o} 官方 · {c} 宣称',
+        qt_unk='量化未注明',
+    ),
+    'ja': dict(
+        h='実測ハイライト（モデル × ハードウェア）',
+        d='{d} 時点のスナップショット（現行記録ウィンドウ：90日；単一ストリーム確認済みのテキスト生成のみ）。**最高記録**（量子化不問・未記載含む）と **最速 ≥4-bit** を併記し、超低ビットや量子化未記載の結果が ≥4-bit 基準を隠さないようにしています。実測/公式と主張は厳密に分離しています。',
+        th='| モデル × ハードウェア | 最高記録（✅/🏛️） | 最速 ≥4-bit（✅/🏛️） | 根拠の内訳 |',
+        none='該当なし',
+        src='出典',
+        cov='実測 {m} · 公式 {o} · 主張 {c}',
+        qt_unk='量子化未記載',
+    ),
+}
+LATEST_T = {
+    'en': dict(
+        h='Recent results',
+        d='Three newest distinct setups per evidence lane (snapshot {d}). Latest is a dated feed, not a performance award; entries older than 30 days carry an age marker.',
+        v='**Measured / Official**',
+        c='**Claimed (unverified)**',
+        none='none yet',
+        src='source',
+    ),
+    'zh': dict(
+        h='最新条目',
+        d='按证据分栏各展示最近 3 个不同配置（快照 {d}）。「最新」仅按日期展示，不代表速度推荐；超过 30 天的条目会标注时间提示。',
+        v='**实测 / 官方**',
+        c='**宣称（未经验证）**',
+        none='暂无',
+        src='来源',
+    ),
+    'ja': dict(
+        h='最新の結果',
+        d='根拠レーンごとに最新 3 件の異なる構成を表示します（{d} 時点）。最新は日付順のフィードであり性能評価ではありません。30日超の項目には経過表示を付けます。',
+        v='**実測 / 公式**',
+        c='**主張（未検証）**',
+        none='まだなし',
+        src='出典',
+    ),
+}
+RT = {
+    'en': dict(
+        h='Recent models',
+        d='Recently released models in this list, computed from the shared ranking snapshot (as of {d}). Coverage counts show how much of each model is measured vs claimed; claimed results never backfill an empty measured slot.',
+        th='| Model | Coverage (✅ / 🏛️ / 📣) | Earliest date | Fastest measured or official | Fastest claimed (unverified) |',
+        none='no qualifying measured/official result yet',
+        none_c='none yet',
+        src='source',
+    ),
+    'zh': dict(
+        h='近期新增模型',
+        d='本列表中近期发布的模型，由共享排名快照计算（截至 {d}）。证据覆盖列标明实测、官方与宣称条目数；宣称结果不会填补空的实测栏。',
+        th='| 模型 | 证据覆盖（✅ / 🏛️ / 📣） | 最早日期 | 最快实测或官方 | 最快宣称（未经验证） |',
+        none='暂无符合条件的实测或官方记录',
+        none_c='暂无',
+        src='来源',
+    ),
+    'ja': dict(
+        h='最近のモデル',
+        d='このリストにある最近のモデル（共有ランキングスナップショット {d} 時点）。実測・公式・主張の件数を明示し、主張結果で実測欄を補完しません。',
+        th='| モデル | 根拠内訳（✅ / 🏛️ / 📣） | 最も古い日付 | 最速の実測または公式 | 最速の主張（未検証） |',
+        none='該当する実測・公式記録はまだありません',
+        none_c='まだなし',
+        src='出典',
+    ),
+}
+
+
+def _fmt_summary(item, lang, E, show_hw=False):
+    if not item:
+        return None
+    eg = E(item['engine']) if item.get('engine') and item['engine'] != 'Unspecified' else ''
+    eg_s = f" · {eg}" if eg else ''
+    qt_map = {'>=4bit': '≥4-bit', '3bit': '3-bit', '<3bit': '<3-bit', 'unknown': HLT[lang]['qt_unk']}
+    qt_s = qt_map.get(item.get('quant_tier') or 'unknown', HLT[lang]['qt_unk'])
+    ml = MODE_LAB[lang].get(item.get('decoding') or 'unknown', '')
+    bd = [BADGE_LAB[lang][b] for b in (item.get('badges') or ()) if b in BADGE_LAB[lang]]
+    bsep = {'en': ', ', 'zh': '、', 'ja': '・'}[lang]
+    bd_s = f" · {bsep.join(bd)}" if bd else ''
+    dt_s = item.get('date') or ''
+    fr_s = FRESH_LAB[lang].get(item.get('freshness') or 'current', '')
+    hw_raw = item['hardware_en'] if lang in ('en', 'ja') else item['hardware']
+    hw_s = f" — {clip(E(hw_raw) or hw_raw, 36)}" if show_hw else ''
+    mdl_raw = item['model_en'] if lang in ('en', 'ja') else item['model']
+    mdl_s = f" {E(mdl_raw) or mdl_raw}" if show_hw else ''
+    src_l = HLT[lang]['src']
+    return f"**{item['tok_s']:g} tok/s** {LVI[item['source_level']]}{mdl_s}{eg_s} (`{qt_s}` · {ml}){hw_s} · {dt_s}{fr_s}{bd_s} ([{src_l}]({item['source_url']}))"
+
+
+def measured_highlights(lang, E):
     from urllib.parse import quote
-    out = [f"\n## {T['h']}\n", T['d'].format(d=DATA_ASOF) + '\n', T['th'], '|---|--:|---|---|---|']
-    for first, label, pat, rs in groups:
-        out.append(f"| [{label}]({PAGES}explore.html?q={quote(label)}) | {len(rs)} | {first or '—'} | {cell(rs, ('实测', '官方'))} | {cell(rs, ('宣称',))} |")
+    T = HLT[lang]
+    lk = {'en': 'label_en', 'zh': 'label_zh', 'ja': 'label_ja'}[lang]
+    out = [f"\n## {T['h']}\n", T['d'].format(d=RANKINGS['as_of']) + '\n', T['th'], '|---|---|---|---|']
+    for h in RANKINGS.get('highlights') or ():
+        sc = h['scope']
+        fv = sc['fastest']['verified']
+        hi = fv.get('highest_recorded_90d') or fv.get('highest_recorded_all_time')
+        g4 = fv.get('fastest_ge4bit_90d') or fv.get('fastest_ge4bit_all_time')
+        cov = sc['coverage']
+        c_txt = T['cov'].format(m=cov['measured'], o=cov['official'], c=cov['claimed'])
+        hi_s = _fmt_summary(hi, lang, E, show_hw=False) or T['none']
+        g4_s = _fmt_summary(g4, lang, E, show_hw=False) or T['none']
+        out.append(f"| [{h[lk]}]({PAGES}explore.html?hl={quote(h['key'])}) | {hi_s} | {g4_s} | {c_txt} |")
     return out
+
+
+def recent_results_feed(lang, E):
+    T = LATEST_T[lang]
+    gl = RANKINGS['global']['latest']
+    out = [f"\n## {T['h']}\n", T['d'].format(d=RANKINGS['as_of']) + '\n']
+    for heading, key in ((T['v'], 'verified'), (T['c'], 'claimed')):
+        out.append(heading + '\n')
+        items = gl.get(key) or []
+        if not items:
+            out.append(f"- {T['none']}")
+        for it in items:
+            out.append('- ' + _fmt_summary(it, lang, E, show_hw=True))
+        out.append('')
+    return out
+
+
+def recent_models(lang, E):
+    from urllib.parse import quote
+    T = RT[lang]
+    models = list((RANKINGS.get('models') or {}).values())
+    models.sort(key=lambda m: (m['coverage'].get('earliest_date') or ''), reverse=True)
+    out = [f"\n## {T['h']}\n", T['d'].format(d=RANKINGS['as_of']) + '\n', T['th'], '|---|---|---|---|---|']
+    for m in models:
+        cov = m['coverage']
+        fv = m['fastest']['verified']
+        fc = m['fastest']['claimed']
+        v_hi = fv.get('highest_recorded_90d') or fv.get('highest_recorded_all_time')
+        v_g4 = fv.get('fastest_ge4bit_90d') or fv.get('fastest_ge4bit_all_time')
+        c_hi = fc.get('highest_recorded_90d') or fc.get('highest_recorded_all_time')
+        v_cell = _fmt_summary(v_hi, lang, E, show_hw=True) or T['none']
+        if v_hi and v_g4 and v_g4['id'] != v_hi['id']:
+            v_cell += f" · ≥4-bit: **{v_g4['tok_s']:g} tok/s** ([{T['src']}]({v_g4['source_url']}))"
+        c_cell = _fmt_summary(c_hi, lang, E, show_hw=True) or T['none_c']
+        cov_s = f"{cov['measured']} / {cov['official']} / {cov['claimed']}"
+        out.append(f"| [{m['label']}]({PAGES}explore.html?q={quote(m['query'])}) | {cov_s} | {cov.get('earliest_date') or '—'} | {v_cell} | {c_cell} |")
+    return out
+
 
 def tier_key(r): return (LEVEL_ORDER.get(r['source_level'],9), -(r['tok_s'] or 0), r['id'])
 def qa_rows(slug):
@@ -350,18 +482,16 @@ def build(lang):
         if k not in best or rank<best[k][0]: best[k]=(rank,r,xm)
     hot=[(r,xm) for _,r,xm in sorted(best.values(),key=lambda t:(-(t[2]['likes']+3*t[2]['reposts']),t[1]['id']))][:8]
     sec(QAT[lang]['h']); out.append(qa(lang,E))
+    toc.append(f"- [{HLT[lang]['h']}](#{slug(HLT[lang]['h'])})")
+    out += measured_highlights(lang, E)
+    toc.append(f"- [{LATEST_T[lang]['h']}](#{slug(LATEST_T[lang]['h'])})")
+    out += recent_results_feed(lang, E)
+    toc.append(f"- [{RT[lang]['h']}](#{slug(RT[lang]['h'])})")
+    out += recent_models(lang, E)
     sec(T['hot']); asof=XENG['as_of'] if XENG else max(((r['x_post'] or {}).get('as_of') or '' for r,_ in hot),default=''); out.append(T['hotdesc'].format(asof=asof)+'\n')
     for r,xm in hot:
         eg=E(r['engine']); eg=f" · {eg}" if eg and r['engine']!='Unspecified' else ''
         out.append(f"- **{E(r['model'])}**{eg} — {clip(E(r['hardware']),50)} → {key(r)} {LVI[r['source_level']]} [@{xm['author']}]({r['source_url']}) ♥{xm['likes']}"+faster_note(r,lang,E))
-    rm=recent_models(lang,E)
-    if rm:
-        toc.append(f"- [{RT[lang]['h']}](#{slug(RT[lang]['h'])})")
-        # keep Contents order aligned with section order
-        i=[k for k,t in enumerate(toc) if t.startswith(f"- [{T['hot']}]")]
-        if i:
-            toc.insert(i[0]+1, toc.pop())
-    out+=rm
     from collections import Counter
     from urllib.parse import quote
     sec(T['hwidx']); out.append(T['hwdesc'].format(m=hardware_index.MIN_ROWS)+'\n'); out.append(T['th4']); out.append('|---|---|')
