@@ -594041,8 +594041,8 @@
     "source_level": "宣称",
     "date": "2026-12-26",
     "measured_by": "Niko1221",
-    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；RTX 5090 IQ2_XXS（标 FULL），T=1.0 短对话默认开 DMTP-5。T=1.0 短对话解码 355.0 作主值。60K 对话 291.3；T=0 草稿短解码 388.1（edit 399.4）；60K/64K 读提示 3,941（4K 时 4,171）；v0.2.42 同设置短对话 280.5。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
-    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; RTX 5090 IQ2_XXS (marked FULL), T=1.0 short chat with DMTP-5 on by default. The T=1.0 short-chat decode of 355.0 is the headline. 60K chat 291.3; T=0 drafted short decode 388.1 (edit 399.4); 60K/64K prompt reading 3,941 (4,171 at 4K); v0.2.42 short chat with the same settings 280.5. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
+    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；RTX 5090 IQ2_XXS（标 FULL），T=1.0 短对话默认开 DMTP-5。T=1.0 短对话解码 355.0 作主值。60K 对话 291.3；T=0 草稿短解码 388.1（edit 399.4）；60K/64K 读提示 3,941（4K 时 4,171）；v0.2.42 的 T=1.0 短对话（v0.2.42 默认不开采样草稿） 280.5。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
+    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; RTX 5090 IQ2_XXS (marked FULL), T=1.0 short chat with DMTP-5 on by default. The T=1.0 short-chat decode of 355.0 is the headline. 60K chat 291.3; T=0 drafted short decode 388.1 (edit 399.4); 60K/64K prompt reading 3,941 (4,171 at 4K); v0.2.42 T=1.0 short chat (sampled drafting off by default in v0.2.42) 280.5. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
     "tok_s": 355.0,
     "concurrency": "未写",
     "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据",
@@ -594080,9 +594080,9 @@
     "source_level": "宣称",
     "date": "2026-12-26",
     "measured_by": "Niko1221",
-    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；R9700 IQ2_XXS（标 FULL），T=1.0 短对话默认开 DMTP-5。T=1.0 短对话解码区间 144.2–173.7 的下限 144.2 作主值。60K 对话 138.9；T=0 草稿短解码 153–196；60K/64K 读提示 3,117（64K 时 3,101）；v0.2.42 同设置短对话 108。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
-    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; R9700 IQ2_XXS (marked FULL), T=1.0 short chat with DMTP-5 on by default. The floor 144.2 of the T=1.0 short-chat decode range 144.2-173.7 is the headline. 60K chat 138.9; T=0 drafted short decode 153-196; 60K/64K prompt reading 3,117 (3,101 at 64K); v0.2.42 short chat with the same settings 108. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
-    "tok_s": 144.2,
+    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；R9700 IQ2_XXS（标 FULL），T=1.0 默认开 DMTP-5。T=1.0 60K 对话解码 138.9 作主值。T=1.0 短对话只给了区间 144.2–173.7，不作主值；T=0 草稿短解码 153–196；60K/64K 读提示 3,117（64K 时 3,101）；v0.2.42 的 T=1.0 短对话（v0.2.42 默认不开采样草稿） 108。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
+    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; R9700 IQ2_XXS (marked FULL), DMTP-5 on by default at T=1.0. The T=1.0 60K-chat decode of 138.9 is the headline. The T=1.0 short chat is given only as a range, 144.2-173.7, not used as a headline; T=0 drafted short decode 153-196; 60K/64K prompt reading 3,117 (3,101 at 64K); v0.2.42 T=1.0 short chat (sampled drafting off by default in v0.2.42) 108. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
+    "tok_s": 138.9,
     "concurrency": "未写",
     "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据",
     "en": {
@@ -594158,9 +594158,9 @@
     "source_level": "宣称",
     "date": "2026-12-26",
     "measured_by": "Niko1221",
-    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；Strix Halo IQ3_S，T=1.0 对话默认开 DMTP-5。T=1.0 对话解码区间 60.7–74.9 的下限 60.7 作主值。60K 对话 54.9；同一行普通解码 45.2（另有一行）；60K/64K 读提示 1,219。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
-    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; Strix Halo IQ3_S, T=1.0 chat with DMTP-5 on by default. The floor 60.7 of the T=1.0 chat decode range 60.7-74.9 is the headline. 60K chat 54.9; the same row gives plain decode 45.2 (separate row); 60K/64K prompt reading 1,219. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
-    "tok_s": 60.7,
+    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；Strix Halo IQ3_S，T=1.0 默认开 DMTP-5。T=1.0 60K 对话解码 54.9 作主值。T=1.0 对话只给了区间 60.7–74.9，不作主值；同一行普通解码 45.2（另有一行）；60K/64K 读提示 1,219。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
+    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; Strix Halo IQ3_S, DMTP-5 on by default at T=1.0. The T=1.0 60K-chat decode of 54.9 is the headline. The T=1.0 chat is given only as a range, 60.7-74.9, not used as a headline; the same row gives plain decode 45.2 (separate row); 60K/64K prompt reading 1,219. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
+    "tok_s": 54.9,
     "concurrency": "未写",
     "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据",
     "en": {
@@ -594197,9 +594197,9 @@
     "source_level": "宣称",
     "date": "2026-12-26",
     "measured_by": "Niko1221",
-    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；Strix Halo IQ2_XXS，T=1.0 短对话默认开 DMTP-5。T=1.0 短对话解码区间 57.8–80.7 的下限 57.8 作主值。60K 对话 64.0；T=0 草稿短解码 74–97.5；60K/64K 读提示 1,204；v0.2.42 同设置短对话 48.7。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
-    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; Strix Halo IQ2_XXS, T=1.0 short chat with DMTP-5 on by default. The floor 57.8 of the T=1.0 short-chat decode range 57.8-80.7 is the headline. 60K chat 64.0; T=0 drafted short decode 74-97.5; 60K/64K prompt reading 1,204; v0.2.42 short chat with the same settings 48.7. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
-    "tok_s": 57.8,
+    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；Strix Halo IQ2_XXS，T=1.0 默认开 DMTP-5。T=1.0 60K 对话解码 64.0 作主值。T=1.0 短对话只给了区间 57.8–80.7，不作主值；T=0 草稿短解码 74–97.5；60K/64K 读提示 1,204；v0.2.42 的 T=1.0 短对话（v0.2.42 默认不开采样草稿） 48.7。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
+    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; Strix Halo IQ2_XXS, DMTP-5 on by default at T=1.0. The T=1.0 60K-chat decode of 64.0 is the headline. The T=1.0 short chat is given only as a range, 57.8-80.7, not used as a headline; T=0 drafted short decode 74-97.5; 60K/64K prompt reading 1,204; v0.2.42 T=1.0 short chat (sampled drafting off by default in v0.2.42) 48.7. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
+    "tok_s": 64.0,
     "concurrency": "未写",
     "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据",
     "en": {
@@ -594236,9 +594236,9 @@
     "source_level": "宣称",
     "date": "2026-12-26",
     "measured_by": "Niko1221",
-    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；Arc Pro B70 IQ2_XXS，T=1.0 短对话默认开 DMTP-5。T=1.0 短对话解码区间 91.7–104.9 的下限 91.7 作主值。60K 对话 84.7；T=0 草稿短解码 91.4–112.7；60K/64K 读提示 1,649；v0.2.42 同设置短对话 83.7–83.9。同一张卡的 IQ3_S（37.22 GiB）放不进 32GB 显存，主机内存没写，不入库。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
-    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; Arc Pro B70 IQ2_XXS, T=1.0 short chat with DMTP-5 on by default. The floor 91.7 of the T=1.0 short-chat decode range 91.7-104.9 is the headline. 60K chat 84.7; T=0 drafted short decode 91.4-112.7; 60K/64K prompt reading 1,649; v0.2.42 short chat with the same settings 83.7-83.9. IQ3_S (37.22 GiB) on the same card does not fit in 32GB of VRAM and the host RAM is not stated, so it is not ingested. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
-    "tok_s": 91.7,
+    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；Arc Pro B70 IQ2_XXS，T=1.0 默认开 DMTP-5。T=1.0 60K 对话解码 84.7 作主值。T=1.0 短对话只给了区间 91.7–104.9，不作主值；T=0 草稿短解码 91.4–112.7；60K/64K 读提示 1,649；v0.2.42 的 T=1.0 短对话（v0.2.42 默认不开采样草稿） 83.7–83.9。同一张卡的 IQ3_S（37.22 GiB）放不进 32GB 显存，主机内存没写，不入库。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
+    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; Arc Pro B70 IQ2_XXS, DMTP-5 on by default at T=1.0. The T=1.0 60K-chat decode of 84.7 is the headline. The T=1.0 short chat is given only as a range, 91.7-104.9, not used as a headline; T=0 drafted short decode 91.4-112.7; 60K/64K prompt reading 1,649; v0.2.42 T=1.0 short chat (sampled drafting off by default in v0.2.42) 83.7-83.9. IQ3_S (37.22 GiB) on the same card does not fit in 32GB of VRAM and the host RAM is not stated, so it is not ingested. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
+    "tok_s": 84.7,
     "concurrency": "未写",
     "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据",
     "en": {
@@ -594275,9 +594275,9 @@
     "source_level": "宣称",
     "date": "2026-12-26",
     "measured_by": "Niko1221",
-    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；M5 Max IQ2_XXS，T=1.0 短对话默认开 DMTP-5。T=1.0 短对话解码区间 99.2–113.5 的下限 99.2 作主值。60K 对话 90.2；T=0 草稿短解码 116.6–141.4；60K/64K 读提示 1,652；v0.2.42 同设置短对话 85.4–86.3。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
-    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; M5 Max IQ2_XXS, T=1.0 short chat with DMTP-5 on by default. The floor 99.2 of the T=1.0 short-chat decode range 99.2-113.5 is the headline. 60K chat 90.2; T=0 drafted short decode 116.6-141.4; 60K/64K prompt reading 1,652; v0.2.42 short chat with the same settings 85.4-86.3. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
-    "tok_s": 99.2,
+    "metric": "GitHub release（2026-12-26，@Niko1221）：Strata v0.2.44 发布说明，64K 上下文（--ctx 65536），开箱即用、不设环境变量，官方 ISTA-DASLab GSQ-RCO GGUF，输出与普通解码逐位一致；M5 Max IQ2_XXS，T=1.0 默认开 DMTP-5。T=1.0 60K 对话解码 90.2 作主值。T=1.0 短对话只给了区间 99.2–113.5，不作主值；T=0 草稿短解码 116.6–141.4；60K/64K 读提示 1,652；v0.2.42 的 T=1.0 短对话（v0.2.42 默认不开采样草稿） 85.4–86.3。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
+    "metric_en": "GitHub release (2026-12-26, @Niko1221): Strata v0.2.44 release notes, 64K context (--ctx 65536), out of the box with zero environment variables, official ISTA-DASLab GSQ-RCO GGUF, output bit-for-bit identical to plain decoding; M5 Max IQ2_XXS, DMTP-5 on by default at T=1.0. The T=1.0 60K-chat decode of 90.2 is the headline. The T=1.0 short chat is given only as a range, 99.2-113.5, not used as a headline; T=0 drafted short decode 116.6-141.4; 60K/64K prompt reading 1,652; v0.2.42 T=1.0 short chat (sampled drafting off by default in v0.2.42) 85.4-86.3. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
+    "tok_s": 90.2,
     "concurrency": "未写",
     "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据",
     "en": {
@@ -594746,44 +594746,6 @@
     "model": "Hy4.1-Flash",
     "quant": "cglab-org/Hy4.1-flash-FITQ2-3.05bpw（83.58 GiB，INT4 Engram 全部驻留）；FP8 KV",
     "engine": "warpgrid",
-    "hardware": "Apple M5 Max 128GB（Metal 4.0）",
-    "hardware_family": "Mac",
-    "hardware_cost_text": "未核价",
-    "hardware_cost_usd": null,
-    "context": "262144",
-    "launch_command": null,
-    "source_url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.12.1",
-    "source_level": "宣称",
-    "date": "2026-12-27",
-    "measured_by": "dpolistwm",
-    "metric": "GitHub release（2026-12-27，@dpolistwm）：warpgrid v0.12.1 发布说明，M5 Max 128GB，冷启动单请求 live（k=3）。冷启动单请求解码区间 45.55–62.09 的下限 45.55 作主值。冷启动 c=4 live：4 路散文 51.66、4 路代码 55.00（合计）；v0.12.0 live c=1 k=3 为 33.65。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
-    "metric_en": "GitHub release (2026-12-27, @dpolistwm): Warpgrid v0.12.1 release notes, M5 Max 128GB, cool solo live requests (k=3). The floor 45.55 of the cool solo live decode range 45.55-62.09 is the headline. Cool c=4 live: 51.66 for 4x prose and 55.00 for 4x code (aggregate); v0.12.0 live c=1 k=3 was 33.65. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
-    "tok_s": 45.55,
-    "concurrency": "未写",
-    "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据",
-    "en": {
-      "quant": "cglab-org/Hy4.1-flash-FITQ2-3.05bpw (83.58 GiB, INT4 Engram fully resident); FP8 KV",
-      "hardware": "Apple M5 Max 128GB (Metal 4.0)",
-      "hardware_cost_text": "Not priced",
-      "concurrency": "not stated",
-      "source_note": "GitHub release page by the engine team; no per-run raw data",
-      "engine_note": "warpgrid v0.12.1 (Metal 4.0, DFly2.1 k=3)",
-      "context": "262144"
-    },
-    "model_family": "Hy4",
-    "tags": [
-      "3bit",
-      "4bit",
-      "long-context"
-    ],
-    "source_id": "src-1cc9562fab"
-  },
-  {
-    "id": "comm-15125",
-    "category": "text",
-    "model": "Hy4.1-Flash",
-    "quant": "cglab-org/Hy4.1-flash-FITQ2-3.05bpw（83.58 GiB，INT4 Engram 全部驻留）；FP8 KV",
-    "engine": "warpgrid",
     "hardware": "AMD Strix Halo 128GB（ROCm gfx1151）",
     "hardware_family": "AMD",
     "hardware_cost_text": "未核价",
@@ -594818,7 +594780,7 @@
     "source_id": "src-1cc9562fab"
   },
   {
-    "id": "comm-15126",
+    "id": "comm-15125",
     "category": "text",
     "model": "Hy4.1-Flash",
     "quant": "cglab-org/Hy4.1-flash-FITQ2-3.05bpw（83.58 GiB，INT4 Engram 全部驻留）；FP8 KV",
@@ -594856,7 +594818,7 @@
     "source_id": "src-4817907c98"
   },
   {
-    "id": "comm-15127",
+    "id": "comm-15126",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "UD-Q4_K_M",
@@ -594892,7 +594854,7 @@
     "source_id": "src-705f4ba33a"
   },
   {
-    "id": "comm-15128",
+    "id": "comm-15127",
     "category": "text",
     "model": "Qwen4-35B-A3B",
     "quant": "UD-Q4_K_M",
@@ -594928,7 +594890,7 @@
     "source_id": "src-705f4ba33a"
   },
   {
-    "id": "comm-15129",
+    "id": "comm-15128",
     "category": "text",
     "model": "Muse-Glimmer-1.5-30B",
     "quant": "INT4-Q4_K",
@@ -594964,7 +594926,7 @@
     "source_id": "src-705f4ba33a"
   },
   {
-    "id": "comm-15130",
+    "id": "comm-15129",
     "category": "text",
     "model": "Muse-Glimmer-1.5-30B",
     "quant": "INT4-Q4_K",
@@ -595000,7 +594962,7 @@
     "source_id": "src-705f4ba33a"
   },
   {
-    "id": "comm-15131",
+    "id": "comm-15130",
     "category": "text",
     "model": "DeepSeek-V4.1-Flash-1214",
     "quant": "官方完整权重 deepseek-ai/DeepSeek-V4.1-Flash-1214@8108c1f4（下载 510 GB，Engram 表约 203 GB）",
@@ -595037,7 +594999,7 @@
     "source_id": "src-649ebf893a"
   },
   {
-    "id": "comm-15132",
+    "id": "comm-15131",
     "category": "text",
     "model": "NemoChonk-Nano-95B-A7B",
     "quant": "UD-Q4_K_XL",
@@ -595075,7 +595037,7 @@
     "source_id": "src-ee40527cdc"
   },
   {
-    "id": "comm-15133",
+    "id": "comm-15132",
     "category": "text",
     "model": "NemoChonk-Nano-95B-A7B",
     "quant": "UD-Q4_K_XL + mtp-Q8_0",
@@ -595114,7 +595076,7 @@
     "source_id": "src-ee40527cdc"
   },
   {
-    "id": "comm-15134",
+    "id": "comm-15133",
     "category": "text",
     "model": "Hy4.1-Flash",
     "quant": "Hy4.1-flash-INT4",
@@ -595150,44 +595112,7 @@
     "source_id": "src-8a1c80a22b"
   },
   {
-    "id": "comm-15135",
-    "category": "text",
-    "model": "Hy4.1-Flash",
-    "quant": "Hy4.1-flash-INT4",
-    "engine": "warpgrid",
-    "hardware": "2× DGX Spark GB10 128GB（TP=2，双路 200GbE ibverbs RDMA）",
-    "hardware_family": "DGX Spark",
-    "hardware_cost_text": "未核价",
-    "hardware_cost_usd": null,
-    "context": null,
-    "launch_command": null,
-    "source_url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.11.1",
-    "source_level": "宣称",
-    "date": "2026-12-25",
-    "measured_by": "dpolistwm",
-    "metric": "GitHub release（2026-12-25，@dpolistwm）：warpgrid v0.11.1 发布说明（上一轮遗漏的 release，补录），2× DGX Spark，Hy4.1-flash INT4，内置 DFly2.1（--draft-k 5），100% greedy 一致。c=1 DFly2.1 解码区间 53.1–59.9 的下限 53.1 作主值。live E2E c=1 47.76；合计 c=2 84.56、c=4 100.56、c=8 134.29。上下文上限没写。同时处理的请求数为 1（发布说明写明 c=1）。公开的逐次原始数据没有核对，记为宣称。",
-    "metric_en": "GitHub release (2026-12-25, @dpolistwm): Warpgrid v0.11.1 release notes (a release missed last round, added as a makeup row), 2x DGX Spark, Hy4.1-flash INT4, built-in DFly2.1 (--draft-k 5), 100% greedy parity. The floor 53.1 of the c=1 DFly2.1 decode range 53.1-59.9 is the headline. Live E2E c=1 47.76; aggregate c=2 84.56, c=4 100.56, c=8 134.29. The context limit is not stated. Number of simultaneous requests is 1 (the release notes state c=1). Public per-run raw data was not verified, so this is a claim.",
-    "tok_s": 53.1,
-    "concurrency": "单流",
-    "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据",
-    "en": {
-      "quant": "Hy4.1-flash-INT4",
-      "hardware": "2x DGX Spark GB10 128GB (TP=2, dual-rail 200GbE ibverbs RDMA)",
-      "hardware_cost_text": "Not priced",
-      "concurrency": "single stream",
-      "source_note": "GitHub release page by the engine team; no per-run raw data",
-      "engine_note": "warpgrid v0.11.1 (CUDA sm_121a, TP=2, DFly2.1 --draft-k 5)"
-    },
-    "model_family": "Hy4",
-    "tags": [
-      "4bit",
-      "speculative",
-      "multi-GPU"
-    ],
-    "source_id": "src-8a1c80a22b"
-  },
-  {
-    "id": "comm-15136",
+    "id": "comm-15134",
     "category": "text",
     "model": "NemoChonk-Flash-422B",
     "quant": "FITQ2-3.5bpw",
@@ -595227,7 +595152,7 @@
     "source_id": "src-8a1c80a22b"
   },
   {
-    "id": "comm-15137",
+    "id": "comm-15135",
     "category": "text",
     "model": "Qwen4-35B",
     "quant": "FITQ2-2.75bpw",
@@ -595267,46 +595192,7 @@
     "source_id": "src-8a1c80a22b"
   },
   {
-    "id": "comm-15138",
-    "category": "text",
-    "model": "Qwen4-35B",
-    "quant": "FITQ2-3bpw",
-    "engine": "warpgrid",
-    "hardware": "Apple M5 Max 128GB（Metal 4.0）",
-    "hardware_family": "Mac",
-    "hardware_cost_text": "未核价",
-    "hardware_cost_usd": null,
-    "context": "262144",
-    "launch_command": null,
-    "source_url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.11.1",
-    "source_level": "宣称",
-    "date": "2026-12-25",
-    "measured_by": "dpolistwm",
-    "metric": "GitHub release（2026-12-25，@dpolistwm）：warpgrid v0.11.1 发布说明（上一轮遗漏的 release，补录），M5 Max 128GB，Qwen4-35B FITQ2-3bpw。解码区间 76.57–85.18 的下限 76.57 作主值。预填充 1,367–1,536；草稿是否开启未写。同时处理的请求数未写。公开的逐次原始数据没有核对，记为宣称。",
-    "metric_en": "GitHub release (2026-12-25, @dpolistwm): Warpgrid v0.11.1 release notes (a release missed last round, added as a makeup row), M5 Max 128GB, Qwen4-35B FITQ2-3bpw. The floor 76.57 of the decode range 76.57-85.18 is the headline. Prefill 1,367-1,536; whether drafting was on is not stated. Number of simultaneous requests not stated. Public per-run raw data was not verified, so this is a claim.",
-    "tok_s": 76.57,
-    "concurrency": "未写",
-    "source_note": "GitHub release 页面，引擎方本人；无逐次原始数据",
-    "en": {
-      "quant": "FITQ2-3bpw",
-      "hardware": "Apple M5 Max 128GB (Metal 4.0)",
-      "hardware_cost_text": "Not priced",
-      "concurrency": "not stated",
-      "source_note": "GitHub release page by the engine team; no per-run raw data",
-      "engine_note": "warpgrid v0.11.1 (Metal 4.0)",
-      "context": "262144"
-    },
-    "model_family": "Qwen",
-    "tags": [
-      "3bit",
-      "dense",
-      "long-context",
-      "speculative"
-    ],
-    "source_id": "src-8a1c80a22b"
-  },
-  {
-    "id": "comm-15139",
+    "id": "comm-15136",
     "category": "text",
     "model": "Qwen4-35B",
     "quant": "FITQ2-3bpw",
@@ -595434,8 +595320,8 @@
     "source_level": "宣称",
     "date": "2026-12-27",
     "measured_by": "dububuilds",
-    "metric": "X 帖（2026-12-27，@dububuilds）：60 道 LiveCodeBench v6 编程题，基础 NVFP4 构建的中位速度。基础构建中位解码 77.36 作主值。DERISKED NVFP4 构建（FP8 注意力 + BF16 输出头）中位 51.31，慢 31.8%，得分同为 44/60；验证一轮从 88.5 ms 变为 122.5 ms。上下文上限没写。同时处理的请求数未写。没有逐次原始数据，记为宣称。",
-    "metric_en": "X post (2026-12-27, @dububuilds): 60 LiveCodeBench v6 coding problems, median speed of the base NVFP4 build. The base-build median decode of 77.36 is the headline. The DERISKED NVFP4 build (FP8 attention + BF16 head) has a median of 51.31, 31.8% slower, with the same 44/60 score; verify round went from 88.5 ms to 122.5 ms. The context limit is not stated. Number of simultaneous requests not stated. No per-run raw data, so this is a claim.",
+    "metric": "X 帖（2026-12-27，@dububuilds）：60 道 LiveCodeBench v6 编程题，基础 NVFP4 构建的中位速度。基础构建中位解码 77.36 作主值。DERISKED NVFP4 构建（FP8 注意力 + BF16 输出头）中位 51.31；帖子写慢 31.8%（附图标为 −31.8% geomean），得分同为 44/60；验证一轮从 88.5 ms 变为 122.5 ms。上下文上限没写。同时处理的请求数未写。没有逐次原始数据，记为宣称。",
+    "metric_en": "X post (2026-12-27, @dububuilds): 60 LiveCodeBench v6 coding problems, median speed of the base NVFP4 build. The base-build median decode of 77.36 is the headline. The DERISKED NVFP4 build (FP8 attention + BF16 head) has a median of 51.31; the post says 31.8% slower (the attached image labels it -31.8% geomean), with the same 44/60 score; verify round went from 88.5 ms to 122.5 ms. The context limit is not stated. Number of simultaneous requests not stated. No per-run raw data, so this is a claim.",
     "tok_s": 77.36,
     "concurrency": "未写",
     "source_note": "X 帖，测试者本人；无逐次原始数据",
@@ -595480,9 +595366,9 @@
       "quant": "BF16-oriented pack with some F32",
       "hardware": "Apple M5 Max 64GiB",
       "hardware_cost_text": "Not priced",
+      "concurrency": "not stated",
       "source_note": "X post by the tester; no per-run raw data",
-      "engine_note": "MLX (low-RAM streaming, single run)",
-      "concurrency": "not stated"
+      "engine_note": "MLX (low-RAM streaming, single run)"
     },
     "model_family": "LTX",
     "tags": [
@@ -595515,9 +595401,9 @@
       "quant": "not stated",
       "hardware": "1x RTX 5090",
       "hardware_cost_text": "Not priced",
+      "concurrency": "not stated",
       "source_note": "X post by the tester; no per-run raw data",
-      "engine_note": "not stated",
-      "concurrency": "not stated"
+      "engine_note": "not stated"
     },
     "model_family": "LTX",
     "tags": [],
@@ -595548,9 +595434,9 @@
       "quant": "not stated",
       "hardware": "1x RTX 5090",
       "hardware_cost_text": "Not priced",
+      "concurrency": "not stated",
       "source_note": "X post by the tester; no per-run raw data",
-      "engine_note": "not stated",
-      "concurrency": "not stated"
+      "engine_note": "not stated"
     },
     "model_family": "MiniMax H3",
     "tags": [],
