@@ -241,7 +241,7 @@ class LiveDatasetRankingsTests(unittest.TestCase):
     def test_qwen4_coverage_and_separate_lanes(self):
         q4 = self.rankings['models']['qwen4']
         self.assertEqual(q4['coverage']['measured'], 8)
-        self.assertEqual(q4['coverage']['claimed'], 7273)
+        self.assertEqual(q4['coverage']['claimed'], 7326)
         self.assertEqual(q4['fastest']['verified']['highest_recorded_90d']['id'], 'comm-4642')
         self.assertNotIn('independent_repro', q4['fastest']['verified']['highest_recorded_90d']['badges'])
         self.assertEqual(q4['fastest']['verified']['fastest_ge4bit_90d']['id'], 'comm-4616')

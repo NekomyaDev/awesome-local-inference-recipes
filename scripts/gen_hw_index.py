@@ -37,7 +37,7 @@ CHIPS = [
  ('Intel Arc iGPU', r'Arc B3\d\d|集成 ?Arc|integrated Arc|核显|Core Ultra \S+ ?\d{3}H|Lunar Lake|Arc 140[VT]', None, 'unified'),
  ('Intel Arc', r'Arc( Pro)? [AB]\d{2,3}', None, 'gpu'), ('RTX PRO', r'RTX PRO \d{4}', None, 'gpu'), ('RTX Ada', r'RTX \d000 Ada', None, 'gpu'),
  ('Quadro', r'Quadro', None, 'gpu'), ('GeForce', r'(RTX|GTX) ?\d{3,4}', None, 'gpu'), ('Radeon', r'RX ?\d{4}|Radeon', None, 'gpu'),
- ('iPhone', r'iPhone', None, 'phone'), ('Android phone', r'Snapdragon|iQOO|Samsung|RedMagic|红魔|手机|phone', None, 'phone'), ('PS5', r'PS5', None, 'console'), ('Xbox Series S', r'Xbox Series S', None, 'console'),
+ ('iPhone', r'iPhone', None, 'phone'), ('Android phone', r'Snapdragon|iQOO|Samsung|RedMagic|红魔|手机|phone|MatePad', None, 'phone'), ('PS5', r'PS5', None, 'console'), ('Xbox Series S', r'Xbox Series S', None, 'console'),
  ('CPU', r'^(AMD )?(Ryzen|EPYC|Threadripper|Xeon|Core (i[3579]|Ultra))|仅 ?CPU|CPU only|CPU-only', None, 'cpu'),
 ]
 UNIFIED_DEFAULT = {'DGX Spark': 128}
